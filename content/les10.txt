@@ -1,7 +1,7 @@
 @les 10 | Семья, дом, планы | Familie, huis, plannen | 175
 @dag 1 | Планы | Wat ga je doen?
 @w
-zullen | v zou zouden - - | (для будущего, обещания, предложения) | | | Zullen we samen gaan? | Пойдём вместе?
+zullen | v zou zouden - - | буду, будет (обещание, предположение); давай (предложение) | | | Zullen we samen gaan? | Пойдём вместе?
 vertrekken | v vertrok vertrokken vertrokken z | отправляться, уезжать | naar, uit | aankomen | De bus vertrekt om tien uur. | Автобус отправляется в десять.
 ontvangen | v ontving ontvingen ontvangen h | получать; принимать (гостей) | van | sturen | Heb je mijn brief ontvangen? | Ты получил моё письмо?
 sturen | v stuurde stuurden gestuurd h | посылать; управлять (машиной) | naar, aan | ontvangen | Ik stuur je morgen een kaart. | Завтра я пошлю тебе открытку.
@@ -209,7 +209,7 @@ Els: Ze liggen op het aanrecht, naast de glazen. = Они лежат на сто
 Daan: Dank je. Is de soep al heet? = Спасибо. Суп уже горячий?
 Els: Ja, maar er zit geen zout in. = Да, но он не солёный.
 *Daan: Ik heb zo snel moeten koken! = Мне пришлось так быстро готовить!
-Els: Rustig maar. De gasten zijn nog in de tuin blijven zitten. = Спокойно. Гости пока остались сидеть в саду.
+Els: Rustig maar. De gasten zijn lekker in de tuin blijven zitten. = Спокойно. Гости остались сидеть в саду, им хорошо.
 @v
 c| Wat heeft Daan laten vallen? | *een bord / een glas / de soep | Ik heb een bord laten vallen.
 c| Waar liggen de messen? | *op het aanrecht / op de vloer / in de tuin | Ze liggen op het aanrecht.
@@ -247,7 +247,7 @@ allang | adv | уже давно | | pas | Dat weet ik allang. | Это я уж�
 **elkaar** — «друг друга»: _Wij helpen **elkaar**._
 **Повторение.** Отделяемые: _Ik sta op — opgestaan — op te staan_. Неотделяемые: _Ik ontmoet — ontmoet — te ontmoeten_.
 _overvállen, overwégen_ — ударение на корне, приставка не отделяется: _Ik overweeg het._ А _óvergaan_ отделяется: _De pijn gaat over._
-**laten + инфинитив** без _te_: _Ik laat mijn auto wassen. Laat jezelf niet vergeten!_
+**laten + инфинитив** без _te_: _Ik laat mijn auto wassen. Laat haar slapen!_
 @t
 Кто | обычное | «именно себя»
 ik | me | mezelf
