@@ -1,5 +1,5 @@
 /* Приложение работает без интернета: сначала сеть (свежая версия), при сбое — сохранённая копия */
-const C = 'goedzo-7';
+const C = 'goedzo-8';
 const AC = 'goedzo-audio'; // звук: сохраняется после прослушивания и по кнопке «Скачать звук урока»
 const BASE = ['./', 'index.html', 'css/app.css', 'js/parse.js', 'js/answer.js', 'js/gen.js', 'js/store.js', 'js/voice.js', 'js/app.js', 'content/index.json', 'content/glos.txt', 'content/hulp.txt', 'content/audio.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon.svg'];
 self.addEventListener('install', e => e.waitUntil((async () => {
