@@ -128,7 +128,7 @@ function glos(txt) {
 function forms(w) {
   const s = new Set([w.nl]);
   if (w.pl) s.add(w.pl);
-  if (w.pos === 'adj') s.add(w.e); if (w.nl === 'welk') s.add('welke');
+  if (w.pos === 'adj') s.add(w.e); if (/^(welk|elk|ieder|zulk|meest|minst)$/.test(w.nl)) s.add(w.nl + 'e');
   if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); if (/(ijd|houd)$/.test(w.pres[0])) s.add(w.pres[0].slice(0, -1)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.nl === 'kunnen') s.add('kun'); if (w.part) { s.add(w.part);} 
     if (w.sep && !w.nl.includes(' ')) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); } }
   return [...s];
@@ -136,7 +136,7 @@ function forms(w) {
 /* какие слова предложения — это само слово: номера в списке TOK. У отделяемых глаголов ещё и приставка */
 function hits(w, text) {
   const T = [...text.matchAll(new RegExp(TOK.source, 'g'))].map(m => m[0].toLowerCase().replace(/’/g, "'")), o = new Set();
-  for (const f of forms(w)) { const p = f.toLowerCase().split(' '); for (let i = 0; i + p.length <= T.length; i++) if (p.every((x, k) => x === T[i + k])) p.forEach((x, k) => o.add(i + k)); }
+  for (const f of forms(w)) { const p = f.toLowerCase().split(' ').filter(x => !/^\d+$/.test(x)); for (let i = 0; i + p.length <= T.length; i++) if (p.every((x, k) => x === T[i + k])) p.forEach((x, k) => o.add(i + k)); }
   if (w.sep && o.size) { const p = w.sep.split(' '), i = T.lastIndexOf(p[p.length - 1]); if (i >= 0) p.forEach((x, k) => o.add(i - k)); }
   return o;
 }

@@ -23,7 +23,7 @@ function run(only, verbose) {
         w.exs.forEach((e, i) => {
           const k = e.nl.toLowerCase(); if (!i && name !== 'a2') { seen.set(k, id); return; } const t = tok(e.nl), n = e.nl.split(' ').length; sents.push([id, e.nl]);
           if (!e.nl || !e.ru) P(id, '!! пусто', e.nl); if (/[а-яё]/i.test(e.nl)) P(id, '!! кириллица', e.nl); if (/[a-z]/i.test(e.ru.replace(/\b(sms|A1|A2|UWV)\b/gi, ''))) P(id, '? латиница в переводе', e.ru);
-          if (!/[.!?]$/.test(e.nl) || !/[.!?…)]$/.test(e.ru)) P(id, '!! знак', e.nl, '=', e.ru); if (!/^['’A-ZÀ-Ý]/.test(e.nl)) P(id, '!! заглавная', e.nl); if (/\?/.test(e.nl) !== /\?/.test(e.ru)) P(id, '!! вопрос', e.nl, '=', e.ru);
+          if (!/[.!?]$/.test(e.nl) || !/[.!?…)»]$/.test(e.ru)) P(id, '!! знак', e.nl, '=', e.ru); if (!/^['’A-ZÀ-Ý]/.test(e.nl)) P(id, '!! заглавная', e.nl); if (/\?/.test(e.nl) !== /\?/.test(e.ru)) P(id, '!! вопрос', e.nl, '=', e.ru);
           if (n < 3 || n > 9) P(id, `? слов ${n}:`, e.nl); if (!GZ.hits(w, e.nl).size) P(id, '!! нет слова', e.nl);
           if (seen.has(k)) P(id, '!! повтор', e.nl, '—', seen.get(k)); seen.set(k, id);
           for (const x of t) { const pf = pastF.get(x); if (!known.has(x) && !/^\d/.test(x) && (!pf || L.n < pf)) P(id, pf ? '? форма ещё не пройдена:' : '? слово не пройдено:', x, '::', e.nl); }
