@@ -113,7 +113,7 @@ ophalen | v haalde-op haalden-op opgehaald h | забрать, встретит�
 С названием места — просто предлог: _naar Utrecht, uit Utrecht, naar huis_. Для людей и дома: _van mijn werk, van huis_.
 @t
 Вопрос | где? | куда? | откуда?
-wáár | waar | waar … naartoe | waar … vandaan
+вопрос | waar | waar … naartoe | waar … vandaan
 здесь | hier | hiernaartoe | hiervandaan
 там | daar | daarnaartoe | daarvandaan
 город | in Leiden | naar Leiden | uit Leiden
@@ -342,7 +342,7 @@ immers | adv | ведь | | | Wij hebben tijd, het is immers zondag. | У нас
 blij | adj | радостный, рад | met | verdrietig | Ik ben blij met het cadeau. | Я рад подарку.
 drukte | de - | суета, толпа | in | rust | Hij houdt niet van drukte. | Он не любит толпу.
 roos | de rozen | роза | | | Hij geeft haar een rode roos. | Он дарит ей красную розу.
-welkom | adj | желанный; Welkom! — Добро пожаловать! | bij, in | | Je bent altijd welkom. | Тебе всегда рады.
+welkom | adj welkome | желанный; Welkom! — Добро пожаловать! | bij, in | | Je bent altijd welkom. | Тебе всегда рады.
 voortaan | adv | впредь, отныне | | | Voortaan kom ik op tijd. | Впредь я буду приходить вовремя.
 @g zitten, staan, liggen, lopen te + инфинитив; met z'n drieën | Zitten te, met z'n drieën
 Действие идёт прямо сейчас, и важно, в каком положении человек: **zitten / staan / liggen / lopen + te + инфинитив**.

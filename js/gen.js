@@ -114,7 +114,7 @@ function prepAuto(s) {
   return { type: 'choice', title: 'Выберите предлог', q, sub: s.ru, opts: shuf([a, ...o]), nlo: 1, ans: [a], why: `${s.nl} — ${s.ru}`, say: s.nl, skill: 'g', top: s.les + '.' + s.dag };
 }
 function questChoice(d) {
-  const p = pick(d.p), pool = shuf(C.days.filter(x => x.les <= Math.max(d.les, 1)).flatMap(x => x.p)).filter(x => x.q.nl !== p.q.nl && x.q.nl.split(' ')[0] !== p.q.nl.split(' ')[0]).slice(0, 2);
+  const p = pick(d.p), pool = shuf(C.days.filter(x => x.les <= Math.max(d.les, 1)).flatMap(x => x.p)).filter(x => x.q.nl !== p.q.nl && x.q.nl.split(' ')[0] !== p.q.nl.split(' ')[0]).filter((x, i, l) => l.findIndex(y => y.q.nl === x.q.nl) === i).slice(0, 2);
   return { type: 'choice', title: 'Какой вопрос подходит к ответу?', q: `_${p.a.nl}_`, sub: p.a.ru, opts: shuf([p.q.nl, ...pool.map(x => x.q.nl)]), nlo: 1, ans: [p.q.nl], why: `${p.q.nl} — ${p.q.ru}`, say: p.q.nl, skill: 'g', top: d.les + '.' + d.n };
 }
 /* ---- числа и время ---- */

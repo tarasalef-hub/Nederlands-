@@ -35,6 +35,6 @@ let n = 0;
 for (const w of G.C.words) if (w.pos === 'verb' && !w.sep) {
   const a = w.pres[0], b = w.pres[1], S = `Je ${b} vandaag thuis.`, I = `Vandaag ${a} je thuis.`; n++;
   for (const [u, s] of [[S, I], [I, S]]) if (AN.check(u, [s], G.known).r !== 'ok') { bad++; console.log('не принято', u); }
-  if (a !== b && !(G.C.words.some(v => v.pos === 'verb' && v !== w && [v.pres[0], v.past[0]].includes(b)))) for (const s of [S, I]) for (const u of [`Je ${a} vandaag thuis`, `Vandaag ${b} je thuis`]) if (!['kan', 'wil', 'zal'].includes(a) && AN.check(u, [s], G.known).r !== 'no') { bad++; console.log('принято неверное', u, '|', s); }
+  if (a !== b && !(G.C.words.some(v => v.pos === 'verb' && v !== w && [v.pres[0], v.past[0]].some(x => x === a || x === b)))) for (const s of [S, I]) for (const u of [`Je ${a} vandaag thuis`, `Vandaag ${b} je thuis`]) if (!['kan', 'wil', 'zal'].includes(a) && AN.check(u, [s], G.known).r !== 'no') { bad++; console.log('принято неверное', u, '|', s); }
 }
 console.log(`${T.length * 2} проверок и ${n} глаголов; ошибок: ${bad}`); process.exit(bad ? 1 : 0);

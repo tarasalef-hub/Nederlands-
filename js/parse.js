@@ -47,7 +47,7 @@ function word(line, les, dag) {
   } else if (/^v /.test(form)) {
     const p = form.split(' '); w.pos = 'verb';
     const sp = p[1].split('-'); w.sep = sp[1] || ''; w.base = w.sep ? nl.slice(w.sep.length) : nl;
-    w.past = [sp[0], p[2].split('-')[0]]; w.part = p[3]; w.aux = p[4]; w.refl = p[5] === 'zich';
+    w.past = [sp[0], p[2].split('-')[0]]; w.part = p[3] === '-' ? '' : p[3]; w.aux = p[4]; w.refl = p[5] === 'zich';
     w.imp = p[4] === '-'; // нет перфекта
     w.pres = present(w.base);
   } else if (/^adj/.test(form)) { w.pos = 'adj'; w.e = form.split(' ')[1] || adjE(nl); }

@@ -21,7 +21,11 @@ function nl(text) {
   });
   return `<span class="nl" lang="nl">${out + esc(text.slice(at))}</span>`;
 }
-const md = s => s.split(/(_[^_]+_|\*\*[^*]+\*\*)/).map(p => /^_.+_$/.test(p) ? nl(p.slice(1, -1)) : /^\*\*/.test(p) ? `<strong>${cyr(p) ? esc(p.slice(2, -2)) : nl(p.slice(2, -2))}</strong>` : esc(p)).join('');
+function md(s) { // _нидерландский_ и **важное**, можно одно внутри другого
+  let i = 0, b = 0, o = '';
+  for (const p of s.split(/(\*\*|_)/)) { if (p === '_') i = !i; else if (p === '**') b = !b; else if (p) { const h = i || b && !cyr(p) && /[a-z]/i.test(p) ? nl(p) : esc(p); o += b ? `<strong>${h}</strong>` : h; } }
+  return o;
+}
 function qfmt(q) { // вопрос задания
   return q.split('___').map(part => cyr(part) || part.includes('_') ? part.split(/(_[^_]+_|\([^)]*\))/).map(p => /^_.+_$/.test(p) ? nl(p.slice(1, -1)) : cyr(p) || !/[a-z]/i.test(p) ? esc(p) : nl(p)).join('') : nl(part)).join('<span class="gap">&nbsp;</span>');
 }
@@ -197,7 +201,7 @@ function runPage() {
   const t = R.tasks[R.q[0]], done = R.n - new Set(R.q).size;
   $('#top').innerHTML = `<button class="ib" data-a="quit" aria-label="Закончить серию">${ic('x')}</button><div class="bar" role="progressbar" aria-valuenow="${done}" aria-valuemax="${R.n}" aria-label="Пройдено"><i style="width:${done / R.n * 100}%"></i></div><span class="mut sm" style="padding-right:8px">${done + 1 > R.n ? R.n : done + 1} / ${R.n}</span>`;
   const m = $('#main'); m.innerHTML = `<section class="task">${taskH(t)}</section>`; scrollTo(0, 0);
-  if (t.audio) setTimeout(() => VO.say(t.audio), 250); else if (t.autosay && t.say) setTimeout(() => VO.say(t.say), 200); else if (t.type === 'say' || t.type === 'card' && t.dir === 'nr') setTimeout(() => VO.say(t.say), 200);
+  if (!VO.ok) ; else if (t.audio) setTimeout(() => VO.say(t.audio), 250); else if (t.autosay && t.say) setTimeout(() => VO.say(t.say), 200); else if (t.type === 'say' || t.type === 'card' && t.dir === 'nr') setTimeout(() => VO.say(t.say), 200);
   const inp = $('#ans'); if (inp) inp.focus({ preventScroll: true });
 }
 function taskH(t) {
@@ -228,7 +232,7 @@ function answer(val, el) {
   const f = full(t), T = { ok: ['ok', c.syn ? 'Тоже верно' : 'Верно'], typo: ['pen', 'Почти: одна буква'], no: ['x', c.skip ? 'Правильный ответ' : 'Неверно'] }[c.r];
   const showA = c.r !== 'ok' && t.type !== 'choice' || c.alt || c.syn;
   $('#fb').outerHTML = `<div class="fb ${c.r}" id="fb" role="status"><div class="row"><h3 style="flex:1">${ic(T[0])}${T[1]}</h3>${f ? spk(f) + spk(f, 1) : ''}</div>${showA ? `<p class="ans" lang="nl">${c.alt ? 'Так тоже можно. В образце: ' : c.syn ? 'Здесь учим: ' : ''}${esc(c.a || t.ans[0])}</p>` : ''}${t.why && (c.r !== 'ok') ? `<p>${esc(t.why)}</p>` : c.r === 'ok' && t.dict ? `<p>${esc(t.sub2)}</p>` : ''}${c.r === 'typo' ? '<p>Слово вы знаете, проверьте написание. Задание вернётся в конце.</p>' : ''}<div style="display:grid;gap:8px"><button class="btn" data-a="next">Дальше</button>${t.soft && c.r !== 'ok' && !c.skip ? '<button class="btn ln" data-a="mine">Мой ответ тоже верный</button>' : ''}</div></div>`;
-  if (f) VO.say(f); const b = $('#fb [data-a=next]'); b.focus({ preventScroll: true }); $('#fb').scrollIntoView({ block: 'end', behavior: 'smooth' });
+  if (f && VO.ok) VO.say(f); const b = $('#fb [data-a=next]'); b.focus({ preventScroll: true }); $('#fb').scrollIntoView({ block: 'end', behavior: 'smooth' });
 }
 function next(force) {
   const id = R.q.shift(); if (!force && R.fb && R.fb.r !== 'ok' && R.ctx.t !== 'test') R.q.push(id); R.fb = null; saveRun(); VO.stop(); runPage();
@@ -355,7 +359,7 @@ const A = {
   dunno() { answer(null); },
   hint(v, b) { const t = R.tasks[R.q[0]]; b.outerHTML = `<p class="sub" style="margin-top:10px">Слова: <span lang="nl">${G.shuf(t.ans[0].replace(/[.?!,]/g, '').split(' ')).map(esc).join(', ')}</span></p>`; $('#ans').focus(); },
   tile(v, b) { const i = +v; if (order.includes(i)) return; order.push(i); b.disabled = true; tiles(); }, untile(v) { const i = order.splice(+v, 1)[0]; document.querySelector(`#pool [data-v="${i}"]`).disabled = false; tiles(); },
-  flip(v, b) { const t = R.tasks[R.q[0]], w = C.byId[t.q]; if (b.classList.contains('back')) return; b.classList.add('back'); b.innerHTML = `<b lang="nl">${lab(w)}</b><span style="font-size:20px">${esc(w.ru)}</span><span class="mut">${esc(w.ex)}</span>`; VO.say(G.label(w)); $('#act').innerHTML = `<div class="row"><button class="btn ln" data-a="grade" data-v="no">Не знал</button><button class="btn" data-a="grade" data-v="ok">Знал</button></div>`; },
+  flip(v, b) { const t = R.tasks[R.q[0]], w = C.byId[t.q]; if (b.classList.contains('back')) return; b.classList.add('back'); b.innerHTML = `<b lang="nl">${lab(w)}</b><span style="font-size:20px">${esc(w.ru)}</span><span class="mut">${esc(w.ex)}</span>`; VO.ok && VO.say(G.label(w)); $('#act').innerHTML = `<div class="row"><button class="btn ln" data-a="grade" data-v="no">Не знал</button><button class="btn" data-a="grade" data-v="ok">Знал</button></div>`; },
   grade(v) { const t = R.tasks[R.q[0]], id = R.q[0]; if (!(id in R.first)) { R.first[id] = v; ST.mark(t, v); } ST.touch(); R.fb = { r: v }; next(); },
   said() { R.first[R.q[0]] = 'ok'; ST.touch(); const l = S().log[ST.today()]; VO.clearRec(); R.fb = { r: 'ok' }; next(); },
   next() { next(); }, mine() { if (R.last.fst) { R.first[R.last.id] = 'ok'; ST.unmark(R.tasks[R.last.id]); } next(true); },

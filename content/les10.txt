@@ -1,0 +1,381 @@
+@les 10 | Семья, дом, планы | Familie, huis, plannen | 175
+@dag 1 | Планы | Wat ga je doen?
+@w
+zullen | v zou zouden - - | (для будущего, обещания, предложения) | | | Zullen we samen gaan? | Пойдём вместе?
+vertrekken | v vertrok vertrokken vertrokken z | отправляться, уезжать | naar, uit | aankomen | De bus vertrekt om tien uur. | Автобус отправляется в десять.
+ontvangen | v ontving ontvingen ontvangen h | получать; принимать (гостей) | van | sturen | Heb je mijn brief ontvangen? | Ты получил моё письмо?
+sturen | v stuurde stuurden gestuurd h | посылать; управлять (машиной) | naar, aan | ontvangen | Ik stuur je morgen een kaart. | Завтра я пошлю тебе открытку.
+voorbereiden | v bereidde-voor bereidden-voor voorbereid h | подготавливать | op | | Zij bereidt het feest voor. | Она готовит праздник.
+adres | het adressen | адрес | op | | Wat is je nieuwe adres? | Какой у тебя новый адрес?
+bus | de bussen | автобус | met, in | | Ik ga met de bus. | Я еду на автобусе.
+kant | de kanten | сторона | aan, van | | De winkel is aan de andere kant. | Магазин на другой стороне.
+eerder | adv | раньше | dan | later | Kun je iets eerder komen? | Можешь прийти чуть раньше?
+zeker | adj | уверенный; наверняка | van | onzeker | Weet je het zeker? | Ты точно это знаешь?
+mogelijk | adj | возможный | | onmogelijk | Is het mogelijk om morgen te komen? | Можно ли прийти завтра?
+onmogelijk | adj | невозможный | | mogelijk | Morgen is echt onmogelijk. | Завтра совершенно невозможно.
+voorlopig | adj | пока, временный | | | Voorlopig blijf ik hier. | Пока я остаюсь здесь.
+vraag | de vragen | вопрос | over, aan | antwoord | Mag ik een vraag stellen? | Можно задать вопрос?
++komst | de - | приход, приезд | van | | Wij bereiden ons voor op de komst van oma. | Мы готовимся к приезду бабушки.
+@g Будущее: настоящее время, gaan, zullen | Toekomst
+**Настоящее время + слово времени** — самый частый способ: _Ik kom **morgen**. De trein vertrekt straks._
+**gaan + инфинитив** — план, намерение: _Ik **ga** volgend jaar **verhuizen**._ С самим _gaan_ и с _komen_ — просто настоящее: _Ik ga morgen naar oma._
+**zullen + инфинитив** — обещание, предположение, предложение: _Ik **zal** het doen. Het **zal** wel lukken. **Zullen** we gaan?_
+Второй глагол — в конце, без _te_: _Ik zal je morgen **bellen**._
+_Zal ik…?_ — «Мне …?», «Давай я…»: _Zal ik je helpen?_ _Zullen we…?_ — «Давай…?»
+@t
+Лицо | zullen | gaan
+ik | zal | ga
+jij | zult, zal | gaat
+hij, zij | zal | gaat
+wij, jullie, zij | zullen | gaan
+@e
+Wij gaan in mei verhuizen. = В мае мы переезжаем.
+Ik zal je het adres sturen. = Я пришлю тебе адрес.
+Zullen we morgen afspreken? = Встретимся завтра?
+Het zal wel druk zijn in de stad. = В городе, наверное, людно.
+@f
+Для обычных планов ставят _zullen_, как «буду»: «Ik zal morgen werken» звучит как обещание. Просто план: _Ik werk morgen_ или _Ik ga morgen werken_.
+@x
+c| ___ we naar de film gaan? (давай) | *Zullen / Gaan / Zal | Предложение «давай» → Zullen we.
+c| ___ ik je helpen? (давай я) | *Zal / Zullen / Ga | «Давай я…» → Zal ik.
+c| Ik beloof het: ik ___ je morgen bellen. | *zal / ga / wil | Обещание → zullen.
+c| Volgend jaar ___ wij verhuizen. (план) | *gaan / zal / worden | План → gaan + инфинитив.
+c| Ik ga morgen Nederlands ___. | *leren / te leren / leer | После gaan инфинитив без te.
+g| Het ___ wel lukken. (zullen) | zal | het zal.
+g| Zij ___ in mei trouwen. (gaan, они) | gaan | zij (они) gaan.
+o| Ik zal je het adres sturen. | Я пришлю тебе адрес. | sturen — в самый конец.
+o| Wij gaan volgende week verhuizen. | На следующей неделе мы переезжаем. | verhuizen — в самый конец.
+t| Встретимся завтра? | Zullen we morgen afspreken? / Zullen we elkaar morgen zien? | Zullen we + инфинитив.
+@z
+c| De trein ___ over vijf minuten. | *vertrekt / zal vertrekt / gaat te vertrekken | Расписание → настоящее время.
+g| ___ ik koffie zetten? (давай я) | Zal | Zal ik…?
+o| Het zal wel druk zijn. | Наверное, будет людно. | Предположение: zal wel … инфинитив.
+t| Я завтра приду. | Ik kom morgen. / Morgen kom ik. / Ik zal morgen komen. | Настоящее время + morgen.
+@d Едем к морю | Лотте и Карим планируют субботу.
+*Lotte: Zullen we zaterdag naar zee gaan? = Поедем в субботу к морю?
+Karim: Goed idee! Gaan we met de trein? = Хорошая мысль! Поедем на поезде?
+Lotte: Eerst met de trein en dan met de bus. = Сначала на поезде, потом на автобусе.
+*Karim: Hoe laat vertrekken we? = Во сколько отправляемся?
+Lotte: Om negen uur. Of is dat te vroeg? = В девять. Или это слишком рано?
+Karim: Nee hoor. Zal ik brood en fruit meenemen? = Нет. Взять мне хлеб и фрукты?
+*Lotte: Graag! Dan zal ik voor koffie zorgen. = Да! А я позабочусь о кофе.
+Karim: En als het gaat regenen? = А если пойдёт дождь?
+Lotte: Dan gaan we naar een museum. = Тогда пойдём в музей.
+Karim: Ik zal Daan ook een berichtje sturen. = Я и Даану напишу.
+@v
+c| Hoe gaan ze naar zee? | *met de trein en de bus / met de auto / op de fiets | Eerst met de trein en dan met de bus.
+c| Wat neemt Karim mee? | *brood en fruit / koffie / een boek | Zal ik brood en fruit meenemen?
+c| Wat doen ze als het regent? | *naar een museum gaan / thuisblijven / naar de film gaan | Dan gaan we naar een museum.
+@p
+Wat ga je dit weekend doen? = Что ты будешь делать в выходные? | Ik ga met vrienden naar zee. = Я поеду с друзьями к морю.
+Zullen we morgen koffie drinken? = Выпьем завтра кофе? | Ja, leuk! Hoe laat? = Да, с удовольствием! Во сколько?
+Wat ga je volgend jaar doen? = Что ты будешь делать в следующем году? | Volgend jaar ga ik verhuizen. = В следующем году я перееду.
+Zal ik je helpen? = Тебе помочь? | Graag, dat is heel aardig. = Да, это очень мило.
+@s Напишите другу о плане на выходные: 5 предложений с gaan, zullen и настоящим временем. | Hoi Daan! Zaterdag gaan we naar zee. We vertrekken om negen uur. Ga je mee? Zullen we elkaar op het station zien? Ik zal voor koffie zorgen. | Привет, Даан! В субботу мы едем к морю. Отправляемся в девять. Поедешь с нами? Встретимся на вокзале? Я позабочусь о кофе.
+
+@dag 2 | Снять квартиру | Een woning huren
+@w
+kamer | de kamers | комната | in | | Mijn kamer is klein, maar licht. | Моя комната маленькая, но светлая.
+woonkamer | de woonkamers | гостиная | in | | De tv staat in de woonkamer. | Телевизор стоит в гостиной.
+huiskamer | de huiskamers | гостиная, общая комната | in | | Wij zitten in de huiskamer. | Мы сидим в гостиной.
+slaapkamer | de slaapkamers | спальня | in | | Het huis heeft twee slaapkamers. | В доме две спальни.
+studeerkamer | de studeerkamers | кабинет | in | | Hij werkt in zijn studeerkamer. | Он работает в своём кабинете.
+badkamer | de badkamers | ванная комната | in | | De badkamer is boven. | Ванная наверху.
+keuken | de keukens | кухня | in | | Zij kookt in de keuken. | Она готовит на кухне.
+toilet | het toiletten | туалет | naar, op | | Waar is het toilet? | Где туалет?
+gang | de gangen | коридор | in | | De jassen hangen in de gang. | Куртки висят в коридоре.
+muur | de muren | стена | aan | | Er hangt een schilderij aan de muur. | На стене висит картина.
+vloer | de vloeren | пол | op | plafond | De kinderen zitten op de vloer. | Дети сидят на полу.
+plafond | het plafonds | потолок | aan | vloer | Het plafond is hoog. | Потолок высокий.
+handig | adj | удобный; ловкий | in, met | onhandig | Zo'n kast is heel handig. | Такой шкаф очень удобный.
++onhandig | adj | неудобный; неуклюжий | | handig | Ik ben zo onhandig! | Я такой неуклюжий!
+@g zou, zouden: вежливо и «я бы» | Zou en zouden
+**zou** (ед. число) и **zouden** (мн. число) + инфинитив в конце.
+**Вежливая просьба:** _**Zou** u mij **kunnen helpen**? Zou ik iets mogen vragen?_ Это мягче, чем _Kunt u…?_
+**«Я бы хотел»:** _Ik **zou graag** een kamer **willen huren**._
+**«Я бы…», если бы:** _Als ik rijk **was**, **zou** ik een huis **kopen**._ После _als_ — прошедшее время.
+**Совет:** _Je **zou** met hem **moeten praten**_ — «тебе бы с ним поговорить».
+**Слух, «говорят»:** _Hij zou ziek zijn_ — «он вроде бы болен».
+@t
+Смысл | Пример
+просьба | Zou u dat willen herhalen?
+желание | Ik zou graag koffie willen.
+если бы | Ik zou het niet doen.
+совет | Je zou meer moeten slapen.
+@e
+Zou u mij het adres kunnen sturen? = Не могли бы вы прислать мне адрес?
+Ik zou graag de keuken willen zien. = Я хотел бы посмотреть кухню.
+Als ik tijd had, zou ik vaker koken. = Если бы у меня было время, я бы чаще готовил.
+Wat zou jij doen? = Что бы ты сделал?
+@f
+Ставят _zou_ в обе части: «Als ik rijk zou zijn, zou ik…» возможно, но проще и чаще _Als ik rijk **was**, zou ik…_ И помните: _zou_ — для одного, _zouden_ — для нескольких.
+@x
+c| ___ u mij kunnen helpen? | *Zou / Zal / Zouden | Вежливая просьба, один человек → zou.
+c| ___ jullie even willen wachten? | *Zouden / Zou / Zal | jullie → zouden.
+c| Als ik rijk ___, zou ik een huis kopen. | *was / ben / zal zijn | «Если бы» → прошедшее время.
+c| Ik zou graag koffie ___. | *willen / te willen / wil | В конце инфинитив без te.
+c| Wat ___ jij doen? (что бы ты сделал) | *zou / zal / zouden | «Бы» → zou.
+g| Ik ___ graag een kamer willen huren. | zou | «Я бы хотел» → ik zou graag … willen.
+g| Wij ___ het niet doen. (мы бы) | zouden | wij → zouden.
+m| Скажите вежливее, с _zou_: _Kunt u mij helpen?_ | Zou u mij kunnen helpen? / Zou u me kunnen helpen? | Zou u … kunnen + инфинитив.
+o| Ik zou graag de keuken willen zien. | Я хотел бы посмотреть кухню. | willen zien — в конце.
+t| Что бы ты сделал? | Wat zou je doen? / Wat zou jij doen? | zou + инфинитив.
+@z
+c| Je ziet er moe uit. Je ___ meer moeten slapen. | *zou / zal / zouden | Совет → zou moeten.
+g| Als ik tijd ___, zou ik komen. (hebben) | had | «Если бы» → прошедшее: had.
+o| Zou u mij het adres kunnen sturen? | Не могли бы вы прислать мне адрес? | Zou u … kunnen sturen.
+t| Я хотел бы снять комнату. | Ik zou graag een kamer willen huren. / Ik zou een kamer willen huren. / Ik zou graag een kamer huren. | zou graag … willen huren.
+@d Смотрим квартиру | Карим пришёл на просмотр.
+Mevrouw: Komt u binnen. Dit is de gang. = Проходите. Это коридор.
+*Karim: Dank u. Zou ik eerst de keuken mogen zien? = Спасибо. Можно мне сначала посмотреть кухню?
+Mevrouw: Natuurlijk. Ze is klein, maar handig. = Конечно. Она маленькая, но удобная.
+Karim: En hoeveel slaapkamers zijn er? = А сколько спален?
+Mevrouw: Twee. De badkamer is boven. = Две. Ванная наверху.
+*Karim: Hoeveel is de huur per maand? = Сколько стоит аренда в месяц?
+Mevrouw: Negenhonderd euro, met gas en licht. = Девятьсот евро, с газом и электричеством.
+Karim: En de borg? = А залог?
+Mevrouw: Dat is een maand huur. = Месячная плата.
+*Karim: Ik zou de woning graag willen huren. = Я хотел бы снять эту квартиру.
+Mevrouw: Mooi! Zou u mij uw gegevens kunnen sturen? = Прекрасно! Не могли бы вы прислать мне свои данные?
+@v
+c| Wat wil Karim eerst zien? | *de keuken / de badkamer / de tuin | Zou ik eerst de keuken mogen zien?
+c| Hoeveel is de huur? | *€ 900 / € 700 / € 990 | Negenhonderd euro per maand.
+c| Hoeveel is de borg? | *een maand huur / twee maanden huur / Er is geen borg. | Dat is een maand huur.
+@p
+Hoeveel kamers heeft je woning? = Сколько комнат в твоей квартире? | Drie: een woonkamer en twee slaapkamers. = Три: гостиная и две спальни.
+Hoeveel huur betaal je? = Сколько ты платишь за жильё? | Ik betaal achthonderd euro per maand. = Я плачу восемьсот евро в месяц.
+Wat zou je doen als je rijk was? = Что бы ты сделал, если бы был богат? | Dan zou ik een huis aan zee kopen. = Тогда я бы купил дом у моря.
+Zou u dat willen herhalen? = Не могли бы вы повторить? | Natuurlijk, ik zeg het nog een keer. = Конечно, скажу ещё раз.
+@s Напишите письмо хозяину квартиры: кто вы, что ищете, что хотели бы узнать. | Beste mevrouw Smit, Ik zou graag uw woning willen huren. Ik woon alleen en ik heb een vaste baan. Zou ik zaterdag kunnen komen kijken? Ik zou ook graag willen weten hoe hoog de borg is. Met vriendelijke groet, Karim | Уважаемая госпожа Смит! Я хотел бы снять вашу квартиру. Я живу один, у меня постоянная работа. Можно ли прийти посмотреть в субботу? Также хотел бы узнать, какой залог. С уважением, Карим
+
+@dag 3 | На кухне | Aan tafel
+@w
+bord | het borden | тарелка; доска | op | | Het bord staat op tafel. | Тарелка стоит на столе.
+glas | het glazen | стакан; стекло | uit | | Er staat een glas op tafel. | На столе стоит стакан.
+beker | de bekers | кружка, стаканчик | uit | | Zij drinkt melk uit een beker. | Она пьёт молоко из кружки.
+vork | de vorken | вилка | met | | De vork is gevallen. | Вилка упала.
+mes | het messen | нож | met | | Pas op, het mes is scherp! | Осторожно, нож острый!
+lepel | de lepels | ложка | met | | Soep eet je met een lepel. | Суп едят ложкой.
+bad | het baden | ванна | in | | Ik zit in bad. | Я сижу в ванне.
+stoel | de stoelen | стул | op | | Pak een stoel en ga zitten. | Бери стул и садись.
+bureau | het bureaus | письменный стол; бюро | aan | | Zij zit aan haar bureau. | Она сидит за письменным столом.
+meubel | het meubels | предмет мебели; meubels — мебель | | | Wij hebben nieuwe meubels gekocht. | Мы купили новую мебель.
+heet | adj hete | горячий | | koud | De thee is nog te heet. | Чай ещё слишком горячий.
+aanrecht | het aanrechten | кухонная столешница | op | | De borden staan op het aanrecht. | Тарелки стоят на столешнице.
++schrijftafel | de schrijftafels | письменный стол | aan | | Opa heeft een oude schrijftafel. | У дедушки старый письменный стол.
+@g Перфект с двумя инфинитивами | Dubbele infinitief
+Если у _kunnen, moeten, mogen, willen, laten, zien, horen, gaan, blijven, komen_ есть второй глагол, в перфекте **причастия нет**. Вместо него **два инфинитива** в конце:
+_Ik kan het niet vinden. → Ik heb het niet **kunnen vinden**._
+Без второго глагола — обычное причастие: _Ik heb het niet **gekund**. Ik heb het **gewild**._
+Вспомогательный: обычно _hebben_, с _gaan, blijven, komen_ — _zijn_: _Hij **is** blijven zitten. Zij **is** gaan slapen._
+В придаточном _hebben_ стоит **перед** инфинитивами: _omdat ik het niet **heb kunnen vinden**_.
+В жизни часто проще имперфект: _Ik **kon** het niet vinden._
+@t
+Настоящее | Перфект
+Ik kan niet slapen. | Ik heb niet kunnen slapen.
+Ik moet werken. | Ik heb moeten werken.
+Hij laat zijn jas maken. | Hij heeft zijn jas laten maken.
+Zij gaat slapen. | Zij is gaan slapen.
+Wij blijven zitten. | Wij zijn blijven zitten.
+@e
+Ik heb mijn sleutels niet kunnen vinden. = Я не смог найти ключи.
+Wij hebben lang moeten wachten. = Нам пришлось долго ждать.
+Ik heb haar horen zingen. = Я слышал, как она поёт.
+Hij is op de bank blijven slapen. = Он остался спать на диване.
+@f
+Говорят «Ik heb niet gekund slapen». Есть второй глагол — значит, оба в инфинитиве: _Ik heb niet **kunnen slapen**._
+@x
+c| Ik heb niet ___. | *kunnen slapen / gekund slapen / kunnen geslapen | Есть второй глагол → два инфинитива.
+c| Wij hebben lang ___. | *moeten wachten / gemoeten wachten / moeten gewacht | Два инфинитива.
+c| Hij ___ blijven zitten. | *is / heeft / wordt | blijven → zijn.
+c| Zij heeft haar fiets ___. | *laten maken / gelaten maken / laten gemaakt | laten + инфинитив.
+c| Ik wilde het, maar ik heb het niet ___. | *gekund / kunnen / kan | Второго глагола нет → причастие.
+c| Hij is boos, omdat hij lang ___. | *heeft moeten wachten / moeten wachten heeft / heeft gemoeten wachten | В придаточном heeft перед инфинитивами.
+m| Поставьте в перфект: _Ik kan het niet vinden._ | Ik heb het niet kunnen vinden. | heb … kunnen vinden.
+m| Поставьте в перфект: _Zij moet werken._ | Zij heeft moeten werken. | heeft … moeten werken.
+o| Ik heb het boek niet kunnen vinden. | Я не смог найти книгу. | Два инфинитива — в самый конец.
+t| Нам пришлось ждать. | We hebben moeten wachten. / We moesten wachten. | hebben moeten wachten или имперфект moesten.
+@z
+c| Zij ___ gaan slapen. | *is / heeft / wordt | gaan → zijn.
+m| Поставьте в перфект: _Ik hoor haar zingen._ | Ik heb haar horen zingen. | heb … horen zingen.
+o| Wij hebben lang moeten wachten. | Нам пришлось долго ждать. | moeten wachten — в самый конец.
+t| Я не смог спать. | Ik heb niet kunnen slapen. / Ik kon niet slapen. | heb niet kunnen slapen или имперфект kon.
+@d Обед с приключениями | Даан готовит для гостей.
+Els: Daan, waarom zit je op de vloer? = Даан, почему ты сидишь на полу?
+*Daan: Ik heb een bord laten vallen. = Я уронил тарелку.
+Els: O jee! En waar zijn de messen en vorken? = Ой! А где ножи и вилки?
+*Daan: Die heb ik nog niet kunnen vinden. = Их я пока не смог найти.
+Els: Ze liggen op het aanrecht, naast de glazen. = Они лежат на столешнице, рядом со стаканами.
+Daan: Dank je. Is de soep al heet? = Спасибо. Суп уже горячий?
+Els: Ja, maar er zit geen zout in. = Да, но он не солёный.
+*Daan: Ik heb zo snel moeten koken! = Мне пришлось так быстро готовить!
+Els: Rustig maar. De gasten zijn nog in de tuin blijven zitten. = Спокойно. Гости пока остались сидеть в саду.
+@v
+c| Wat heeft Daan laten vallen? | *een bord / een glas / de soep | Ik heb een bord laten vallen.
+c| Waar liggen de messen? | *op het aanrecht / op de vloer / in de tuin | Ze liggen op het aanrecht.
+c| Wat is er met de soep? | *Er zit geen zout in. / Hij is koud. / Hij is op. | Er zit geen zout in.
+@p
+Heb je goed kunnen slapen? = Ты хорошо спал? | Nee, ik heb niet goed kunnen slapen. = Нет, я плохо спал.
+Wat heb je gisteren moeten doen? = Что тебе пришлось делать вчера? | Ik heb lang moeten werken. = Мне пришлось долго работать.
+Wat staat er op jouw tafel? = Что стоит у тебя на столе? | Er staan een beker en een bord. = Кружка и тарелка.
+Heb je weleens iets duurs laten vallen? = Ты когда-нибудь ронял что-то дорогое? | Ja, ik heb mijn telefoon laten vallen. = Да, я уронил телефон.
+@s Расскажите о неудачном дне: 5 предложений. Используйте kunnen, moeten и laten в перфекте. | Vannacht heb ik niet kunnen slapen. Vanochtend heb ik een glas laten vallen. Ik heb lang op de bus moeten wachten. Op mijn werk heb ik mijn bril niet kunnen vinden. Gelukkig is de dag nu voorbij! | Ночью я не мог спать. Утром уронил стакан. Долго пришлось ждать автобуса. На работе не смог найти очки. К счастью, день уже закончился!
+
+@dag 4 | Сам себя | Zichzelf
+@w
+zichzelf | pron | себя, самого себя | | | Hij praat in zichzelf. | Он разговаривает сам с собой.
+elkaar | pron | друг друга | met, van | | Zij kennen elkaar goed. | Они хорошо знают друг друга.
+wassen | v waste wasten gewassen h | мыть; стирать | | | Hij wast zich met koud water. | Он моется холодной водой.
+spiegel | de spiegels | зеркало | in | | Zij kijkt in de spiegel. | Она смотрится в зеркало.
+ontmoeten | v ontmoette ontmoetten ontmoet h | встречать, знакомиться | | | Waar hebben jullie elkaar ontmoet? | Где вы познакомились?
+rennen | v rende renden gerend hz | бежать, бегать | naar | | Zij rent naar de bus. | Она бежит к автобусу.
+vangen | v ving vingen gevangen h | ловить | | | De poes vangt een muis. | Кошка ловит мышь.
+leiden | v leidde leidden geleid h | вести, руководить | naar | | Deze weg leidt naar het dorp. | Эта дорога ведёт в деревню.
+nuttig | adj | полезный | voor | | Dat is een nuttig boek. | Это полезная книга.
+saai | adj | скучный | | leuk | Wat een saaie film! | Какой скучный фильм!
+geval | het gevallen | случай | in | | In dat geval blijf ik thuis. | В таком случае я остаюсь дома.
+onzeker | adj | неуверенный | over | zeker | Zij is nog onzeker over haar Nederlands. | Она ещё не уверена в своём нидерландском.
+allang | adv | уже давно | | pas | Dat weet ik allang. | Это я уже давно знаю.
++geest | de geesten | дух; призрак | | | In dit kasteel woont een geest. | В этом замке живёт призрак.
++geestelijk | adj | духовный, душевный | | lichamelijk | Geestelijke rust is belangrijk. | Душевный покой важен.
++overvallen | v overviel overvielen overvallen h | застигнуть врасплох; грабить | door | | De regen overviel ons. | Дождь застал нас врасплох.
++overwegen | v overwoog overwogen overwogen h | обдумывать, рассматривать | | | Zij overweegt te verhuizen. | Она подумывает о переезде.
+@g zich, zichzelf, zelf, elkaar; повторение приставок и laten | Zich, zichzelf en elkaar
+**zich** — если глагол возвратный по своей природе: _Hij wast **zich**. Ik voel **me** goed._ Формы: _me, je, zich, ons, je, zich_.
+**zichzelf** — подчёркиваем «именно себя, а не другого»: _Zij ziet **zichzelf** in de spiegel._ Формы: _mezelf, jezelf, zichzelf, onszelf_.
+**zelf** — «сам», без помощи: _Ik doe het **zelf**._
+**elkaar** — «друг друга»: _Wij helpen **elkaar**._
+**Повторение.** Отделяемые: _Ik sta op — opgestaan — op te staan_. Неотделяемые: _Ik ontmoet — ontmoet — te ontmoeten_.
+_overvállen, overwégen_ — ударение на корне, приставка не отделяется: _Ik overweeg het._ А _óvergaan_ отделяется: _De pijn gaat over._
+**laten + инфинитив** без _te_: _Ik laat mijn auto wassen. Laat jezelf niet vergeten!_
+@t
+Кто | обычное | «именно себя»
+ik | me | mezelf
+jij | je | jezelf
+hij, zij | zich | zichzelf
+wij | ons | onszelf
+друг друга | elkaar | —
+@e
+Zij heeft zichzelf Nederlands geleerd. = Она сама выучила нидерландский.
+Ik heb de taart zelf gebakken. = Я сам испёк торт.
+Wij hebben elkaar op het werk ontmoet. = Мы познакомились на работе.
+Hij laat zijn auto wassen. = Ему моют машину.
+@f
+«Мы видимся» и «они любят друг друга» — не _ons_ и не _zich_, а _elkaar_: _Wij zien **elkaar** morgen. Zij houden van **elkaar**._
+@x
+c| Zij ziet ___ in de spiegel. (себя) | *zichzelf / elkaar / zelf | Именно себя → zichzelf.
+c| Wij zien ___ morgen. (друг друга) | *elkaar / ons / zich | Друг друга → elkaar.
+c| Ik heb het ___ gemaakt. (сам) | *zelf / mezelf / zich | Сам, без помощи → zelf.
+c| Hij wast ___ elke ochtend. (моется) | *zich / hem / zijn | Возвратный глагол → zich.
+c| Ik voel ___ niet goed. | *me / zich / mijn | ik → me.
+c| Zij houden van ___. (друг друга) | *elkaar / zich / hen | Друг друга → elkaar.
+g| Hij laat zijn auto ___. (wassen) | wassen | laten + инфинитив без te.
+g| Waar hebben jullie elkaar ___? (ontmoeten) | ontmoet | ont- → без ge-.
+o| Zij hebben elkaar op het werk ontmoet. | Они познакомились на работе. | Причастие — в самый конец.
+t| Я сделал это сам. | Ik heb het zelf gemaakt. / Ik heb het zelf gedaan. / Ik heb dat zelf gemaakt. / Ik heb dat zelf gedaan. | Сам → zelf.
+@z
+c| Ik praat soms in ___. (сам с собой) | *mezelf / zichzelf / elkaar | ik → mezelf.
+c| Ik probeer vroeg ___. | *op te staan / te opstaan / opstaan | Отделяемая приставка: te внутри.
+g| Zij kennen ___ al tien jaar. (друг друга) | elkaar | Друг друга → elkaar.
+t| Мы помогаем друг другу. | We helpen elkaar. | elkaar.
+@d Как вы познакомились? | София расспрашивает Элс.
+*Sofia: Els, waar hebben jij en Jan elkaar ontmoet? = Элс, где вы с Яном познакомились?
+Els: In de regen! Ik rende naar de bus. = Под дождём! Я бежала на автобус.
+Sofia: En toen? = И что?
+*Els: Ik viel, en Jan heeft me overeind geholpen. = Я упала, а Ян помог мне подняться.
+Sofia: Wat romantisch! = Как романтично!
+Els: Nou, ik schaamde me vooral. Mijn jas was vies. = Ну, мне было в основном стыдно. Куртка была грязная.
+Sofia: Heeft hij je jas laten wassen? = Он отдал твою куртку в стирку?
+*Els: Nee, hij heeft hem zelf gewassen. Te heet! = Нет, сам постирал. В слишком горячей воде!
+Sofia: En sindsdien kennen jullie elkaar. = И с тех пор вы знакомы.
+Els: Ja. De jas past nu alleen onze hond. = Да. Куртка теперь впору только нашей собаке.
+@v
+c| Wat deed Els toen ze viel? | *Ze rende naar de bus. / Ze liep naar de film. / Ze waste haar jas. | Ik rende naar de bus.
+c| Wie heeft de jas gewassen? | *Jan / Els / Sofia | Hij heeft hem zelf gewassen.
+c| Wie past de jas nu? | *de hond / Els / Jan | De jas past nu alleen onze hond.
+@p
+Hoe voel je je vandaag? = Как ты себя сегодня чувствуешь? | Ik voel me goed, dank je. = Хорошо, спасибо.
+Waar heb je je beste vriend ontmoet? = Где ты познакомился с лучшим другом? | We hebben elkaar op school ontmoet. = Мы познакомились в школе.
+Kook je zelf? = Ты сам готовишь? | Ja, bijna elke dag. = Да, почти каждый день.
+Wat vind je saai? = Что ты считаешь скучным? | Ik vind wachten heel saai. = Мне очень скучно ждать.
+@s Расскажите, как вы познакомились с другом или партнёром. 5 предложений с elkaar, zelf, zich. | Mijn vriendin en ik hebben elkaar op de markt ontmoet. Zij verkocht zelf kaas. Ik voelde me onzeker, maar ik heb toch iets gezegd. We hebben samen koffie gedronken. Nu zien we elkaar elke dag. | Мы с моей девушкой познакомились на рынке. Она сама продавала сыр. Я чувствовал себя неуверенно, но всё-таки заговорил. Мы вместе выпили кофе. Теперь мы видимся каждый день.
+
+@dag 5 | Моя семья и мой дом | Mijn familie en mijn huis
+@w
+familie | de families | родня, семья (все родственники) | van | | Mijn familie woont in Polen. | Моя родня живёт в Польше.
+gezin | het gezinnen | семья (родители и дети) | in | | Zij komt uit een groot gezin. | Она из большой семьи.
+dochter | de dochters | дочь | van | zoon | Hun dochter studeert in Leiden. | Их дочь учится в Лейдене.
+oom | de ooms | дядя | | tante | Mijn oom heeft een boerderij. | У моего дяди ферма.
+tante | de tantes | тётя | | oom | Mijn tante bakt lekkere taarten. | Моя тётя печёт вкусные торты.
+neef | de neven | двоюродный брат; племянник | | nicht | Mijn neef woont in Gent. | Мой двоюродный брат живёт в Генте.
+nicht | de nichten | двоюродная сестра; племянница | | neef | Mijn nicht is net getrouwd. | Моя двоюродная сестра только что вышла замуж.
+grootvader | de grootvaders | дедушка (официально) | | grootmoeder | Haar grootvader was koning. | Её дедушка был королём.
+grootmoeder | de grootmoeders | бабушка (официально) | | grootvader | Mijn grootmoeder is negentig. | Моей бабушке девяносто.
+grootouders | de mv | бабушка и дедушка | bij | kleinkinderen | Wij logeren bij onze grootouders. | Мы гостим у бабушки с дедушкой.
+schoonvader | de schoonvaders | свёкор; тесть | | schoonmoeder | Mijn schoonvader kookt graag. | Мой тесть любит готовить.
+schoonmoeder | de schoonmoeders | свекровь; тёща | | schoonvader | Haar schoonmoeder is heel aardig. | Её свекровь очень приятная.
+kleinkind | het kleinkinderen | внук или внучка | van | | Oma heeft vijf kleinkinderen. | У бабушки пятеро внуков.
+zwager | de zwagers | брат мужа или жены; муж сестры | | schoonzus | Mijn zwager werkt in de bouw. | Мой зять работает на стройке.
+schoonzus | de schoonzussen | сестра мужа или жены; жена брата | | zwager | Mijn schoonzus komt uit Spanje. | Моя невестка из Испании.
++kleindochter | de kleindochters | внучка | van | kleinzoon | Hun kleindochter is drie. | Их внучке три года.
++kleinzoon | de kleinzonen | внук | van | kleindochter | Opa speelt met zijn kleinzoon. | Дедушка играет с внуком.
++schoondochter | de schoondochters | невестка (жена сына) | van | schoonzoon | Zij helpt haar schoondochter. | Она помогает невестке.
++schoonzoon | de schoonzonen | зять (муж дочери) | van | schoondochter | Hun schoonzoon is arts. | Их зять — врач.
++schoonouders | de mv | родители мужа или жены | bij | | Zondag eten we bij mijn schoonouders. | В воскресенье мы едим у родителей жены.
++overgrootvader | de overgrootvaders | прадедушка | | | Mijn overgrootvader was matroos. | Мой прадедушка был матросом.
+@g Рассказ о родных и о доме | Vertellen over familie en huis
+**Чей?** — предлог **van** или **-s** после имени: _de zus van Daan = Daans zus; mijn moeders huis_. После _a, i, o, u, y_ — апостроф: _Anna's kamer_.
+**gezin** — родители и дети, **familie** — вся родня.
+**schoon-** — родня мужа или жены, **groot-** и **klein-** — через поколение: _grootvader, kleinkind_.
+**Что где стоит:** не «есть», а _staan, liggen, hangen, zitten_: _**Er staat** een stoel in de kamer. **Er hangt** een spiegel aan de muur. **Er ligt** een boek op tafel._
+**Порядок рассказа:** _eerst, dan, daarna, ten slotte_. После них сразу глагол: _Daarna **komt** de keuken._
+@t
+Что | Глагол | Пример
+стоит на ножках или дне | staan | Er staat een kast.
+лежит | liggen | Er ligt een brief.
+висит | hangen | Er hangt een lamp.
+внутри чего-то | zitten | Er zit melk in het glas.
+@e
+De broer van mijn vader is mijn oom. = Брат моего отца — мой дядя.
+Karims zus woont in Gent. = Сестра Карима живёт в Генте.
+In de woonkamer staan een bank en twee stoelen. = В гостиной стоят диван и два стула.
+Aan de muur hangt een foto van mijn grootouders. = На стене висит фотография бабушки с дедушкой.
+@f
+«Семья» — два слова. _Mijn familie komt zondag_ — придёт вся родня. О муже и детях: _mijn gezin_. Ещё: _neef_ — и племянник, и двоюродный брат.
+@x
+c| De broer van mijn moeder is mijn ___. | *oom / neef / zwager | Брат матери — дядя: oom.
+c| De dochter van mijn oom is mijn ___. | *nicht / tante / dochter | Дочь дяди — nicht.
+c| De moeder van mijn man is mijn ___. | *schoonmoeder / grootmoeder / tante | Мать мужа → schoonmoeder.
+c| Vader, moeder en twee kinderen: een ___ van vier. | *gezin / familie / groep | Родители и дети → gezin.
+c| Er ___ een spiegel aan de muur. | *hangt / ligt / staat | На стене висит → hangen.
+c| Er ___ een brief op tafel. | *ligt / staat / hangt | Письмо лежит → liggen.
+c| Er ___ melk in het glas. | *zit / staat / ligt | Внутри → zitten.
+m| Скажите короче, с _-s_: _de zus van Daan_ | Daans zus | Имя + s.
+o| In de woonkamer staan twee stoelen. | В гостиной стоят два стула. | Место — глагол — предмет.
+t| Моя тётя живёт в Генте. | Mijn tante woont in Gent. | tante — всегда с de, mijn без изменений.
+@z
+c| Het kind van mijn dochter is mijn ___. | *kleinkind / neef / schoonzoon | Ребёнок дочери → kleinkind.
+c| Daarna ___ de keuken. | *komt / zij komt / komen | После daarna сразу глагол, de keuken — единственное число.
+m| Скажите короче, с апострофом: _de kamer van Anna_ | Anna's kamer | После a — апостроф + s.
+t| На стене висит зеркало. | Aan de muur hangt een spiegel. / Er hangt een spiegel aan de muur. | hangen, aan de muur.
+@d Новая квартира Карима | Карим рассказывает о доме и родных.
+*Tekst: Sinds een maand woon ik in Utrecht. = Уже месяц я живу в Утрехте.
+Tekst: Eerst kom je in de gang, daar hangen de jassen. = Сначала попадаешь в коридор, там висят куртки.
+Tekst: Dan komt de woonkamer, met een grote bank. = Потом гостиная с большим диваном.
+*Tekst: Aan de muur hangt een foto van mijn grootouders. = На стене висит фотография бабушки с дедушкой.
+Tekst: De keuken is klein, maar er staat een tafel voor vier. = Кухня маленькая, но там стоит стол на четверых.
+Tekst: Mijn oom en mijn neef hebben me geholpen. = Мне помогли дядя и двоюродный брат.
+*Tekst: Mijn schoonzus heeft de muren geel geschilderd. = Жена брата покрасила стены в жёлтый.
+Tekst: Alleen de badkamer is nog niet klaar. = Только ванная ещё не готова.
+Tekst: Volgende week komt de hele familie eten. = На следующей неделе вся родня придёт на обед.
+Tekst: Ik hoop dat er genoeg stoelen zijn! = Надеюсь, стульев хватит!
+@v
+c| Wat hangt er aan de muur? | *een foto / een spiegel / een jas | Een foto van mijn grootouders.
+c| Wie heeft de muren geschilderd? | *zijn schoonzus / zijn oom / zijn neef | Mijn schoonzus heeft de muren geel geschilderd.
+c| Wat is er nog niet klaar? | *de badkamer / de keuken / de gang | Alleen de badkamer is nog niet klaar.
+@p
+Heb je een grote familie? = У тебя большая родня? | Ja, ik heb vier ooms en zes tantes. = Да, у меня четыре дяди и шесть тёть.
+Hoe ziet je woonkamer eruit? = Как выглядит твоя гостиная? | Er staat een blauwe bank en er hangen veel foto's. = Там стоит синий диван и висит много фотографий.
+Heb je broers of zussen? = У тебя есть братья или сёстры? | Ik heb een broer en een schoonzus. = У меня есть брат и невестка.
+Wat is je favoriete plek in huis? = Какое твоё любимое место в доме? | De keuken, want daar is het altijd warm. = Кухня, потому что там всегда тепло.
+@s Расскажите о своей семье и квартире: 7–8 предложений. | Ik woon met mijn gezin in Leiden. Wij hebben een dochter en een zoon. Onze woning heeft vier kamers. In de woonkamer staan een grote tafel en zes stoelen. Aan de muur hangen foto's van onze familie. Mijn schoonmoeder komt elke week bij ons eten. Mijn neef woont vlak bij ons. Volgend jaar gaan we verhuizen, want we zouden graag een tuin willen. | Я живу со своей семьёй в Лейдене. У нас дочь и сын. В нашей квартире четыре комнаты. В гостиной стоят большой стол и шесть стульев. На стене висят фотографии родных. Моя тёща каждую неделю приходит к нам на обед. Мой двоюродный брат живёт рядом с нами. В следующем году мы переедем, потому что хотели бы сад.
