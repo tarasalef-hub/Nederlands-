@@ -27,7 +27,7 @@ onderweg | adv | в пути, по дороге | naar | | Ik ben al onderweg. |
 +hemel | de hemels | небо | in, aan | | De hemel is blauw. | Небо голубое.
 +natuur | de - | природа | in | | Wij wandelen graag in de natuur. | Мы любим гулять на природе.
 +boot | de boten | лодка, корабль | met | | Wij gaan met de boot. | Мы поплывём на корабле.
-+weg | adv | прочь; нет на месте; де weg — дорога | | | Mijn telefoon is weg! | Мой телефон пропал!
++weg | adv | прочь; нет на месте; de weg — дорога | | | Mijn telefoon is weg! | Мой телефон пропал!
 @g Предлоги achter, door, langs, na | Voorzetsels
 **achter** — «за» (где?): _achter de kerk_. Противоположность — _voor_: _voor het huis_ — «перед домом».
 **door** — «через, сквозь»: _door het bos, door de stad_. Ещё «из-за» и «кем»: _door de regen; geschreven door mijn oma_.
