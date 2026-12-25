@@ -91,7 +91,7 @@ rechts | adv | справа, направо | van | links | Het toilet is rechts
 > Zit je liever rechts? = Тебе лучше сидеть справа?
 > Rechts van mij zat Anna. = Справа от меня сидела Анна.
 rechtdoor | adv | прямо | | | Ga hier rechtdoor. | Идите здесь прямо.
-> Moeten we nog verder rechtdoor? = Нам ещё дальше прямо?
+> Moeten we hier ook rechtdoor? = Здесь нам тоже прямо?
 > Wij reden een uur rechtdoor. = Мы час ехали прямо.
 beneden | adv | внизу, на нижнем этаже | | boven | Oma slaapt beneden. | Бабушка спит внизу.
 > Wie is er beneden? = Кто там внизу?
@@ -105,7 +105,7 @@ tussen | prep | между | | | De tafel staat tussen twee stoelen. | Стол 
 rondom | prep | вокруг | | | Rondom het huis staan bomen. | Вокруг дома растут деревья.
 > Is er een muur rondom de tuin? = Вокруг сада есть стена?
 > Wij zaten rondom de tafel. = Мы сидели вокруг стола.
-verdieping | de verdiepingen | этаж | op | | De tweede verdieping is van ons. | Второй этаж наш.
+verdieping | de verdiepingen | этаж | op | | De hele verdieping is van ons. | Весь этаж наш.
 > Op welke verdieping woon je? = На каком этаже ты живёшь?
 > Het oude gebouw had vier verdiepingen. = В старом здании было четыре этажа.
 wc | de wc's | туалет | naar, op | | De wc is boven. | Туалет наверху.
@@ -174,3 +174,775 @@ schoonmaken | v maakte-schoon maakten-schoon schoongemaakt h | убирать, �
 > Kun jij de badkamer schoonmaken? = Можешь убрать в ванной?
 > Ik heb de ramen schoongemaakt. = Я помыл окна.
 +lawaaierig | adj | шумный | | stil | De kinderen zijn vandaag lawaaierig. | Дети сегодня шумные.
+@dag 5 | Еда и вкус | Eten en smaak
+@w
+groente | de groenten | овощи | | | De groente is vers. | Овощи свежие.
+> Welke groente eet je graag? = Какие овощи ты любишь?
+> Wij aten vlees met verse groenten. = Мы ели мясо со свежими овощами.
+aardappel | de aardappelen | картофелина; aardappelen — картошка | | | De aardappel is nog te hard. | Картошка ещё слишком твёрдая.
+> Kook je aardappelen vanavond? = Ты сегодня вечером варишь картошку?
+> Vroeger aten we elke dag aardappelen. = Раньше мы каждый день ели картошку.
+ui | de uien | лук | met | | De ui ligt naast de tomaat. | Лук лежит рядом с помидором.
+> Wil je haring met ui? = Хочешь селёдку с луком?
+> Van de rode uien moest ik huilen. = От красного лука у меня текли слёзы.
+wortel | de wortels | морковь; корень | | | Een wortel is goed voor je ogen. | Морковь полезна для глаз.
+> Eet je paard graag wortels? = Твоя лошадь любит морковь?
+> De wortel van de boom was heel dik. = Корень дерева был очень толстым.
+paprika | de paprika's | сладкий перец | | | De rode paprika is zoet. | Красный перец сладкий.
+> Doe je paprika in de soep? = Ты кладёшь в суп сладкий перец?
+> Ik heb drie groene paprika's gesneden. = Я нарезал три зелёных перца.
+kool | de kolen | капуста | | | De kool staat op het fornuis. | Капуста стоит на плите.
+> Vind je kool niet lekker? = Ты не любишь капусту?
+> Op het land stonden grote witte kolen. = В поле росла крупная белокочанная капуста.
+bloemkool | de bloemkolen | цветная капуста | | | De bloemkool kost twee euro. | Цветная капуста стоит два евро.
+> Eten we vanavond bloemkool? = Мы сегодня едим цветную капусту?
+> De verse bloemkolen waren al op. = Свежая цветная капуста уже закончилась.
+biet | de bieten | свёкла | | | De biet is rood van binnen. | Свёкла внутри красная.
+> Zit er biet in deze soep? = В этом супе есть свёкла?
+> Oma kookte rode bieten met ui. = Бабушка варила красную свёклу с луком.
+druif | de druiven | виноград, виноградина | | | De druif is nog zuur. | Виноградина ещё кислая.
+> Wil je blauwe of witte druiven? = Хочешь чёрный или белый виноград?
+> Van zoete druiven maken ze wijn. = Из сладкого винограда делают вино.
+bes | de bessen | ягода | | | De bes is nog groen. | Ягода ещё зелёная.
+> Kun je deze bessen eten? = Эти ягоды можно есть?
+> Wij hebben rode bessen in het bos gevonden. = Мы нашли в лесу красные ягоды.
+vlees | het - | мясо | | | Het vlees ligt in de koelkast. | Мясо лежит в холодильнике.
+> Eet je geen vlees? = Ты не ешь мяса?
+> De hond kreeg een groot stuk vlees. = Собаке дали большой кусок мяса.
+ham | de hammen | ветчина | met | | Ik wil een broodje met ham. | Я хочу бутерброд с ветчиной.
+> Is de ham nog vers? = Ветчина ещё свежая?
+> Er hingen grote hammen in de winkel. = В магазине висели большие окорока.
+boterham | de boterhammen | бутерброд, ломтик хлеба | met | | Ik eet elke ochtend een boterham. | Я каждое утро ем бутерброд.
+> Is de boterham met kaas voor mij? = Бутерброд с сыром — мне?
+> Zij nam vier boterhammen mee naar school. = Она взяла в школу четыре бутерброда.
+taart | de taarten | торт, пирог | | | De taart is voor oma. | Торт для бабушки.
+> Wil je een stuk taart? = Хочешь кусок торта?
+> Anna heeft twee lekkere taarten gebakken. = Анна испекла два вкусных торта.
+dessert | het desserts | десерт | als | | Het dessert komt zo. | Десерт сейчас будет.
+> Wat wil je als dessert? = Что ты хочешь на десерт?
+> Wij hebben twee desserts gegeten! = Мы съели два десерта!
+chocola | de - | шоколад | | | De chocola ligt in de kast. | Шоколад лежит в шкафу.
+> Vind je witte chocola niet lekker? = Тебе не нравится белый шоколад?
+> De kinderen hebben alle chocola opgegeten. = Дети съели весь шоколад.
+snoep | het - | конфеты, сладости | | | Het snoep is voor de kinderen. | Конфеты для детей.
+> Eet je niet te veel snoep? = Ты не слишком много ешь сладкого?
+> Opa had altijd snoep in zijn jas. = У дедушки в куртке всегда были конфеты.
+honing | de - | мёд | met | | De honing is van de boer. | Мёд от фермера.
+> Wil je thee met honing? = Хочешь чаю с мёдом?
+> Hij at brood met honing. = Он ел хлеб с мёдом.
+drank | de dranken | напиток | | | Koffie is een warme drank. | Кофе — горячий напиток.
+> Is de drank voor het feest? = Напитки для праздника?
+> De koude dranken stonden in de kelder. = Холодные напитки стояли в подвале.
+koffie | de - | кофе | | | De koffie is klaar. | Кофе готов.
+> Drink je geen koffie? = Ты не пьёшь кофе?
+> Wij hebben samen koffie gedronken. = Мы вместе выпили кофе.
+thee | de - | чай | | | De thee is nog heet. | Чай ещё горячий.
+> Wil je thee of koffie? = Хочешь чаю или кофе?
+> Ik dronk groene thee met citroen. = Я пил зелёный чай с лимоном.
+limonade | de limonades | лимонад, напиток из сиропа | | | De limonade is te zoet. | Лимонад слишком сладкий.
+> Willen de kinderen limonade? = Дети хотят лимонада?
+> Oma maakte limonade van bessen. = Бабушка делала лимонад из ягод.
+sap | het sappen | сок | van | | Het sap staat in de koelkast. | Сок стоит в холодильнике.
+> Drink je graag sap van appels? = Ты любишь яблочный сок?
+> Verse sappen waren daar duur. = Свежие соки там были дорогими.
+peper | de - | перец (специя) | | | De peper staat op tafel. | Перец стоит на столе.
+> Zit er veel peper in? = Там много перца?
+> Ik heb peper en zout vergeten. = Я забыл перец и соль.
+smaak | de smaken | вкус | van | | De smaak van deze kaas is goed. | У этого сыра хороший вкус.
+> Welke smaak wil je? = Какой вкус ты хочешь?
+> Er waren twintig smaken thee. = Было двадцать вкусов чая.
+smaken | v smaakte smaakten gesmaakt h | быть на вкус; нравиться (о еде) | naar | | De soep smaakt naar ui. | У супа вкус лука.
+> Smaakt de taart goed? = Торт вкусный?
+> Heeft het eten gesmaakt? = Еда понравилась?
+bitter | adj | горький | | zoet | Koffie zonder suiker is bitter. | Кофе без сахара горький.
+> Vind je bittere chocola lekker? = Ты любишь горький шоколад?
+> Zij dronk bitter bier. = Она пила горькое пиво.
+pittig | adj | острый (о еде) | | | De soep is te pittig. | Суп слишком острый.
+> Eet je graag pittige worst? = Ты любишь острую колбасу?
+> Wij aten pittig vlees met rijst. = Мы ели острое мясо с рисом.
+vers | adj | свежий | | oud | De vis is vandaag vers. | Рыба сегодня свежая.
+> Heeft u ook vers brood? = У вас есть и свежий хлеб?
+> Zij kocht verse melk bij de boer. = Она купила свежее молоко у фермера.
+gaar | adj | готовый (сваренный, прожаренный) | | rauw | De aardappelen zijn gaar. | Картошка сварилась.
+> Is het vlees al gaar? = Мясо уже готово?
+> De gare aardappelen lagen op mijn bord. = Готовая картошка лежала у меня на тарелке.
+rauw | adj | сырой | | gaar | De kip is nog rauw. | Курица ещё сырая.
+> Eet je rauwe vis? = Ты ешь сырую рыбу?
+> De hond kreeg rauw vlees. = Собаке дали сырое мясо.
+vet | adj | жирный; het vet — жир | | | Patat is lekker, maar vet. | Картошка фри вкусная, но жирная.
+> Eet je niet te veel vet vlees? = Ты не слишком много ешь жирного мяса?
+> Na het bakken had ik vette handen. = После жарки у меня были жирные руки.
+koel | adj | прохладный | | warm | In de kelder is het koel. | В подвале прохладно.
+> Ligt de wijn wel koel? = Вино точно в прохладе?
+> Het was een koele avond in mei. = Был прохладный майский вечер.
+vloeibaar | adj | жидкий | | | De honing is nog vloeibaar. | Мёд ещё жидкий.
+> Is de boter al vloeibaar? = Масло уже растаяло?
+> Oma deed vloeibare honing in de thee. = Бабушка положила в чай жидкий мёд.
+smal | adj | узкий | | breed | De keuken is lang en smal. | Кухня длинная и узкая.
+> Is deze straat niet te smal? = Эта улица не слишком узкая?
+> Wij liepen over een smalle weg. = Мы шли по узкой дороге.
+braden | v braadde braadden gebraden h | жарить (мясо) | in | | Ik braad het vlees in boter. | Я жарю мясо на масле.
+> Braadt zij de kip in de oven? = Она запекает курицу в духовке?
+> Oma heeft een gans gebraden. = Бабушка зажарила гуся.
+pan | de pannen | кастрюля; сковорода | in | | De pan is nog heet. | Сковорода ещё горячая.
+> Wat zit er in die grote pan? = Что в той большой кастрюле?
+> De zware pannen stonden op het fornuis. = Тяжёлые кастрюли стояли на плите.
+vuur | het vuren | огонь | op | | Zet de pan op het vuur. | Поставь кастрюлю на огонь.
+> Is het vuur al uit? = Огонь уже погас?
+> De soep stond op een laag vuur. = Суп стоял на медленном огне.
+kraan | de kranen | кран | onder, uit | | De kraan is dicht. | Кран закрыт.
+> Drink je water uit de kraan? = Ты пьёшь воду из-под крана?
+> De oude kranen in de badkamer waren kapot. = Старые краны в ванной были сломаны.
+bijvoorbeeld | adv | например | | | Eet eens iets anders, bijvoorbeeld vis. | Съешь что-нибудь другое, например рыбу.
+> Kun je bijvoorbeeld maandag komen? = Можешь прийти, например, в понедельник?
+> Ik kocht veel fruit, bijvoorbeeld druiven. = Я купил много фруктов, например виноград.
+dezelfde | pron | тот же самый (о de-словах) | als | ander | Wij wonen in dezelfde straat. | Мы живём на одной и той же улице.
+> Heb je dezelfde jas als ik? = У тебя такая же куртка, как у меня?
+> Hij droeg elke dag dezelfde schoenen. = Он каждый день носил одни и те же туфли.
++gebak | het - | пирожные, выпечка | bij | | Wil je gebak bij de koffie? | Хочешь пирожное к кофе?
++vlaai | de vlaaien | открытый пирог с фруктами | met | | Op haar verjaardag aten wij vlaai met kersen. | На её день рождения мы ели пирог с вишней.
++deeg | het - | тесто | van | | Ik maak deeg voor het brood. | Я делаю тесто для хлеба.
++pap | de - | каша (на молоке) | | | Het kind eet warme pap. | Ребёнок ест тёплую кашу.
++regenboog | de regenbogen | радуга | | | Na de regen zagen we een regenboog. | После дождя мы увидели радугу.
+@dag 6 | Одежда и покупки | Kleding en winkelen
+@w
+kleding | de - | одежда (в целом) | | | De kleding is hier te duur. | Одежда здесь слишком дорогая.
+> Verkopen ze hier ook kleding? = Здесь продают и одежду?
+> Zij droeg altijd donkere kleding. = Она всегда носила тёмную одежду.
+trui | de truien | свитер | | | De trui is lekker warm. | Свитер приятно тёплый.
+> Is die blauwe trui van jou? = Тот синий свитер твой?
+> Oma maakte truien van wol. = Бабушка вязала шерстяные свитера.
+vest | het vesten | кофта (на пуговицах или молнии) | | | Het vest hangt op de stoel. | Кофта висит на стуле.
+> Trek je een vest aan? = Наденешь кофту?
+> Hij kocht twee grijze vesten. = Он купил две серые кофты.
+blouse | de blouses | блузка | | | De witte blouse past bij je rok. | Белая блузка подходит к твоей юбке.
+> Heb je ook een groene blouse? = У тебя есть и зелёная блузка?
+> Er hingen tien blouses in de kast. = В шкафу висело десять блузок.
+T-shirt | het T-shirts | футболка | | | Het T-shirt is te klein. | Футболка мала.
+> Waar is mijn witte T-shirt? = Где моя белая футболка?
+> Hij droeg twee T-shirts onder zijn trui. = Под свитером у него были две футболки.
+pak | het pakken | костюм; пачка, упаковка | | | Het donkere pak staat je goed. | Тёмный костюм тебе идёт.
+> Kun je een pak melk meenemen? = Можешь захватить пакет молока?
+> De mannen droegen dure pakken. = Мужчины были в дорогих костюмах.
+onderbroek | de onderbroeken | трусы | | | De onderbroek ligt bij de sokken. | Трусы лежат рядом с носками.
+> Heb je genoeg onderbroeken bij je? = У тебя с собой достаточно трусов?
+> Ik kocht drie zwarte onderbroeken. = Я купил трое чёрных трусов.
+riem | de riemen | ремень; поводок | | | De riem is te lang. | Ремень слишком длинный.
+> Draag je geen riem? = Ты не носишь ремня?
+> De honden liepen aan korte riemen. = Собаки шли на коротких поводках.
+sjaal | de sjaals | шарф | | | De sjaal is van wol. | Шарф шерстяной.
+> Neem je een sjaal mee? = Возьмёшь с собой шарф?
+> Zij droeg altijd mooie sjaals. = Она всегда носила красивые шарфы.
+handschoen | de handschoenen | перчатка | | | De handschoen ligt op straat. | Перчатка лежит на улице.
+> Draag je warme handschoenen? = Ты носишь тёплые перчатки?
+> Ik heb mijn handschoenen in de bus gelaten. = Я оставил перчатки в автобусе.
+paraplu | de paraplu's | зонт | | | De paraplu staat in de gang. | Зонт стоит в коридоре.
+> Heb je geen paraplu bij je? = У тебя нет с собой зонта?
+> Op het plein zag ik honderd zwarte paraplu's. = На площади я видел сотню чёрных зонтов.
+leer | het - | кожа (материал) | van | | Het leer is mooi bruin. | Кожа красивого коричневого цвета.
+> Is dit echt leer? = Это настоящая кожа?
+> Zijn laarzen waren van zwart leer. = Его сапоги были из чёрной кожи.
+ring | de ringen | кольцо | | | De ring is van mijn oma. | Кольцо моей бабушки.
+> Draag je geen ring? = Ты не носишь кольца?
+> Zij droeg altijd veel dure ringen. = Она всегда носила много дорогих колец.
+oorbel | de oorbellen | серьга | | | De oorbel is heel licht. | Серьга очень лёгкая.
+> Zijn die blauwe oorbellen nieuw? = Те синие серёжки новые?
+> Hij gaf haar oorbellen voor haar verjaardag. = Он подарил ей серёжки на день рождения.
+sieraad | het sieraden | украшение | | | Het sieraad is heel oud. | Украшение очень старое.
+> Draag je graag sieraden? = Ты любишь носить украшения?
+> De koningin droeg dure sieraden. = Королева носила дорогие украшения.
+parfum | het parfums | духи | | | Het parfum is een cadeau. | Духи — это подарок.
+> Gebruik je parfum? = Ты пользуешься духами?
+> Zij kocht altijd dure Franse parfums. = Она всегда покупала дорогие французские духи.
+cosmetica | de - | косметика | | | De cosmetica is in deze winkel goedkoop. | Косметика в этом магазине дешёвая.
+> Verkoopt u ook cosmetica? = Вы продаёте и косметику?
+> Zij werkte in een winkel met cosmetica. = Она работала в магазине косметики.
+nagellak | de - | лак для ногтей | | | De nagellak is nog nat. | Лак ещё не высох.
+> Heb je rode nagellak? = У тебя есть красный лак для ногтей?
+> Zij droeg nooit nagellak op haar werk. = Она никогда не красила ногти на работу.
+kam | de kammen | расчёска | | | De kam ligt voor de spiegel. | Расчёска лежит перед зеркалом.
+> Heb je een kam voor mij? = У тебя найдётся для меня расчёска?
+> In de badkamer lagen drie oude kammen. = В ванной лежали три старые расчёски.
+kammen | v kamde kamden gekamd h | причёсывать, расчёсывать | | | Ik kam mijn haar elke ochtend. | Я причёсываюсь каждое утро.
+> Kamt hij zijn baard ook? = Он и бороду расчёсывает?
+> Mama heeft het haar van Sofia gekamd. = Мама расчесала Софии волосы.
+verven | v verfde verfden geverfd h | красить | | | Ik verf de deur groen. | Я крашу дверь в зелёный цвет.
+> Verft zij haar haar zelf? = Она сама красит волосы?
+> Wij hebben de muren wit geverfd. = Мы покрасили стены в белый цвет.
+vies | adj vieze | грязный; противный | | schoon | Je handen zijn vies. | У тебя грязные руки.
+> Is die vieze trui van jou? = Тот грязный свитер твой?
+> De soep had een vieze smaak. = У супа был противный вкус.
+afdrogen | v droogde-af droogden-af afgedroogd h | вытирать насухо | | | Hij droogt de borden af. | Он вытирает тарелки.
+> Kun jij de glazen afdrogen? = Можешь вытереть стаканы?
+> Ik heb de pannen niet afgedroogd. = Я не вытер кастрюли.
+kopje | het kopjes | чашка | | | Het kopje staat op tafel. | Чашка стоит на столе.
+> Wil je een kopje thee? = Хочешь чашку чая?
+> De kleine kopjes stonden in de kast. = Маленькие чашки стояли в шкафу.
+bestek | het - | столовые приборы | | | Het bestek ligt in de keuken. | Приборы лежат на кухне.
+> Is er genoeg bestek voor iedereen? = Приборов хватит на всех?
+> Wij gebruikten het mooie bestek met Kerstmis. = На Рождество мы доставали красивые приборы.
+blikje | het blikjes | банка (напитка, консервов) | | | Het blikje is nog vol. | Банка ещё полная.
+> Wil je een blikje bier? = Хочешь банку пива?
+> Er lagen oude blikjes op straat. = На улице валялись старые банки.
+schaar | de scharen | ножницы | | | De schaar ligt naast het papier. | Ножницы лежат рядом с бумагой.
+> Heb je een grote schaar? = У тебя есть большие ножницы?
+> Op school hadden we kleine scharen. = В школе у нас были маленькие ножницы.
+plank | de planken | полка; доска | op | | De boeken staan op de plank. | Книги стоят на полке.
+> Past dit boek op de plank? = Эта книга поместится на полке?
+> Hij heeft drie lange planken gekocht. = Он купил три длинные доски.
+verkoper | de verkopers | продавец | | verkoopster | De verkoper helpt een klant. | Продавец помогает покупателю.
+> Waar is de verkoper? = Где продавец?
+> De aardige verkopers waren al naar huis. = Приветливые продавцы уже ушли домой.
+verkoopster | de verkoopsters | продавщица | | verkoper | De verkoopster zoekt mijn maat. | Продавщица ищет мой размер.
+> Kan de verkoopster u helpen? = Вам поможет продавщица?
+> De jonge verkoopsters hadden het druk. = Молодые продавщицы были очень заняты.
+klant | de klanten | покупатель, клиент | | | De klant wil een andere kleur. | Покупатель хочет другой цвет.
+> Bent u hier een vaste klant? = Вы здесь постоянный покупатель?
+> Er stonden veel klanten bij de kassa. = У кассы стояло много покупателей.
+kassa | de kassa's | касса | bij, aan | | De kassa is naast de deur. | Касса рядом с дверью.
+> Kan ik bij de kassa betalen? = Можно заплатить на кассе?
+> Alle drie de kassa's waren dicht. = Все три кассы были закрыты.
+paskamer | de paskamers | примерочная | in | | De paskamer is achter in de winkel. | Примерочная в глубине магазина.
+> Is er een paskamer vrij? = Есть свободная примерочная?
+> De smalle paskamers waren allemaal vol. = Все узкие примерочные были заняты.
+geld | het - | деньги | voor | | Ik heb geen geld bij me. | У меня нет с собой денег.
+> Is het geld voor de reis? = Деньги на поездку?
+> Zij had weinig geld voor eten. = У неё было мало денег на еду.
+portemonnee | de portemonnees | кошелёк | in | | De portemonnee zit in mijn tas. | Кошелёк у меня в сумке.
+> Is dit uw portemonnee? = Это ваш кошелёк?
+> In de tram lagen twee portemonnees. = В трамвае лежали два кошелька.
+korting | de kortingen | скидка | op | | De korting is twintig euro. | Скидка двадцать евро.
+> Is er korting op deze schoenen? = На эти туфли есть скидка?
+> Vorige week waren er grote kortingen. = На прошлой неделе были большие скидки.
+aanbieding | de aanbiedingen | акция, выгодное предложение | in | | De kaas is in de aanbieding. | Сыр по акции.
+> Zijn er nog goede aanbiedingen? = Есть ещё хорошие акции?
+> Zij kocht de jas in de aanbieding. = Она купила куртку по акции.
+halen | v haalde haalden gehaald h | сходить за чем-то, принести, взять | van, uit | | Ik haal even brood. | Я схожу за хлебом.
+> Haalt Jan de kinderen van school? = Ян заберёт детей из школы?
+> Wij hebben medicijnen voor oma gehaald. = Мы сходили бабушке за лекарствами.
+bekijken | v bekeek bekeken bekeken h | рассматривать, осматривать | | | Ik bekijk de foto's. | Я рассматриваю фотографии.
+> Bekijkt zij de woning vandaag? = Она сегодня смотрит квартиру?
+> Wij bekeken alle schilderijen in het museum. = Мы посмотрели все картины в музее.
+bioscoop | de bioscopen | кинотеатр | in, naar | | Wij gaan naar de bioscoop. | Мы идём в кино.
+> Draait die film nog in de bioscoop? = Тот фильм ещё идёт в кино?
+> Vroeger had de stad drie kleine bioscopen. = Раньше в городе было три маленьких кинотеатра.
+interesseren | v interesseerde interesseerden geïnteresseerd h | интересовать; zich interesseren voor — интересоваться | voor | | Ik interesseer me voor muziek. | Я интересуюсь музыкой.
+> Interesseert dat je niet? = Тебе это неинтересно?
+> Hij interesseerde zich voor oude boeken. = Он интересовался старыми книгами.
+organiseren | v organiseerde organiseerden georganiseerd h | организовывать | voor | | Ik organiseer een feest voor mijn zus. | Я устраиваю праздник для сестры.
+> Wie organiseert het concert? = Кто организует концерт?
+> Zij hebben een reis naar Texel georganiseerd. = Они организовали поездку на Тексел.
+schreeuwen | v schreeuwde schreeuwden geschreeuwd h | кричать | tegen | | Ik schreeuw nooit tegen mijn kinderen. | Я никогда не кричу на своих детей.
+> Waarom schreeuwt hij zo? = Почему он так кричит?
+> De meeuwen schreeuwden boven het strand. = Над пляжем кричали чайки.
+nieuwsgierig | adj | любопытный | naar | | Ik ben nieuwsgierig naar het nieuws. | Мне интересно узнать новости.
+> Ben je niet nieuwsgierig? = Тебе не любопытно?
+> De nieuwsgierige kat keek in de doos. = Любопытная кошка заглянула в коробку.
+plotseling | adv | внезапно, вдруг | | | Plotseling ging het licht uit. | Внезапно погас свет.
+> Waarom stop je zo plotseling? = Почему ты так резко остановился?
+> De bus stopte plotseling. = Автобус внезапно остановился.
++stropdas | de stropdassen | галстук | | | Hij draagt nooit een stropdas. | Он никогда не носит галстук.
++beha | de beha's | бюстгальтер | | | De beha ligt bij de onderbroeken. | Бюстгальтер лежит рядом с трусами.
++ketting | de kettingen | цепочка, ожерелье; цепь | | | Zij draagt een ketting om haar hals. | У неё на шее цепочка.
++armband | de armbanden | браслет | | | De armband zit om haar pols. | Браслет у неё на запястье.
++lippenstift | de lippenstiften | губная помада | | | Er zit lippenstift op je kopje. | У тебя на чашке помада.
++oogschaduw | de - | тени для век | | | Zij gebruikt blauwe oogschaduw. | Она красит веки синими тенями.
++mascara | de - | тушь для ресниц | | | Van mascara worden je wimpers zwart. | От туши ресницы становятся чёрными.
++prinses | de prinsessen | принцесса | | | De prinses woont in een groot huis. | Принцесса живёт в большом доме.
++kaars | de kaarsen | свеча | | | Er staan zestig kaarsen op de taart! | На торте шестьдесят свечей!
+@dag 7 | Природа и погода | Natuur en weer
+@w
+boom | de bomen | дерево | in, onder | | De boom is heel oud. | Дерево очень старое.
+> Zit er een kat in de boom? = На дереве сидит кошка?
+> Achter het huis stonden hoge bomen. = За домом стояли высокие деревья.
+plant | de planten | растение | | | De plant heeft water nodig. | Растению нужна вода.
+> Staan er planten in je kamer? = У тебя в комнате есть растения?
+> Alle groene planten stonden bij het raam. = Все зелёные растения стояли у окна.
+planten | v plantte plantten geplant h | сажать (растения) | in | | Ik plant een boom in de tuin. | Я сажаю дерево в саду.
+> Plant zij ook rozen? = Она сажает и розы?
+> Opa heeft gisteren tomaten geplant. = Дедушка вчера посадил помидоры.
+groeien | v groeide groeiden gegroeid z | расти | in | | Het gras groeit snel. | Трава быстро растёт.
+> Groeien hier geen druiven? = Здесь не растёт виноград?
+> Wat ben jij gegroeid! = Как ты вырос!
+plukken | v plukte plukten geplukt h | срывать, собирать (цветы, плоды) | | | Ik pluk bloemen voor mijn moeder. | Я собираю цветы для мамы.
+> Plukt oma de kersen zelf? = Бабушка сама собирает вишню?
+> Wij hebben appels geplukt. = Мы собирали яблоки.
+kruiden | de mv | специи; травы | | | De kruiden staan op de plank. | Специи стоят на полке.
+> Welke kruiden zitten er in de soep? = Какие специи в супе?
+> Zij deed verse kruiden op de vis. = Она посыпала рыбу свежими травами.
+landschap | het landschappen | пейзаж, ландшафт | | | Het landschap is hier prachtig. | Пейзаж здесь великолепный.
+> Hou je van dit landschap? = Ты любишь этот пейзаж?
+> Op oude schilderijen zie je Nederlandse landschappen. = На старых картинах видны нидерландские пейзажи.
+berg | de bergen | гора | op, in | | De berg is erg hoog. | Гора очень высокая.
+> Zijn er bergen in Nederland? = В Нидерландах есть горы?
+> Wij wandelden door de hoge bergen. = Мы ходили по высоким горам.
+veld | het velden | поле | op, in | | Het veld is geel van de bloemen. | Поле жёлтое от цветов.
+> Wie loopt daar op het veld? = Кто там идёт по полю?
+> Wij fietsten langs groene velden. = Мы ехали мимо зелёных полей.
+kust | de kusten | побережье | aan | | Zij wonen aan de kust. | Они живут на побережье.
+> Is de kust ver van hier? = Побережье далеко отсюда?
+> Wij reisden langs de kusten van Spanje. = Мы ездили вдоль берегов Испании.
+zand | het - | песок | in | | Het zand is warm. | Песок тёплый.
+> Zit er zand in je schoen? = У тебя песок в туфле?
+> De kinderen speelden in het natte zand. = Дети играли в мокром песке.
+golf | de golven | волна | | | De golf is hoger dan ik. | Волна выше меня.
+> Zijn de golven vandaag hoog? = Волны сегодня высокие?
+> De kinderen speelden in de hoge golven. = Дети играли в высоких волнах.
+diep | adj | глубокий | | ondiep | Het water is hier diep. | Здесь глубоко.
+> Is de gracht erg diep? = Канал очень глубокий?
+> Zij viel in een diepe slaap. = Она погрузилась в глубокий сон.
+ondiep | adj | мелкий, неглубокий | | diep | De rivier is hier ondiep. | Река здесь мелкая.
+> Is het bad ondiep genoeg voor kinderen? = Бассейн достаточно мелкий для детей?
+> De kinderen speelden in het ondiepe water. = Дети играли на мелководье.
+veraf | adv | далеко | | dichtbij | De zee is niet veraf. | Море недалеко.
+> Is de winkel veraf? = Магазин далеко?
+> Het dorp lag te veraf voor een wandeling. = Деревня была слишком далеко для прогулки.
+dichtbij | adv | близко, рядом | | veraf | Mijn school is dichtbij. | Моя школа рядом.
+> Is er een café dichtbij? = Поблизости есть кафе?
+> De bus stopte heel dichtbij. = Автобус остановился совсем рядом.
+omhoog | adv | вверх | | omlaag | Kijk eens omhoog! | Посмотри-ка вверх!
+> Kun je je arm omhoog doen? = Можешь поднять руку вверх?
+> De kat liep langs de muur omhoog. = Кошка полезла вверх по стене.
+omlaag | adv | вниз | | omhoog | Doe je hand maar omlaag. | Можешь опустить руку.
+> Gaat deze trap omlaag? = Эта лестница ведёт вниз?
+> De bladeren vielen langzaam omlaag. = Листья медленно падали вниз.
+seizoen | het seizoenen | время года, сезон | in | | Het seizoen begint in mei. | Сезон начинается в мае.
+> Hou je van dit seizoen? = Ты любишь это время года?
+> Alle vier de seizoenen zijn mooi. = Все четыре времени года прекрасны.
+zonnig | adj | солнечный | | bewolkt | Morgen wordt het zonnig. | Завтра будет солнечно.
+> Is je kamer zonnig? = Твоя комната солнечная?
+> Het was een mooie, zonnige dag. = Был прекрасный солнечный день.
+bewolkt | adj | облачный | | zonnig | Het is de hele dag bewolkt. | Весь день облачно.
+> Is het morgen ook bewolkt? = Завтра тоже будет облачно?
+> Onder een bewolkte hemel liepen wij naar huis. = Мы шли домой под облачным небом.
+somber | adj | мрачный, пасмурный | | vrolijk | Het weer is vandaag somber. | Погода сегодня пасмурная.
+> Waarom kijk je zo somber? = Почему ты смотришь так мрачно?
+> Het was een sombere dag in november. = Был пасмурный ноябрьский день.
+wolk | de wolken | облако, туча | in | | De wolk ziet eruit als een schaap. | Облако похоже на овцу.
+> Zie je die donkere wolken? = Видишь те тёмные тучи?
+> De zon verscheen tussen de wolken. = Между облаками показалось солнце.
+mist | de - | туман | in, door | | De mist hangt boven het veld. | Туман висит над полем.
+> Fiets je graag in de mist? = Ты любишь ездить на велосипеде в тумане?
+> Door de mist zagen wij niets. = Из-за тумана мы ничего не видели.
+sneeuw | de - | снег | in | | De sneeuw is wit en koud. | Снег белый и холодный.
+> Ligt er sneeuw in de tuin? = В саду лежит снег?
+> De kinderen speelden in de verse sneeuw. = Дети играли в свежем снегу.
+sneeuwen | v sneeuwde sneeuwden gesneeuwd h | идти (о снеге) | | | In januari sneeuwt het soms. | В январе иногда идёт снег.
+> Gaat het morgen sneeuwen? = Завтра пойдёт снег?
+> Vannacht heeft het gesneeuwd. = Ночью шёл снег.
+vriezen | v vroor vroren gevroren h | морозить (о погоде) | | dooien | Het vriest vannacht. | Ночью будет мороз.
+> Vriest het buiten? = На улице мороз?
+> Vorige week heeft het hard gevroren. = На прошлой неделе был сильный мороз.
+dooien | v dooide dooiden gedooid h | таять, оттаивать (о погоде) | | vriezen | Het dooit sinds gisteren. | Со вчерашнего дня оттепель.
+> Gaat het morgen dooien? = Завтра будет оттепель?
+> Na een week vriezen dooide het. = После недели мороза началась оттепель.
+ijs | het - | лёд; мороженое | | | Het ijs is nog niet dik genoeg. | Лёд ещё недостаточно толстый.
+> Wil je ijs met slagroom? = Хочешь мороженого со взбитыми сливками?
+> Wij liepen over het ijs naar de boot. = Мы шли по льду к лодке.
+schaatsen | v schaatste schaatsten geschaatst hz | кататься на коньках | op | | Ik schaats elke winter. | Я каждую зиму катаюсь на коньках.
+> Schaatst je dochter goed? = Твоя дочь хорошо катается на коньках?
+> Wij schaatsten op de gracht. = Мы катались на коньках по каналу.
+branden | v brandde brandden gebrand h | гореть | | | Het vuur brandt goed. | Огонь хорошо горит.
+> Brandt het licht nog boven? = Наверху ещё горит свет?
+> De kaarsen hebben de hele avond gebrand. = Свечи горели весь вечер.
+haard | de haarden | камин | bij | | De haard brandt in de woonkamer. | В гостиной горит камин.
+> Zit je graag bij de haard? = Ты любишь сидеть у камина?
+> In oude huizen waren grote haarden. = В старых домах были большие камины.
+deken | de dekens | одеяло | onder | | De deken ligt op het bed. | Одеяло лежит на кровати.
+> Heb je nog een deken nodig? = Тебе нужно ещё одно одеяло?
+> Wij sliepen onder warme dekens. = Мы спали под тёплыми одеялами.
+wekker | de wekkers | будильник | | | De wekker gaat om zes uur. | Будильник звонит в шесть.
+> Heb je de wekker niet gehoord? = Ты не слышал будильника?
+> Alle wekkers gingen om zes uur. = Все будильники зазвонили в шесть.
+wakker worden | v werd-wakker werden-wakker wakker_geworden z | просыпаться | van | slapen | Ik word altijd vroeg wakker. | Я всегда просыпаюсь рано.
+> Hoe laat wil je wakker worden? = Во сколько ты хочешь проснуться?
+> Zij is van de regen wakker geworden. = Она проснулась от дождя.
+rusten | v rustte rustten gerust h | отдыхать | | | Ik rust even op de bank. | Я немного отдохну на диване.
+> Rust oma nog? = Бабушка ещё отдыхает?
+> Na het eten hebben we gerust. = После еды мы отдохнули.
+terras | het terrassen | терраса, столики на улице | op | | Het terras is vandaag open. | Терраса сегодня открыта.
+> Zullen we op het terras zitten? = Посидим на террасе?
+> Op zonnige terrassen dronken mensen koffie. = На солнечных террасах люди пили кофе.
+zwempak | het zwempakken | купальник | | | Mijn zwempak is nog nat. | Мой купальник ещё мокрый.
+> Heb je het zwempak ingepakt? = Ты положила купальник?
+> Vroeger waren zwempakken heel lang. = Раньше купальники были очень длинными.
+handdoek | de handdoeken | полотенце | | | De handdoek ligt op het zand. | Полотенце лежит на песке.
+> Heb je een droge handdoek? = У тебя есть сухое полотенце?
+> Alle grote handdoeken waren nat. = Все большие полотенца были мокрыми.
+zonnescherm | het zonneschermen | навес, маркиза от солнца | onder | | Het zonnescherm is oranje. | Навес оранжевый.
+> Doe je het zonnescherm omlaag? = Опустишь навес?
+> Wij zaten onder grote zonneschermen. = Мы сидели под большими навесами.
+bal | de ballen | мяч | met | | De bal ligt in het water. | Мяч лежит в воде.
+> Speelt de hond met de bal? = Собака играет с мячом?
+> De kinderen hadden drie gekleurde ballen. = У детей было три цветных мяча.
+sporten | v sportte sportten gesport h | заниматься спортом | | | Ik sport twee keer per week. | Я занимаюсь спортом два раза в неделю.
+> Sport je broer ook? = Твой брат тоже занимается спортом?
+> Vroeger heeft zij veel gesport. = Раньше она много занималась спортом.
+bruin worden | v werd-bruin werden-bruin bruin_geworden z | загорать, становиться загорелым | | | Ik word snel bruin. | Я быстро загораю.
+> Wil je bruin worden? = Ты хочешь загореть?
+> Zij is op vakantie bruin geworden. = Она загорела в отпуске.
+spullen | de mv | вещи | | | De spullen liggen op de grond. | Вещи лежат на полу.
+> Heb je al je spullen bij je? = У тебя все вещи с собой?
+> Zij verkocht oude spullen op het plein. = Она продавала на площади старые вещи.
+uitpakken | v pakte-uit pakten-uit uitgepakt h | распаковывать | | inpakken | Ik pak de dozen uit. | Я распаковываю коробки.
+> Mag ik mijn cadeau uitpakken? = Можно развернуть подарок?
+> Zij heeft haar spullen uitgepakt. = Она распаковала свои вещи.
+vertrek | het - | отправление, отъезд | voor | aankomst | Het vertrek is om negen uur. | Отправление в девять.
+> Hoe laat is het vertrek? = Во сколько отправление?
+> Voor ons vertrek dronken wij koffie. = Перед отъездом мы выпили кофе.
+aankomst | de - | прибытие, приезд | na | vertrek | De aankomst is om vijf uur. | Прибытие в пять.
+> Bel je na je aankomst? = Позвонишь после приезда?
+> Na onze aankomst begon het te regenen. = После нашего приезда пошёл дождь.
+terugkomen | v kwam-terug kwamen-terug teruggekomen z | возвращаться | van, uit | weggaan | Ik kom zondag terug. | Я вернусь в воскресенье.
+> Wanneer wil je terugkomen? = Когда ты хочешь вернуться?
+> Zij is bruin van vakantie teruggekomen. = Она вернулась из отпуска загорелой.
+wegrijden | v reed-weg reden-weg weggereden z | уезжать (на транспорте) | | aankomen | De bus rijdt net weg. | Автобус как раз отъезжает.
+> Kunnen we nu wegrijden? = Мы можем сейчас уехать?
+> De trein is zonder mij weggereden. = Поезд уехал без меня.
+doorgaan | v ging-door gingen-door doorgegaan z | продолжать(ся); состояться | met | stoppen | Wij gaan met de les door. | Мы продолжаем урок.
+> Kan het feest doorgaan? = Праздник может состояться?
+> Het concert is niet doorgegaan. = Концерт не состоялся.
+later | adv | позже, потом | | eerder | Ik bel je later. | Я позвоню тебе позже.
+> Kun je iets later komen? = Можешь прийти чуть позже?
+> Later kwam Anna ook. = Позже пришла и Анна.
+een beetje | adv | немного | | veel | Het regent een beetje. | Идёт небольшой дождь.
+> Is de soep een beetje te zout? = Суп немного пересолен?
+> Zij was een beetje moe. = Она немного устала.
+speciaal | adj | особый, специальный | voor | gewoon | Ik heb dit speciaal voor jou gemaakt. | Я сделал это специально для тебя.
+> Is dit een speciale dag? = Это особый день?
+> Hij kocht een speciaal cadeau. = Он купил особенный подарок.
+zacht | adj | мягкий; тихий | | hard | Het bed is lekker zacht. | Кровать приятно мягкая.
+> Is je deken niet zacht? = У тебя одеяло не мягкое?
+> In het café speelden ze zachte muziek. = В кафе играла тихая музыка.
+ruiken | v rook roken geroken h | пахнуть; нюхать | naar, aan | | Ik ruik aan de roos. | Я нюхаю розу.
+> Ruikt het hier naar vis? = Здесь пахнет рыбой?
+> De keuken rook naar verse koffie. = На кухне пахло свежим кофе.
+zingen | v zong zongen gezongen h | петь | | | Ik zing graag in de badkamer. | Я люблю петь в ванной.
+> Zingt je zus ook? = Твоя сестра тоже поёт?
+> De vogels zongen de hele ochtend. = Птицы пели всё утро.
+dansen | v danste dansten gedanst h | танцевать | met | | Ik dans niet zo goed. | Я не очень хорошо танцую.
+> Danst Karim met Sofia? = Карим танцует с Софией?
+> Wij hebben de hele nacht gedanst. = Мы танцевали всю ночь.
+zetten | v zette zetten gezet h | ставить | op, in | | Ik zet de bloemen op tafel. | Я ставлю цветы на стол.
+> Zet jij je fiets in de gang? = Ты ставишь велосипед в коридор?
+> Hij heeft de borden op het aanrecht gezet. = Он поставил тарелки на столешницу.
+opzetten | v zette-op zetten-op opgezet h | надевать (шапку, очки); ставить (чайник, палатку) | | | Ik zet mijn bril op. | Я надеваю очки.
+> Moet ik een muts opzetten? = Мне надеть шапку?
+> Hij heeft zijn hoed opgezet. = Он надел шляпу.
+uittrekken | v trok-uit trokken-uit uitgetrokken h | снимать (одежду) | | aantrekken | Zij trekt haar jas uit. | Она снимает куртку.
+> Moet ik mijn schoenen uittrekken? = Мне снять туфли?
+> Ik heb mijn natte sokken uitgetrokken. = Я снял мокрые носки.
+afwassen | v waste-af wasten-af afgewassen h | мыть посуду | | | Ik was de kopjes af. | Я мою чашки.
+> Wie gaat er vanavond afwassen? = Кто сегодня вечером моет посуду?
+> Jan heeft de pannen afgewassen. = Ян вымыл кастрюли.
+voordoen | v deed-voor deden-voor voorgedaan h | показывать, как делать | aan | | De leraar doet de oefening voor. | Учитель показывает, как делать упражнение.
+> Kunt u dat nog eens voordoen? = Можете показать ещё раз?
+> Zij heeft het aan ons voorgedaan. = Она показала нам, как это делается.
+uitleggen | v legde-uit legden-uit uitgelegd h | объяснять | aan | | Hij legt het plan aan ons uit. | Он объясняет нам план.
+> Kun je dit woord uitleggen? = Можешь объяснить это слово?
+> Ik heb het drie keer uitgelegd. = Я объяснил это три раза.
+voorlezen | v las-voor lazen-voor voorgelezen h | читать вслух | aan | | Ik lees de brief voor. | Я читаю письмо вслух.
+> Wil je de kinderen voorlezen? = Почитаешь детям вслух?
+> Opa heeft gisteren voorgelezen. = Дедушка вчера читал вслух.
+opzoeken | v zocht-op zochten-op opgezocht h | искать (в словаре, в интернете); навещать | in | | Ik zoek het adres op. | Я ищу адрес.
+> Kun je dat woord even opzoeken? = Можешь посмотреть то слово в словаре?
+> Zij heeft haar oude leraar opgezocht. = Она навестила своего старого учителя.
+onthouden | v onthield onthielden onthouden h | запоминать, помнить | | vergeten | Ik onthoud nooit namen. | Я никогда не запоминаю имена.
+> Onthoudt hij mijn verjaardag? = Он помнит мой день рождения?
+> Zij onthield alle nieuwe woorden. = Она запомнила все новые слова.
+opletten | v lette-op letten-op opgelet h | быть внимательным, следить | | | Let op, de weg is nat! | Осторожно, дорога мокрая!
+> Kun je beter opletten? = Можешь быть внимательнее?
+> Ik heb in de les niet opgelet. = На уроке я был невнимателен.
+oppassen | v paste-op pasten-op opgepast h | быть осторожным; присматривать | op, voor | | Pas op voor de hond! | Осторожно, собака!
+> Kun jij vanavond oppassen? = Можешь сегодня вечером присмотреть за детьми?
+> Oma heeft gisteren opgepast. = Бабушка вчера присматривала за детьми.
+uitkijken | v keek-uit keken-uit uitgekeken h | быть осторожным; ждать с нетерпением | naar | | Ik kijk naar de vakantie uit. | Я с нетерпением жду отпуска.
+> Kun je niet uitkijken? = Ты не можешь быть осторожнее?
+> Zij heeft naar dit feest uitgekeken. = Она с нетерпением ждала этого праздника.
+afvallen | v viel-af vielen-af afgevallen z | худеть; опадать | | | Ik val af door het sporten. | Я худею благодаря спорту.
+> Wil je echt afvallen? = Ты правда хочешь похудеть?
+> Zij is vijf kilo afgevallen. = Она похудела на пять килограммов.
+besluiten | v besloot besloten besloten h | решать, принять решение | over | | Ik besluit morgen. | Я решу завтра.
+> Besluit zij alleen over de vakantie? = Она одна решает насчёт отпуска?
+> Wij besloten thuis te blijven. = Мы решили остаться дома.
++voorspellen | v voorspelde voorspelden voorspeld h | предсказывать, прогнозировать | | | Ze voorspellen sneeuw voor morgen. | На завтра обещают снег.
++zonsopgang | de zonsopgangen | восход солнца | bij | | Bij zonsopgang waren wij op het strand. | На восходе солнца мы были на пляже.
++opgang | de - | восход, подъём | | ondergang | De opgang van de zon was prachtig. | Восход солнца был великолепен.
++ondergang | de - | заход (солнца); гибель | | opgang | Wij keken naar de ondergang van de zon. | Мы смотрели на закат солнца.
++eb | de - | отлив | bij | vloed | Bij eb is het strand heel breed. | В отлив пляж очень широкий.
++vloed | de - | прилив | bij | eb | Bij vloed komt het water tot hier. | В прилив вода доходит досюда.
++struik | de struiken | куст | in | | De vogels zitten in de struiken. | Птицы сидят в кустах.
++vaas | de vazen | ваза | in | | Zet de rozen in de vaas. | Поставь розы в вазу.
++heuvel | de heuvels | холм | op | | De kerk staat op een heuvel. | Церковь стоит на холме.
++bloeien | v bloeide bloeiden gebloeid h | цвести | | | In april bloeien de tulpen. | В апреле цветут тюльпаны.
++triest | adj | печальный | | vrolijk | Dat is een triest verhaal. | Это печальная история.
++vorst | de - | мороз | | | Door de vorst ligt er ijs op de weg. | Из-за мороза на дороге лёд.
++skiën | v skiede skieden geskied hz | кататься на лыжах | | | Wij skiën elk jaar in de bergen. | Мы каждый год катаемся в горах на лыжах.
++kunstmatig | adj | искусственный | | | Dit licht is kunstmatig. | Это искусственный свет.
++krom | adj | кривой | | recht | Deze boom is helemaal krom. | Это дерево совсем кривое.
+@dag 8 | Город и дорога | Stad en verkeer
+@w
+bushalte | de bushaltes | автобусная остановка | bij, op | | De bushalte is voor de winkel. | Остановка перед магазином.
+> Is er een bushalte dichtbij? = Поблизости есть остановка?
+> Bij alle bushaltes stonden mensen. = На всех остановках стояли люди.
+kaartje | het kaartjes | билет | voor, naar | | Een kaartje naar Leiden, alstublieft. | Один билет до Лейдена, пожалуйста.
+> Heb je het kaartje voor de trein? = Билет на поезд у тебя?
+> Ik heb twee kaartjes voor de film gekocht. = Я купил два билета в кино.
+vertraging | de vertragingen | опоздание, задержка | door | | De vertraging is tien minuten. | Опоздание десять минут.
+> Heeft de trein vertraging? = Поезд опаздывает?
+> Door de sneeuw waren er grote vertragingen. = Из-за снега были большие задержки.
+reiziger | de reizigers | пассажир, путешественник | | | De reiziger wacht op de tram. | Пассажир ждёт трамвай.
+> Zijn er veel reizigers in de trein? = В поезде много пассажиров?
+> Alle reizigers uit het vliegtuig waren moe. = Все пассажиры самолёта устали.
+vliegveld | het vliegvelden | аэропорт | bij, naar | | Het vliegveld is ver van de stad. | Аэропорт далеко от города.
+> Hoe kom ik bij het vliegveld? = Как мне попасть в аэропорт?
+> De nieuwe vliegvelden waren enorm. = Новые аэропорты были огромными.
+vliegtuig | het vliegtuigen | самолёт | met, in | | Het vliegtuig vertrekt om zes uur. | Самолёт вылетает в шесть.
+> Ben je bang in het vliegtuig? = Тебе страшно в самолёте?
+> Er vlogen drie vliegtuigen boven zee. = Над морем летели три самолёта.
+schip | het schepen | корабль | met, op | | Het schip komt uit Polen. | Корабль из Польши.
+> Werkt hij op een groot schip? = Он работает на большом корабле?
+> Er lagen twee grote schepen voor de kust. = У берега стояли два больших корабля.
+varen | v voer voeren gevaren hz | плыть (на судне), ходить под парусом | naar, over | | Ik vaar graag met een kleine boot. | Я люблю плавать на маленькой лодке.
+> Vaart dit schip naar Texel? = Этот корабль идёт на Тексел?
+> Wij voeren langzaam langs de duinen. = Мы медленно плыли вдоль дюн.
+buitenland | het - | заграница | in, naar | binnenland | Hij werkt in het buitenland. | Он работает за границей.
+> Ga je vaak naar het buitenland? = Ты часто ездишь за границу?
+> Zij heeft lang in het buitenland gewoond. = Она долго жила за границей.
+binnenland | het - | внутренняя часть страны; своя страна | in | buitenland | In het binnenland is het warmer. | В глубине страны теплее.
+> Blijven jullie in het binnenland? = Вы останетесь внутри страны?
+> Wij reisden door het binnenland van Spanje. = Мы путешествовали по внутренним районам Испании.
+buitenlander | de buitenlanders | иностранец | | | De buitenlander leert Nederlands. | Иностранец учит нидерландский.
+> Ben jij ook een buitenlander? = Ты тоже иностранец?
+> Er werkten veel buitenlanders in de fabriek. = На заводе работало много иностранцев.
+wereld | de werelden | мир | in, van | | De wereld is groot. | Мир большой.
+> Wat is het mooiste land van de wereld? = Какая страна самая красивая в мире?
+> Zij heeft de hele wereld gezien. = Она повидала весь мир.
+verkeer | het - | движение (транспорта) | in | | Het verkeer is hier druk. | Здесь оживлённое движение.
+> Is er veel verkeer op de weg? = На дороге много машин?
+> Door het drukke verkeer kwam ik te laat. = Из-за интенсивного движения я опоздал.
+file | de files | пробка (на дороге) | in | | Er staat een file op de weg. | На дороге пробка.
+> Sta je weer in de file? = Ты снова стоишь в пробке?
+> Gisteren waren er lange files. = Вчера были длинные пробки.
+verkeerslicht | het verkeerslichten | светофор | bij | | Het verkeerslicht is groen. | На светофоре зелёный.
+> Moet ik bij het verkeerslicht links? = Мне у светофора налево?
+> Alle verkeerslichten waren kapot. = Все светофоры не работали.
+stoplicht | het stoplichten | светофор (разг.) | bij, voor | | Het stoplicht staat op rood. | На светофоре красный.
+> Is er een stoplicht bij de school? = У школы есть светофор?
+> Wij wachtten lang voor het stoplicht. = Мы долго ждали у светофора.
+ongeluk | het ongelukken | авария, несчастный случай; несчастье | door | | Het ongeluk is bij de brug gebeurd. | Авария случилась у моста.
+> Heb je een ongeluk gehad? = Ты попал в аварию?
+> Hier gebeurden vaak zware ongelukken. = Здесь часто случались тяжёлые аварии.
+botsen | v botste botsten gebotst hz | столкнуться, врезаться | tegen, op | | Soms bots ik tegen een stoel. | Иногда я натыкаюсь на стул.
+> Botst die auto niet tegen de muur? = Та машина не врежется в стену?
+> Twee auto's zijn op de brug gebotst. = На мосту столкнулись две машины.
+voetganger | de voetgangers | пешеход | | | De voetganger loopt op de stoep. | Пешеход идёт по тротуару.
+> Zie je die voetganger niet? = Ты не видишь того пешехода?
+> Twee oude voetgangers wachtten bij het stoplicht. = Два пожилых пешехода ждали у светофора.
+stoep | de stoepen | тротуар | op | | De stoep is hier smal. | Тротуар здесь узкий.
+> Mag je op de stoep fietsen? = По тротуару можно ездить на велосипеде?
+> De oude stoepen waren te smal voor twee mensen. = Старые тротуары были слишком узкими для двоих.
+brug | de bruggen | мост | over, op | | De brug is open. | Мост разведён.
+> Moeten we over de brug? = Нам надо через мост?
+> De oude bruggen in de stad zijn mooi. = Старые мосты в городе красивые.
+kanaal | het kanalen | канал | langs, in | | Het kanaal is hier diep. | Канал здесь глубокий.
+> Loopt dit pad langs het kanaal? = Эта тропинка идёт вдоль канала?
+> Op de smalle kanalen voeren kleine boten. = По узким каналам плавали маленькие лодки.
+pad | het paden | тропинка, дорожка | op, langs | | Het pad gaat door het bos. | Тропинка идёт через лес.
+> Is dit het pad naar zee? = Это тропинка к морю?
+> Wij liepen over natte paden. = Мы шли по мокрым тропинкам.
+rondlopen | v liep-rond liepen-rond rondgelopen h | прогуливаться, ходить (где-то) | in | | Ik loop graag in de stad rond. | Я люблю гулять по городу.
+> Wil je hier nog even rondlopen? = Хочешь ещё немного здесь походить?
+> Hij heeft de hele middag rondgelopen. = Он весь день после обеда прогуливался.
+bezienswaardigheid | de bezienswaardigheden | достопримечательность | | | De kerk is een bezienswaardigheid. | Церковь — достопримечательность.
+> Is het museum ook een bezienswaardigheid? = Музей — тоже достопримечательность?
+> Wij hebben alle bezienswaardigheden gezien. = Мы видели все достопримечательности.
+historisch | adj | исторический | | | De stad heeft een historisch centrum. | В городе исторический центр.
+> Is die brug historisch? = Тот мост исторический?
+> Wij bezochten historische gebouwen. = Мы посещали исторические здания.
+bezoeken | v bezocht bezochten bezocht h | посещать, навещать | | | Ik bezoek elke zondag mijn ouders. | Каждое воскресенье я навещаю родителей.
+> Bezoekt zij het museum ook? = Она тоже пойдёт в музей?
+> Vorig jaar bezochten wij Gent. = В прошлом году мы посетили Гент.
+bevinden | v bevond bevonden bevonden h zich | находиться (официально) | in, op | | Het toilet bevindt zich beneden. | Туалет находится внизу.
+> Waar bevindt u zich nu? = Где вы сейчас находитесь?
+> De kelder bevond zich onder de keuken. = Подвал находился под кухней.
+stadhuis | het stadhuizen | ратуша, мэрия | op, in | | Het stadhuis staat op het plein. | Ратуша стоит на площади.
+> Zijn zij op het stadhuis getrouwd? = Они расписались в мэрии?
+> Oude stadhuizen zijn vaak prachtig. = Старые ратуши часто великолепны.
+gemeente | de gemeenten | муниципалитет, городские власти | bij, van | | De gemeente stuurt mij een brief. | Муниципалитет присылает мне письмо.
+> Werk je bij de gemeente? = Ты работаешь в муниципалитете?
+> De kleine gemeenten hadden weinig geld. = У маленьких муниципалитетов было мало денег.
+buurt | de buurten | район, окрестность; in de buurt — поблизости | in | | De buurt is rustig. | Район спокойный.
+> Is er een school in de buurt? = Поблизости есть школа?
+> In oude buurten zijn de straten smal. = В старых районах улицы узкие.
+wijk | de wijken | городской район, квартал | in | | De nieuwe wijk ligt bij het bos. | Новый район расположен у леса.
+> In welke wijk woon je? = В каком районе ты живёшь?
+> In die wijken stonden hoge flats. = В тех районах стояли многоэтажки.
+flat | de flats | многоэтажный дом; квартира в нём | in | | De flat heeft twaalf verdiepingen. | В доме двенадцать этажей.
+> Woon je in een flat? = Ты живёшь в многоэтажке?
+> Vroeger stonden hier geen hoge flats. = Раньше здесь не было высоких домов.
+voordeur | de voordeuren | входная дверь | aan, voor | | De voordeur is dicht. | Входная дверь закрыта.
+> Staat er iemand voor de voordeur? = Кто-то стоит у входной двери?
+> Alle voordeuren in de straat waren groen. = Все входные двери на улице были зелёными.
+buren | de mv | соседи | van, bij | | De buren zijn aardig. | Соседи приятные.
+> Ken je je nieuwe buren al? = Ты уже знаешь новых соседей?
+> Wij hebben bij de buren gegeten. = Мы поели у соседей.
+buurvrouw | de buurvrouwen | соседка | van, bij | | De buurvrouw heeft drie katten. | У соседки три кошки.
+> Hoe heet je buurvrouw? = Как зовут твою соседку?
+> De twee buurvrouwen praatten op de stoep. = Две соседки разговаривали на тротуаре.
+groeten | v groette groetten gegroet h | здороваться, приветствовать | | | Ik groet altijd de buren. | Я всегда здороваюсь с соседями.
+> Groet hij je niet? = Он с тобой не здоровается?
+> Zij heeft ons vriendelijk gegroet. = Она приветливо с нами поздоровалась.
+zwaaien | v zwaaide zwaaiden gezwaaid h | махать (рукой) | naar | | Ik zwaai naar mijn dochter. | Я машу дочке.
+> Zwaait oma naar ons? = Бабушка нам машет?
+> De kinderen zwaaiden naar de trein. = Дети махали поезду.
+markt | de markten | рынок | op, naar | | De markt is op zaterdag. | Рынок по субботам.
+> Ga je vandaag naar de markt? = Ты идёшь сегодня на рынок?
+> Op de grote markten was alles goedkoop. = На больших рынках всё было дёшево.
+bakkerij | de bakkerijen | пекарня, булочная | bij, in | | De bakkerij is al open. | Булочная уже открыта.
+> Ruik je de bakkerij? = Чувствуешь, как пахнет из пекарни?
+> In kleine bakkerijen was het brood beter. = В маленьких пекарнях хлеб был лучше.
+slager | de slagers | мясник; мясной магазин | bij, naar | | De slager heeft vandaag korting. | У мясника сегодня скидка.
+> Koop je vlees bij de slager? = Ты покупаешь мясо у мясника?
+> Vroeger waren hier vijf goede slagers. = Раньше здесь было пять хороших мясников.
+tas | de tassen | сумка | in | | De tas is te zwaar. | Сумка слишком тяжёлая.
+> Wat zit er in je tas? = Что у тебя в сумке?
+> Zij droeg twee volle tassen. = Она несла две полные сумки.
+postkantoor | het postkantoren | почта (отделение) | op, naar | | Het postkantoor is naast de bank. | Почта рядом с банком.
+> Is het postkantoor nog open? = Почта ещё открыта?
+> De oude postkantoren zijn nu cafés. = В старых почтовых отделениях теперь кафе.
+post | de - | почта (письма) | met, bij | | De post komt om elf uur. | Почта приходит в одиннадцать.
+> Is er post voor mij? = Для меня есть почта?
+> De kaart kwam met de post. = Открытка пришла по почте.
+brievenbus | de brievenbussen | почтовый ящик | in | | De brievenbus is vol. | Почтовый ящик полон.
+> Zit er iets in de brievenbus? = В почтовом ящике что-нибудь есть?
+> Vroeger stonden hier rode brievenbussen. = Раньше здесь стояли красные почтовые ящики.
+versturen | v verstuurde verstuurden verstuurd h | отправлять (письмо, посылку) | naar | ontvangen | Ik verstuur de brief vandaag. | Я отправляю письмо сегодня.
+> Verstuurt u het ook naar België? = Вы отправляете и в Бельгию?
+> Zij heeft de uitnodigingen verstuurd. = Она отправила приглашения.
+verzenden | v verzond verzonden verzonden h | отсылать, отправлять (официально) | naar | ontvangen | Ik verzend de foto's morgen. | Я отошлю фотографии завтра.
+> Verzendt deze winkel ook meubels? = Этот магазин отправляет и мебель?
+> Uw brief is gisteren verzonden. = Ваше письмо отправлено вчера.
+politiebureau | het politiebureaus | полицейский участок | op, naar | | Het politiebureau is om de hoek. | Полицейский участок за углом.
+> Moet je naar het politiebureau? = Тебе надо в полицию?
+> Op oude politiebureaus was het koud. = В старых участках было холодно.
+politieagent | de politieagenten | полицейский | | | De politieagent staat bij de brug. | Полицейский стоит у моста.
+> Ken jij die politieagent? = Ты знаешь того полицейского?
+> De twee politieagenten vroegen mijn naam. = Двое полицейских спросили моё имя.
+advocaat | de advocaten | адвокат | bij, van | | De advocaat leest de brief. | Адвокат читает письмо.
+> Heb je een goede advocaat? = У тебя хороший адвокат?
+> Hij praatte met twee advocaten. = Он говорил с двумя адвокатами.
+arbeidsbureau | het arbeidsbureaus | биржа труда (старое название) | bij, op | | Het arbeidsbureau heet nu UWV. | Биржа труда теперь называется UWV.
+> Is dit het oude arbeidsbureau? = Это бывшая биржа труда?
+> Bij de arbeidsbureaus zochten mensen werk. = На биржах труда люди искали работу.
+dode | de doden | погибший, умерший | | | De dode was een oude man. | Умерший был стариком.
+> Waren er doden bij het ongeluk? = В аварии были погибшие?
+> Op 4 mei denken wij aan de doden. = Четвёртого мая мы вспоминаем погибших.
+lenen | v leende leenden geleend h | брать взаймы, одалживать; давать взаймы | van, aan | | Ik leen een boek van Anna. | Я беру у Анны почитать книгу.
+> Leent hij zijn fiets aan jou? = Он даёт тебе свой велосипед?
+> Wij hebben geld van de bank geleend. = Мы взяли деньги в банке.
+regelen | v regelde regelden geregeld h | устраивать, улаживать, организовывать | | | Ik regel de kaartjes. | Я займусь билетами.
+> Regelt de gemeente dat? = Этим занимается муниципалитет?
+> Zij heeft alles goed geregeld. = Она всё хорошо организовала.
+voeren | v voerde voerden gevoerd h | кормить (животных); вести (разговор) | | | Ik voer elke dag de katten. | Я каждый день кормлю кошек.
+> Voert opa de vogels ook? = Дедушка тоже кормит птиц?
+> Wij hebben de eenden brood gevoerd. = Мы кормили уток хлебом.
+duwen | v duwde duwden geduwd h | толкать | tegen | trekken | Ik duw de fiets naar huis. | Я качу велосипед домой.
+> Duw je even tegen de deur? = Толкнёшь дверь?
+> Hij duwde de kast tegen de muur. = Он придвинул шкаф к стене.
+trekken | v trok trokken getrokken h | тянуть | aan | duwen | Ik trek aan de deur. | Я тяну дверь.
+> Trekt het paard de boot? = Лошадь тянет лодку?
+> De hond trok hard aan de riem. = Собака сильно тянула поводок.
+openen | v opende openden geopend h | открывать | | sluiten | Ik open het raam. | Я открываю окно.
+> Opent de markt om acht uur? = Рынок открывается в восемь?
+> De koning heeft de brug geopend. = Король открыл мост.
+sluiten | v sloot sloten gesloten h | закрывать | | openen | Ik sluit de deur. | Я закрываю дверь.
+> Hoe laat sluit het stadhuis? = Во сколько закрывается мэрия?
+> De winkel is vandaag gesloten. = Магазин сегодня закрыт.
+ingang | de ingangen | вход | bij | uitgang | De ingang is om de hoek. | Вход за углом.
+> Wacht je bij de ingang? = Подождёшь у входа?
+> Het gebouw had twee grote ingangen. = В здании было два больших входа.
+uitgang | de uitgangen | выход | bij, naar | ingang | De uitgang is rechts. | Выход справа.
+> Waar is de uitgang? = Где выход?
+> Alle uitgangen waren dicht. = Все выходы были закрыты.
+voorkant | de voorkanten | передняя сторона | aan, van | achterkant | De voorkant van het huis is wit. | Фасад дома белый.
+> Staat je naam aan de voorkant? = Твоё имя на лицевой стороне?
+> Aan de voorkant waren drie ramen. = С передней стороны было три окна.
+achterkant | de achterkanten | задняя, обратная сторона | aan, van | voorkant | De achterkant van de jas is nat. | Спина у куртки мокрая.
+> Staat er iets op de achterkant? = На обороте что-нибудь написано?
+> Aan de achterkant was een kleine tuin. = С задней стороны был маленький сад.
+lengte | de lengtes | длина; рост | van | breedte | De lengte van de gang is zes meter. | Длина коридора шесть метров.
+> Wat is je lengte? = Какой у тебя рост?
+> Er waren broeken in drie lengtes. = Были брюки трёх длин.
+breedte | de breedtes | ширина | van | lengte | De breedte van de tafel is een meter. | Ширина стола метр.
+> Weet je de breedte van de deur? = Ты знаешь ширину двери?
+> De planken hadden drie breedtes. = Доски были трёх размеров по ширине.
+midden | het - | середина | in | | De kerk staat in het midden van het dorp. | Церковь стоит посреди деревни.
+> Zit je graag in het midden? = Ты любишь сидеть в середине?
+> In het midden van de film sliep hij. = В середине фильма он спал.
+deel | het delen | часть | van | | Het eerste deel is saai. | Первая часть скучная.
+> Heb je alle delen gelezen? = Ты прочитал все части?
+> Een groot deel van de stad was oud. = Большая часть города была старой.
+maximum | het maxima | максимум | van | minimum | Het maximum is vijf dagen. | Максимум — пять дней.
+> Is er een maximum? = Есть ли максимум?
+> Vorig jaar was het maximum anders. = В прошлом году максимум был другим.
+minimum | het minima | минимум | van | maximum | Het minimum is één nacht. | Минимум — одна ночь.
+> Wat is het minimum per dag? = Какой минимум в день?
+> Zij werkte het minimum aantal uren. = Она работала минимальное количество часов.
+maximaal | adj | максимальный; не больше | | minimaal | Je mag hier maximaal dertig rijden. | Здесь можно ехать не больше тридцати.
+> Is dat het maximale aantal? = Это максимальное количество?
+> Er pasten maximaal tien mensen in de boot. = В лодку помещалось не больше десяти человек.
+minimaal | adj | минимальный; не меньше | | maximaal | Ik slaap minimaal zeven uur. | Я сплю минимум семь часов.
+> Is het risico minimaal? = Риск минимальный?
+> Met minimale hulp heeft zij alles geregeld. = Она всё устроила с минимальной помощью.
+juist | adj | правильный; как раз | | onjuist | Dat is het juiste antwoord. | Это правильный ответ.
+> Is dit adres juist? = Этот адрес верный?
+> Ik wilde juist naar bed gaan. = Я как раз собирался лечь спать.
+onjuist | adj | неправильный, неверный | | juist | De datum in de brief is onjuist. | Дата в письме неверная.
+> Zijn mijn antwoorden onjuist? = Мои ответы неправильные?
+> Er stonden onjuiste dingen in de krant. = В газете были неверные сведения.
+actief | adj actieve | активный | in | passief | Mijn opa is nog heel actief. | Мой дедушка ещё очень активный.
+> Ben je actief in de buurt? = Ты активно участвуешь в жизни района?
+> Wij hadden een actieve vakantie. = У нас был активный отпуск.
+passief | adj passieve | пассивный | | actief | Tv kijken is passief. | Смотреть телевизор — пассивное занятие.
+> Waarom ben je zo passief? = Почему ты такой пассивный?
+> Hij was in de les een passieve student. = На уроке он был пассивным студентом.
+openbaar | adj | общественный, публичный | | privé | Dit is een openbaar toilet. | Это общественный туалет.
+> Is die tuin openbaar? = Тот сад открыт для всех?
+> In openbare gebouwen mocht je niet slapen. = В общественных зданиях спать было нельзя.
+privé | adj privé | частный, личный | | openbaar | Dat is privé. | Это личное.
+> Is dit gesprek privé? = Это личный разговор?
+> De foto's in haar telefoon waren privé. = Фотографии в её телефоне были личными.
+apart | adv | отдельно; особенный | | samen | Wij slapen apart. | Мы спим отдельно.
+> Kunnen we apart betalen? = Можно нам заплатить отдельно?
+> De boter lag apart van de kaas. = Масло лежало отдельно от сыра.
+allebei | pron | оба, обе | | | Wij zijn allebei moe. | Мы оба устали.
+> Komen jullie allebei? = Вы оба придёте?
+> Mijn ouders werkten allebei. = Мои родители работали оба.
+kapot | adj | сломанный, разбитый | | heel | Mijn fiets is kapot. | Мой велосипед сломан.
+> Is de wekker kapot? = Будильник сломан?
+> Op straat lag een kapotte paraplu. = На улице лежал сломанный зонт.
+streng | adj | строгий; суровый | voor | vriendelijk | Mijn vader was streng voor ons. | Мой отец был с нами строг.
+> Heb je een strenge leraar? = У тебя строгий учитель?
+> Het was een strenge winter. = Была суровая зима.
+chocolademelk | de - | какао, шоколадное молоко | met | | De chocolademelk is nog heet. | Какао ещё горячее.
+> Wil je chocolademelk met slagroom? = Хочешь какао со взбитыми сливками?
+> Na het schaatsen dronken wij warme chocolademelk. = После катания на коньках мы пили горячее какао.
++haven | de havens | порт, гавань | in | | Er liggen tien schepen in de haven. | В порту стоит десять кораблей.
++dijk | de dijken | дамба, насыпь | op | | De schapen lopen op de dijk. | Овцы ходят по дамбе.
++molen | de molens | мельница | | | De molen staat bij het water. | Мельница стоит у воды.
++molenaar | de molenaars | мельник | | | De molenaar woont naast de molen. | Мельник живёт рядом с мельницей.
++wiek | de wieken | крыло мельницы | van | | De wieken van de molen draaien snel. | Крылья мельницы быстро вращаются.
++graan | het granen | зерно | | | In de zomer is het graan geel. | Летом зерновые жёлтые.
++malen | v maalde maalden gemalen h | молоть | | | De molenaar maalt het graan. | Мельник мелет зерно.
++paleis | het paleizen | дворец | in | | De koning werkt in het paleis. | Король работает во дворце.
++warenhuis | het warenhuizen | универмаг | in | | In het warenhuis kopen wij alles. | В универмаге мы покупаем всё.
++rommelmarkt | de rommelmarkten | блошиный рынок | op | | Ik kocht dat bord op de rommelmarkt. | Я купил ту тарелку на блошином рынке.
++brommer | de brommers | мопед | op | | Mijn neef rijdt op een brommer. | Мой двоюродный брат ездит на мопеде.
++poort | de poorten | ворота | door | | Wij lopen door de oude poort. | Мы проходим через старые ворота.
++cel | de cellen | камера (тюремная); клетка (организма) | in | | De man zit in een cel. | Мужчина сидит в камере.
++kapitein | de kapiteins | капитан | | | De kapitein slaapt op het schip. | Капитан спит на корабле.
++plaat | de platen | пластинка; плита, лист | | | Opa draait graag oude platen. | Дедушка любит ставить старые пластинки.
++tak | de takken | ветка | op | | De vogel zit op een tak. | Птица сидит на ветке.
++sloot | de sloten | канава с водой | in | | De bal ligt in de sloot. | Мяч лежит в канаве.
++gaaf | adj gave | целый, без повреждений; классный (разг.) | | | Wat een gave fiets! | Какой классный велосипед!
