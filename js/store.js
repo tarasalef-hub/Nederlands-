@@ -5,9 +5,10 @@ const KEY = 'goedzo.v1', RUN = 'goedzo.run', IV = [1, 3, 7, 14, 30, 60];
 const pad = n => String(n).padStart(2, '0');
 const dstr = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const today = (add = 0) => { const d = new Date(); d.setHours(12); d.setDate(d.getDate() + add); return dstr(d); };
-const blank = () => ({ v: 1, at: 0, w: {}, st: {}, log: {}, top: {}, err: {}, test: {}, txt: {}, set: { rate: 0.95, theme: 'auto' }, cur: '1.1' });
+const blank = () => ({ v: 1, at: 0, w: {}, st: {}, log: {}, top: {}, err: {}, test: {}, txt: {}, set: { rate: 0.57, rv: 2, theme: 'auto' }, cur: '1.1' });
+const slower = s => { if (s.set.rv !== 2) s.set = { ...s.set, rate: 0.57, rv: 2 }; return s; }; // один раз: новая обычная скорость
 let S = blank(), ls = true, tm = 0;
-try { const t = localStorage.getItem(KEY); if (t) S = { ...blank(), ...JSON.parse(t) }; } catch (e) { ls = false; }
+try { const t = localStorage.getItem(KEY); if (t) S = slower({ ...blank(), ...JSON.parse(t) }); } catch (e) { ls = false; }
 function save(quiet) {
   if (!quiet) S.at = Date.now();
   clearTimeout(tm); tm = setTimeout(flush, 150);
@@ -23,7 +24,7 @@ function merge(a, b) { // ничего не теряем: берём более 
   r.txt = { ...o.txt, ...n.txt }; r.top = { ...o.top, ...n.top };
   return r;
 }
-function replace(n, quiet) { for (const k in S) delete S[k]; Object.assign(S, n); save(quiet); flush(); }
+function replace(n, quiet) { for (const k in S) delete S[k]; Object.assign(S, slower(n)); save(quiet); flush(); }
 document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
 addEventListener('pagehide', flush);
 const day = () => S.log[today()] = S.log[today()] || { w: [0, 0], g: [0, 0], l: [0, 0], s: [0, 0], n: 0, t: 0 };

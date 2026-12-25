@@ -1,5 +1,5 @@
 /* Приложение работает без интернета: сначала сеть (свежая версия), при сбое — сохранённая копия */
-const C = 'goedzo-2';
+const C = 'goedzo-3';
 const BASE = ['./', 'index.html', 'css/app.css', 'js/parse.js', 'js/answer.js', 'js/gen.js', 'js/store.js', 'js/voice.js', 'js/app.js', 'content/index.json', 'content/glos.txt', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon.svg'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C); await c.addAll(BASE);

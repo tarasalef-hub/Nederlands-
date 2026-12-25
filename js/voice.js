@@ -16,7 +16,7 @@ function one(text, rate, second) {
     const u = new SpeechSynthesisUtterance(text.replace(/___/g, ' ').replace(/ \/ /g, ', ')); let v2 = second && list.find(x => x !== v && code(x) === code(v));
     u.voice = v2 || v; u.lang = v.lang.replace('_', '-'); u.rate = rate; u.pitch = second && !v2 ? .8 : 1;
     let done = false; const end = r => { if (!done) { done = true; clearTimeout(w); res(r); } };
-    const w = setTimeout(() => end('time'), 4000 + text.length * 170 / rate);
+    const w = setTimeout(() => end('time'), 8000 + text.length * 220 / rate);
     u.onend = () => end('ok'); u.onerror = e => end(e.error === 'language-unavailable' || e.error === 'voice-unavailable' ? 'none' : 'err');
     window._u = u; sy.speak(u);
   });
@@ -25,14 +25,14 @@ const wait = t => new Promise(r => setTimeout(r, t));
 async function say(text, slow, second) {
   if (!text) return; if (!cur()) { refresh(); if (!cur()) { VO.onnone(); return 'none'; } }
   const was = sy.speaking || sy.pending; stop(); const my = seq; if (was) await wait(80); if (my !== seq) return;
-  const r = await one(text, slow ? .6 : ST.S.set.rate || .95, second); if (r === 'none' && my === seq) VO.onnone(); return r;
+  const r = await one(text, slow ? .42 : ST.S.set.rate || .57, second); if (r === 'none' && my === seq) VO.onnone(); return r;
 }
 /* items: [{t, el, second}] */
 async function all(items, slow, gap = 450) {
   if (!cur()) { VO.onnone(); return; } stop(); const my = seq; await wait(80);
   for (const it of items) {
     if (my !== seq) return; it.el && it.el() && (it.el().classList.add('playing'), it.el().scrollIntoView({ block: 'center', behavior: 'smooth' }));
-    const r = await one(it.t, slow ? .6 : ST.S.set.rate || .95, it.second); it.el && it.el() && it.el().classList.remove('playing');
+    const r = await one(it.t, slow ? .42 : ST.S.set.rate || .57, it.second); it.el && it.el() && it.el().classList.remove('playing');
     if (r === 'none') { VO.onnone(); return; } if (my !== seq) return; await wait(gap);
   }
   if (my === seq) VO.ondone && VO.ondone();
