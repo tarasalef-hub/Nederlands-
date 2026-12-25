@@ -13,15 +13,15 @@ function run(only, verbose) {
     const show = !only.length || only.includes(name); if (f) { const t = rd(f); if (!t) continue; GZ.ex(t, L.words).forEach(l => P(name, '!! строка без слова:', l)); }
     for (const d of L.days) {
       for (const w of d.words) {
-        const p5 = L.n >= 5, p4 = L.n >= 4; for (const x of GZ.forms(w)) for (const y of x.toLowerCase().split(' ')) { const past = w.pos === 'verb' && w.past.includes(x), part = w.pos === 'verb' && x === w.part && x !== w.nl; if (past || part) pastF.set(y, Math.min(pastF.get(y) || 99, past ? 5 : 4)); else known.add(y); }
+        const p5 = L.n >= 5, p4 = L.n >= 4; for (const x of GZ.forms(w)) for (const y of x.toLowerCase().split(' ')) { const past = w.pos === 'verb' && w.past.includes(x), part = w.pos === 'verb' && x === w.part && x !== w.nl && !w.pres.includes(x); if (past || part) pastF.set(y, Math.min(pastF.get(y) || 99, past ? 5 : 4)); else known.add(y); }
         tok(w.prep).forEach(t => known.add(t));
       }
       (d.g ? [...d.g.e, ...(d.g.text.join(' ').match(/_[^_]+_/g) || []).map(nl => ({ nl }))] : []).concat(d.d ? d.d.lines : [], d.k, d.p.flatMap(p => [p.q, p.a]), d.s ? [d.s] : [], d.words.map(w => ({ nl: w.ex || '' }))).forEach(l => tok(l.nl).forEach(t => known.add(t)));
       for (const w of d.words) {
         const id = `${name}.${d.n} ${w.nl}`, need = name === 'a2' ? (w.extra ? 1 : 3) : (w.extra ? 2 : 4), T = w.exs.map(e => e.nl); total += w.exs.length - (name === 'a2' ? 0 : 1);
-        if (!show) continue; if (T.length !== need) P(id, `!! примеров ${T.length}, нужно ${need}`);
+        if (!show) { T.forEach(x => seen.set(x.toLowerCase(), id)); continue; } if (T.length !== need) P(id, `!! примеров ${T.length}, нужно ${need}`);
         w.exs.forEach((e, i) => {
-          if (!i && name !== 'a2') return; const t = tok(e.nl), k = e.nl.toLowerCase(), n = e.nl.split(' ').length; sents.push([id, e.nl]);
+          const k = e.nl.toLowerCase(); if (!i && name !== 'a2') { seen.set(k, id); return; } const t = tok(e.nl), n = e.nl.split(' ').length; sents.push([id, e.nl]);
           if (!e.nl || !e.ru) P(id, '!! пусто', e.nl); if (/[а-яё]/i.test(e.nl)) P(id, '!! кириллица', e.nl); if (/[a-z]/i.test(e.ru.replace(/\b(sms|A1|A2|UWV)\b/gi, ''))) P(id, '? латиница в переводе', e.ru);
           if (!/[.!?]$/.test(e.nl) || !/[.!?…)]$/.test(e.ru)) P(id, '!! знак', e.nl, '=', e.ru); if (!/^['’A-ZÀ-Ý]/.test(e.nl)) P(id, '!! заглавная', e.nl); if (/\?/.test(e.nl) !== /\?/.test(e.ru)) P(id, '!! вопрос', e.nl, '=', e.ru);
           if (n < 3 || n > 9) P(id, `? слов ${n}:`, e.nl); if (!GZ.hits(w, e.nl).size) P(id, '!! нет слова', e.nl);

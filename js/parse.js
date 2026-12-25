@@ -128,8 +128,8 @@ function glos(txt) {
 function forms(w) {
   const s = new Set([w.nl]);
   if (w.pl) s.add(w.pl);
-  if (w.pos === 'adj') s.add(w.e);
-  if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); if (/(ijd|houd)$/.test(w.pres[0])) s.add(w.pres[0].slice(0, -1)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.part) { s.add(w.part);} 
+  if (w.pos === 'adj') s.add(w.e); if (w.nl === 'welk') s.add('welke');
+  if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); if (/(ijd|houd)$/.test(w.pres[0])) s.add(w.pres[0].slice(0, -1)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.nl === 'kunnen') s.add('kun'); if (w.part) { s.add(w.part);} 
     if (w.sep && !w.nl.includes(' ')) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); } }
   return [...s];
 }
