@@ -105,6 +105,13 @@ function hulp(txt) {
   }
   return H;
 }
+/* имя аудиофайла: хэш текста. Одно слово — без знаков и с маленькой буквы, чтобы не дублировать */
+const sayNorm = t => { t = t.replace(/___/g, ' ').replace(/ \/ /g, ', ').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim(); if (!t.includes(' ')) { t = t.replace(/[.,!?:;…]+$/, ''); if (!/^[A-Z]{2,}$/.test(t)) t = t.toLowerCase(); } return t; };
+function hash(t) {
+  let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < t.length; i++) { const c = t.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+  a = Math.imul(a ^ a >>> 16, 2246822507) ^ Math.imul(b ^ b >>> 13, 3266489909); b = Math.imul(b ^ b >>> 16, 2246822507) ^ Math.imul(a ^ a >>> 13, 3266489909);
+  return ((b >>> 0) % 1048576 * 4294967296 + (a >>> 0)).toString(36).padStart(11, '0').slice(-8);
+}
 function glos(txt) {
   const o = {};
   for (const l of txt.split('\n')) { const i = l.indexOf(' = '); if (i > 0 && !l.startsWith('//')) for (const k of l.slice(0, i).split(', ')) o[k.trim().toLowerCase()] = l.slice(i + 3).trim(); }
@@ -120,6 +127,6 @@ function forms(w) {
   return [...s];
 }
 const TOK = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ÿ]+)*|['’][smtnk]\b/g;
-root.GZ = { parse, hulp, glos, forms, stem, present, adjE, TOK };
+root.GZ = { sayNorm, hash, parse, hulp, glos, forms, stem, present, adjE, TOK };
 if (typeof module !== 'undefined') module.exports = root.GZ;
 })(typeof window !== 'undefined' ? window : globalThis);

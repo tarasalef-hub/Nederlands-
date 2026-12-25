@@ -71,9 +71,24 @@ function tapWord(t) {
 function voiceSheet() {
   sheet(shead('Нужен нидерландский голос') + `<p style="margin-top:10px">На телефоне нет нидерландского голоса, поэтому звук выключен. Скачайте его один раз, это бесплатно:</p><ol class="ol"><li>Откройте «Настройки» телефона.</li><li>В поиске настроек наберите «синтез речи» (или «преобразование текста в речь»).</li><li>Выберите «Синтезатор речи Google» и нажмите шестерёнку рядом.</li><li>«Установить голосовые данные» → «Нидерландский (Нидерланды)» → скачать.</li><li>Вернитесь сюда и нажмите «Проверить». Если голос не появился, закройте Chrome и откройте снова.</li></ol><button class="btn" data-a="vtest">Проверить голос</button><p id="vres" class="mut" style="margin:12px 0 0" role="status"></p>`);
 }
-VO.onnone = () => { if (!/голос/.test($('#sheet').textContent || '')) voiceSheet(); };
+VO.onnone = net => { if (net) return toast('Нет интернета, а этот звук ещё не скачан.'); if (!/голос/.test($('#sheet').textContent || '')) voiceSheet(); };
 const dru = d => { const t = ST.today(); if (d <= t) return 'сегодня'; if (d === ST.today(1)) return 'завтра'; const [y, m, x] = d.split('-'); return `${+x}.${m}`; };
 const plur = (n, a, b, c) => n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 > 20) ? b : c;
+
+/* ---- звук для работы без интернета ---- */
+const AC = 'goedzo-audio'; let dlOn = '';
+const dlTexts = k => k === 'werk' ? G.texts(C.werk.days, C.werk.words, HU) : (l => G.texts(l.days, l.words))(C.lessons.find(l => l.n === +k));
+const dlBtn = k => VO.voice && window.caches ? `<div class="sp"></div><button class="btn ln" data-a="dl" data-v="${k}" id="dl">${ic('down')}<span>${dlOn === k ? 'Скачиваю…' : k === 'werk' ? 'Скачать звук раздела' : 'Скачать звук урока'}</span></button><p class="mut sm" id="dls" role="status" style="margin:8px 0 0">Для работы без интернета. Лучше через Wi-Fi.</p>` : '';
+async function dlState(k) {
+  if (!VO.voice || !window.caches || dlOn) return; const c = await caches.open(AC), have = new Set((await c.keys()).map(r => new URL(r.url).pathname)), u = VO.urls(dlTexts(k)), left = u.filter(x => !have.has(new URL(x, location.href).pathname)); const s = $('#dls'); if (!s) return left;
+  if (!left.length) { $('#dl').disabled = true; $('#dl span').textContent = 'Звук скачан'; s.textContent = 'Работает без интернета.'; } return left;
+}
+async function dl(k) {
+  if (dlOn) return toast('Уже скачиваю, подождите'); const left = await dlState(k); if (!left || !left.length) return; dlOn = k; const c = await caches.open(AC), n = left.length; let i = 0, bad = 0;
+  const say = t => { const e = $('#dl span'); if (e && $('#dl').dataset.v === k) e.textContent = t; };
+  await Promise.all([...Array(6)].map(async () => { while (i < n && bad < 10) { const u = left[i++]; try { const r = await fetch(u); if (!r.ok) throw 0; await c.put(u, r); } catch (e) { bad++; } if (i % 10 === 0) say(`Скачано ${i} из ${n}`); } }));
+  dlOn = ''; if (bad) { say('Продолжить скачивание'); toast('Скачалось не всё. Проверьте интернет и нажмите ещё раз.'); } else { toast('Звук скачан'); if ($('#dl') && $('#dl').dataset.v === k) dlState(k); }
+}
 
 /* ---- навигация ---- */
 const here = () => (location.hash || '#course').slice(1), go = h => { if (here() === h) render(); else location.hash = h; };
@@ -144,7 +159,7 @@ const line = x => `<div class="line"><p>${nl(x.nl)}</p><p class="ru">${esc(x.ru)
 const notes = d => d.note.map(n => `<div class="${n.t === 'Не говорить' ? 'err' : 'info'}"><h3>${esc(n.t)}</h3>${n.text.map(t => `<p>${md(t)}</p>`).join('')}</div>`).join('');
 function werk() {
   const D = C.werk.days, cur = D.find(d => key(d) === S().wcur && !ST.full(key(d))) || D.find(d => !ST.full(key(d))); top(esc(C.werk.ru), 'course');
-  show(`<h1>${esc(C.werk.ru)}</h1><p class="mut">Для разговоров с врачом, bedrijfsarts и работодателем. Все занятия открыты, начинайте с того, что нужно сейчас.</p>${HU ? `<div class="list">${TOOLS.map(([h, i, t, u]) => `<button class="card" data-go="${h}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>` : ''}<h2>Занятия</h2><div class="list">${D.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cur ? 'next' : ''}" data-go="day-${d.les}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut" lang="nl">${esc(d.nl)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}</div><div class="sp"></div><button class="btn sec" data-a="lwords" data-v="${C.werk.n}">Слова раздела: ${C.werk.words.length}</button>${DISC}`, 'course');
+  show(`<h1>${esc(C.werk.ru)}</h1><p class="mut">Для разговоров с врачом, bedrijfsarts и работодателем. Все занятия открыты, начинайте с того, что нужно сейчас.</p>${HU ? `<div class="list">${TOOLS.map(([h, i, t, u]) => `<button class="card" data-go="${h}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>` : ''}<h2>Занятия</h2><div class="list">${D.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cur ? 'next' : ''}" data-go="day-${d.les}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut" lang="nl">${esc(d.nl)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}</div><div class="sp"></div><button class="btn sec" data-a="lwords" data-v="${C.werk.n}">Слова раздела: ${C.werk.words.length}</button>${dlBtn('werk')}${DISC}`, 'course'); dlState('werk');
 }
 const TESTS = { A: 'Контрольная А: Les 1–5', B: 'Контрольная Б: Les 6–10' };
 const tline = id => { const t = S().test[id]; return t ? `лучший результат ${t.b}%` : 'ещё не сдавали'; };
@@ -152,7 +167,7 @@ const tcard = (id, name, n) => `<button class="card ${S().test[id] && S().test[i
 const lesTests = n => tcard('L' + n, 'Тест урока', 20) + (n === 5 ? tcard('A', TESTS.A, 40) : n === 10 ? tcard('B', TESTS.B, 40) : '');
 function lesson(n) {
   const l = C.lessons.find(x => x.n === n), cd = curDay(); top('Les ' + n, 'lessons');
-  show(`<h1>${esc(l.ru)}</h1><p class="mut">Goed zo! 1, Les ${n}, со стр. ${l.page}</p><div class="list">${l.days.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cd ? 'next' : ''}" data-go="day-${n}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut">${esc(d.g.ru)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}${lesTests(n)}</div><h2>Слова урока</h2><button class="btn sec" data-a="lwords" data-v="${n}">Открыть ${l.words.length} ${plur(l.words.length, 'слово', 'слова', 'слов')} в словаре</button>`, 'lessons');
+  show(`<h1>${esc(l.ru)}</h1><p class="mut">Goed zo! 1, Les ${n}, со стр. ${l.page}</p><div class="list">${l.days.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cd ? 'next' : ''}" data-go="day-${n}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut">${esc(d.g.ru)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}${lesTests(n)}</div><h2>Слова урока</h2><button class="btn sec" data-a="lwords" data-v="${n}">Открыть ${l.words.length} ${plur(l.words.length, 'слово', 'слова', 'слов')} в словаре</button>${dlBtn(String(n))}`, 'lessons'); dlState(String(n));
 }
 function dayPage(d) {
   const k = key(d), nx = nextStep(d); top(isW(d) ? `Занятие ${d.n}` : dname(d), homeOf(d));
@@ -227,10 +242,7 @@ function taskH(t) {
   return `<p class="tt">Послушайте и повторите вслух</p><p class="q">${nl(t.q)}</p><p class="sub">${esc(t.sub)}</p><div class="ear"><button data-say="${esc(t.say)}" aria-label="Прослушать">${ic('vol')}</button><button data-say="${esc(t.say)}" data-slow="1" aria-label="Прослушать медленно">${SLOW}</button></div>${VO.canRec ? `<div class="row" id="recrow"><button class="btn ln" data-a="rec">${ic('mic')}Записать себя</button><button class="btn ln" data-a="recplay">${ic('play')}Моя запись</button></div>` : ''}<div class="act"><button class="btn" data-a="said">Дальше</button></div>`;
 }
 const optH = o => { const m = o.match(/^(de|het) (.+)$/); return m ? `<span class="${m[1]}">${m[1]}</span> ${esc(m[2])}` : esc(o); };
-function full(t) { // что прозвучит после ответа
-  if (t.say) return t.say; if (t.numeric) return ''; const a = t.ans[0]; if (a === '—') return cyr(t.q) ? '' : t.q.replace(/ ?\([^)]*\)/g, '').replace(/___ ?/, '');
-  if (/___/.test(t.q || '')) { const q = t.q.replace(/ ?\([^)]*\)/g, '').replace(/_{3}/, a).replace(/_/g, ''); return cyr(q) ? (cyr(a) ? '' : a) : q; } return cyr(a) ? '' : a;
-}
+const full = G.full;
 function answer(val, el) {
   const t = R.tasks[R.q[0]]; if (R.fb) return; let c;
   if (t.type === 'choice') c = { r: t.ans.includes(val) ? 'ok' : 'no', a: t.ans[0] };
@@ -380,7 +392,7 @@ async function copy(t, name = 'Отчёт', quiet) { try { await navigator.clipb
 /* ---- Настройки ---- */
 function setup() {
   const s = S().set; top('Настройки', 'course');
-  show(`<h1>Настройки</h1><h2>Голос</h2>${VO.ok ? `<select id="sv" aria-label="Голос">${VO.list.map(v => `<option value="${esc(v.voiceURI)}"${VO.cur === v ? ' selected' : ''}>${esc(v.name)} (${esc(v.lang.replace('_', '-'))})</option>`).join('')}</select>` : '<p>Нидерландский голос не найден.</p>'}<p class="mut" style="margin:14px 0 0">Скорость речи</p><div class="chips">${[[.42, 'Очень медленно'], [.57, 'Медленно'], [.75, 'Средне'], [.95, 'Как в жизни']].map(([v, t]) => `<button class="chip" data-a="rate" data-v="${v}" aria-pressed="${s.rate === v}">${t}</button>`).join('')}</div><div class="row"><button class="btn sec" data-a="vtest">${ic('vol')}Проверить</button><button class="btn ln" data-a="voice">Как скачать голос</button></div><p id="vres" class="mut" role="status" style="margin:10px 0 0"></p>
+  show(`<h1>Настройки</h1><h2>Голос</h2>${VO.voice ? `<p>${esc(VO.voice)}. Звук записан заранее и играет на любом телефоне.</p>${VO.cur ? '<p class="mut" style="margin:10px 0 6px">Запасной голос телефона, если файла нет:</p>' : ''}` : ''}${VO.cur ? `<select id="sv" aria-label="Голос">${VO.list.map(v => `<option value="${esc(v.voiceURI)}"${VO.cur === v ? ' selected' : ''}>${esc(v.name)} (${esc(v.lang.replace('_', '-'))})</option>`).join('')}</select>` : VO.voice ? '' : '<p>Нидерландский голос не найден.</p>'}<p class="mut" style="margin:14px 0 0">Скорость речи</p><div class="chips">${[[.42, 'Очень медленно'], [.57, 'Медленно'], [.75, 'Средне'], [.95, 'Как в жизни']].map(([v, t]) => `<button class="chip" data-a="rate" data-v="${v}" aria-pressed="${s.rate === v}">${t}</button>`).join('')}</div><div class="row"><button class="btn sec" data-a="vtest">${ic('vol')}Проверить</button>${VO.voice ? '' : '<button class="btn ln" data-a="voice">Как скачать голос</button>'}</div><p id="vres" class="mut" role="status" style="margin:10px 0 0"></p>
   <h2>Вид</h2><div class="chips">${[['auto', 'Как в телефоне'], ['light', 'Светлый'], ['dark', 'Тёмный']].map(([v, t]) => `<button class="chip" data-a="theme" data-v="${v}" aria-pressed="${(s.theme || 'auto') === v}">${t}</button>`).join('')}</div>
   <h2>Сохранение прогресса</h2><p class="mut">Прогресс хранится на этом устройстве. Раз в неделю полезно сохранить его в файл.</p>${ST.ok ? '' : '<p class="warn">Браузер не разрешает хранить данные. Выключите режим инкогнито.</p>'}<div class="row wrap"><button class="btn sec" data-a="bk">${ic('down')}Сохранить в файл</button><button class="btn ln" data-a="rs">${ic('up')}Восстановить из файла</button></div><input type="file" id="fl" accept=".json,application/json" hidden>
   <h2>Значок на главном экране</h2><p>Откройте эту страницу в Chrome, нажмите ⋮ справа вверху и выберите «Добавить на главный экран».</p>
@@ -399,9 +411,9 @@ const theme = () => { const t = S().set.theme; if (t && t !== 'auto') document.d
 /* ---- действия ---- */
 const A = {
   cont() { const d = curDay(), i = nextStep(d); if (ST.run() && ST.run().q && ST.run().q.length) return go('run'); if (i < 0) return startDue() || go('practice'); go(stepH(d, i)); },
-  due() { startDue(); }, word: v => wordSheet(v), close: closeSheet, voice: voiceSheet,
+  dl, due() { startDue(); }, word: v => wordSheet(v), close: closeSheet, voice: voiceSheet,
   learn(v) { ST.learn(v); closeSheet(); toast('Слово придёт на повторение завтра'); },
-  async vtest() { VO.refresh(); await new Promise(r => setTimeout(r, 400)); const e = $('#sheet #vres') || $('#vres'); if (!VO.ok) { if (e) e.textContent = 'Голос пока не найден.'; else voiceSheet(); return; } if (e) e.textContent = 'Голос работает: ' + VO.cur.name; VO.say('Goed zo! Je spreekt al een beetje Nederlands.'); },
+  async vtest() { VO.refresh(); await new Promise(r => setTimeout(r, 400)); const e = $('#sheet #vres') || $('#vres'); if (!VO.ok) { if (e) e.textContent = 'Голос пока не найден.'; else voiceSheet(); return; } if (e) e.textContent = 'Голос работает: ' + (VO.voice || VO.cur.name); VO.say('Goed zo! Je spreekt al een beetje Nederlands.'); },
   series(v) { const [a, b, i] = v.split('.'); series(G.day(+a, +b), +i); },
   pass(v) { const [a, b, i] = v.split('.'), d = G.day(+a, +b); ST.stepOn(a + '.' + b, +i); if (+i === 5 && nextStep(d) < 0) { toast('Занятие пройдено'); return go(`day-${a}-${b}`); } go(afterStep(d, +i)); },
   playw(v, b) { const d = byKey(v); VO.all(d.words.filter(w => !w.extra).flatMap(w => { const el = () => document.querySelector(`[data-row="${CSS.escape(w.id)}"]`); return [{ t: G.label(w), el }, { t: w.ex, el }]; }), b.dataset.slow); },
@@ -462,6 +474,7 @@ async function boot() {
   try {
     const get = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u); return r.text(); };
     const ix = JSON.parse(await get('content/index.json')); const [g, ...t] = await Promise.all(['content/glos.txt', ...ix.les.map(n => `content/les${n}.txt`), ...(ix.werk ? [`content/${ix.werk}.txt`] : [])].map(get)), L = t.map(GZ.parse), wr = ix.werk ? L.pop() : null;
+    try { VO.files(JSON.parse(await get('content/audio.json'))); } catch (e) {}
     G.load(L, GZ.glos(g), wr); if (wr) HU = GZ.hulp(await get('content/hulp.txt'));
   } catch (e) { $('#main').innerHTML = `<h1>Уроки не загрузились</h1><p>Проверьте интернет и попробуйте ещё раз. Прогресс сохранён.</p><button class="btn" onclick="location.reload()">Загрузить снова</button>`; return; }
   render(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}

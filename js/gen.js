@@ -139,12 +139,41 @@ function clock(h, m) {
   const H = x => N1[(x + 11) % 12 + 1].replace(/^een$/, 'één'), n = H(h + 1);
   return m === 0 ? H(h) + ' uur' : m === 15 ? 'kwart over ' + H(h) : m === 30 ? 'half ' + n : m === 45 ? 'kwart voor ' + n : m < 15 ? N1[m] + ' over ' + H(h) : m < 30 ? N1[30 - m] + ' voor half ' + n : m < 45 ? N1[m - 30] + ' over half ' + n : N1[60 - m] + ' voor ' + n;
 }
+/* числа, для которых есть звук: 0–99, сто чисел до 1000 и семьдесят до 2100 */
+const NUMS = [...Array(270)].map((_, i) => i < 100 ? i : i < 200 ? 100 + (i - 100) * 9 + (i * 7) % 9 : 1000 + (i - 200) * 15 + (i * 11) % 15);
 function numTask(max) {
-  if (Math.random() < .5) { const n = max < 5 ? 1 + rnd(20) : pick([rnd(100), rnd(100), 100 + rnd(900), 1000 + rnd(1100)]); return { type: 'type', title: 'Послушайте и запишите число цифрами', q: '', audio: num(n), ans: [String(n)], numeric: 1, exact: 1, why: `${n} — ${num(n)}`, say: num(n), skill: 'l' }; }
+  if (Math.random() < .5) { const n = max < 5 ? 1 + rnd(20) : pick([rnd(100), rnd(100), pick(NUMS.slice(100, 200)), pick(NUMS.slice(200))]); return { type: 'type', title: 'Послушайте и запишите число цифрами', q: '', audio: num(n), ans: [String(n)], numeric: 1, exact: 1, why: `${n} — ${num(n)}`, say: num(n), skill: 'l' }; }
   const h = 1 + rnd(12), m = rnd(12) * 5, s = clock(h, m), f = (a, b) => `${(a + 11) % 12 + 1}:${String(b).padStart(2, '0')}`, set = new Set([f(h, m)]);
   [[h + 1, m], [h - 1 || 12, m], [h, (m + 30) % 60], [h, 60 - m === 60 ? 15 : 60 - m]].forEach(([a, b]) => set.size < 4 && set.add(f(a, b)));
   return { type: 'choice', title: 'Послушайте: который час?', q: '', audio: 'Het is ' + s + '.', opts: shuf([...set]), ans: [f(h, m)], why: `${f(h, m)} — het is ${s}.${m === 30 ? ' half + следующий час.' : ''}`, say: 'Het is ' + s + '.', skill: 'l' };
 }
+/* ---- тексты для озвучки ---- */
+const cyr = s => /[а-яё]/i.test(s);
+function full(t) { // что прозвучит после ответа
+  if (t.say) return t.say; if (t.numeric) return ''; const a = t.ans[0]; if (a === '—') return cyr(t.q) ? '' : t.q.replace(/ ?\([^)]*\)/g, '').replace(/___ ?/, '');
+  if (/___/.test(t.q || '')) { const q = t.q.replace(/ ?\([^)]*\)/g, '').replace(/_{3}/, a).replace(/_/g, ''); return cyr(q) ? (cyr(a) ? '' : a) : q; } return cyr(a) ? '' : a;
+}
+/* вопрос задания, рядом с которым есть кнопка звука */
+const asks = t => t.q && !cyr(t.q) && !/___/.test(t.q) && !['order', 'card', 'say'].includes(t.type) ? t.q.replace(/_/g, '') : '';
+/* всё, что приложение может произнести в этих занятиях: [текст, второй голос] */
+function texts(days, words, hulp) {
+  const o = [], add = (t, b) => t && o.push([t, b ? 1 : 0]), tok = s => (s || '').replace(/\*\*/g, '').match(GZ.TOK)?.forEach(t => add(t));
+  const say = (t, b) => { add(t, b); tok(t); };
+  for (const w of words) {
+    add(label(w)); say(w.ex); GZ.forms(w).forEach(f => add(f)); tok(w.ant); if (w.pl) add('de ' + w.pl); const n = negAuto(w); if (n) add(n.say);
+    if (w.pos === 'verb') for (const t of ['p', 'i', ...(w.imp || !w.part ? [] : ['f']), ...(w.nl === 'zullen' ? [] : ['z'])]) for (const p of IMPERS.has(w.nl) ? [3] : [0, 1, 2, 3, 4, 5, 6, 7]) add((IMPERS.has(w.nl) ? 'het' : PERS[p].split(' ')[0]) + ' ' + conj(w, p, t)[0]);
+  }
+  for (const d of days) {
+    const sp = [...new Set(d.d.lines.map(l => l.who))]; d.d.lines.forEach(l => { say(l.nl); if (sp.indexOf(l.who) % 2) add(l.nl, 1); });
+    [...d.g.e, ...d.k, ...d.p.flatMap(p => [p.q, p.a]), { nl: d.s.nl }].forEach(l => say(l.nl)); tok(d.g.nl); [...d.g.text, ...d.g.f, ...d.note.flatMap(n => n.text), ...d.g.t.flat()].forEach(l => tok(l));
+    [...d.x, ...d.z, ...d.v].map(fromX).forEach(t => { say(full(t)); say(asks(t)); tok(t.q); });
+  }
+  if (hulp) {
+    [...hulp.sos, ...hulp.tab.flatMap(t => t.l), ...hulp.brief.flatMap(b => b.l)].forEach(l => add(l.nl)); hulp.rep.forEach(r => { tok(r.note); r.turns.forEach(t => { say(t.nl); add(t.nl, 1); say(t.o.find(x => x.ok).nl); }); });
+  }
+  return o;
+}
+const numTexts = () => [...NUMS.map(num), ...[...Array(144)].map((_, i) => 'Het is ' + clock(1 + Math.floor(i / 12), i % 12 * 5) + '.')].map(t => [t, 0]);
 /* ---- наборы ---- */
 function many(n, f, key = t => t.key || t.q + (t.audio || '')) { const out = [], seen = new Set(); for (let i = 0; i < n * 12 && out.length < n; i++) { const t = f(i); if (!t || seen.has(key(t))) continue; seen.add(key(t)); out.push(t); } return out; }
 const cyc = a => { let q = []; return () => { if (!q.length) q = shuf(a); return q.pop(); }; };
@@ -189,6 +218,6 @@ function test(days, words, n, audio) {
   out.push(...drill('choice', days, words, Math.max(0, n - out.length)));
   return shuf(out).slice(0, n);
 }
-root.GEN = { phrase, C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
+root.GEN = { full, asks, texts, numTexts, phrase, C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
 if (typeof module !== 'undefined') module.exports = root.GEN;
 })(typeof window !== 'undefined' ? window : globalThis);
