@@ -1,0 +1,271 @@
+// Инструменты раздела «Здоровье и работа»: фразы под рукой, репетиции, письма
+@sos
+Повторить | Kunt u dat herhalen, alstublieft? = Повторите, пожалуйста.
+Медленнее | Kunt u langzamer praten, alstublieft? = Говорите, пожалуйста, медленнее.
+Написать | Kunt u dat op papier zetten? = Напишите это, пожалуйста, на бумаге.
+Не понял | Ik begrijp het niet. = Я не понимаю.
+Подумать | Ik wil hier graag over nadenken. = Я хочу об этом подумать.
+Переводчик | Ik heb een tolk nodig. = Мне нужен переводчик.
+@tab Врач
+Ik heb pijn in mijn hand en mijn pols. = У меня болят кисть и запястье.
+De pijn is erger als ik iets til. = Боль сильнее, когда я что-то поднимаю.
+Ik heb al drie maanden pijn. = У меня болит уже три месяца.
+Mijn duim is stijf in de ochtend. = Утром большой палец не гнётся.
+Ik heb weinig kracht in mijn hand. = В руке мало силы.
+Op een schaal van nul tot tien is de pijn een zes. = По шкале от нуля до десяти боль на шесть.
+Wat laat de foto zien? = Что видно на снимке?
+Welke behandelingen zijn mogelijk? = Какие есть варианты лечения?
+Wat zijn de risico's van de operatie? = Какие риски у операции?
+Hoe lang duurt het herstel? = Сколько длится восстановление?
+Wat mag ik nu niet doen met mijn hand? = Чего мне сейчас нельзя делать рукой?
+Kunt u dat in de brief zetten? = Можете написать это в письме?
+Kunt u mij verwijzen? = Можете дать мне направление?
+Ik wil graag een kopie van mijn medisch dossier. = Я хочу получить копию своей медкарты.
+@tab Bedrijfsarts
+Ik kan niet langer dan tien minuten schrijven. = Я не могу писать дольше десяти минут.
+Ik kan geen zware dozen tillen. = Я не могу поднимать тяжёлые коробки.
+Na een uur wordt de pijn erger. = Через час боль усиливается.
+De volgende dag heb ik meer pijn. = На следующий день болит сильнее.
+Dit lukt wel, maar dit lukt niet. = Это получается, а это нет.
+Welke beperkingen schrijft u op? = Какие ограничения вы записываете?
+Wilt u dit in het verslag zetten? = Запишите это, пожалуйста, в отчёт.
+Wanneer krijg ik het verslag? = Когда я получу отчёт?
+Ik deed elke dag hetzelfde werk met mijn handen. = Каждый день я делал одну и ту же работу руками.
+De klachten zijn op het werk begonnen. = Жалобы начались на работе.
+In de vakantie had ik minder pijn. = В отпуске болело меньше.
+Ik denk dat de klachten door mijn werk komen. = Я думаю, что жалобы из-за работы.
+Wilt u onderzoeken of dit een beroepsziekte is? = Проверьте, пожалуйста, профессиональное ли это заболевание.
+Kunt u uw antwoord op papier zetten? = Можете дать ответ письменно?
+Ik ben het niet eens met het advies. = Я не согласен с заключением.
+Ik wil graag een second opinion van een andere bedrijfsarts. = Я хочу мнение другого bedrijfsarts.
+@tab Работодатель
+Over mijn klachten praat ik met de bedrijfsarts. = О жалобах я говорю с bedrijfsarts.
+Ik wil graag meewerken aan mijn re-integratie. = Я хочу участвовать в своей реинтеграции.
+Welk werk is het precies? = Какая именно это работа?
+Hoeveel uur per dag is het? = Сколько часов в день?
+Past dit werk bij het advies van de bedrijfsarts? = Эта работа соответствует заключению bedrijfsarts?
+Ik wil het proberen, maar ik stop als de pijn erger wordt. = Я готов попробовать, но остановлюсь, если боль усилится.
+Dit werk is te zwaar voor mijn hand. = Эта работа слишком тяжёлая для моей руки.
+Ik wil graag meewerken, maar dit past niet bij mijn beperkingen. = Я хочу участвовать, но это не подходит к моим ограничениям.
+Heeft u ander werk voor mij? = Есть ли у вас другая работа для меня?
+Wat zijn de afspraken? = О чём мы договариваемся?
+Bedoelt u dat ik maandag begin? = Вы имеете в виду, что я начинаю в понедельник?
+Kunt u dit per e-mail bevestigen? = Подтвердите это, пожалуйста, по почте.
+Ik wil het eerst thuis rustig lezen. = Сначала я хочу спокойно прочитать дома.
+Ik ben het niet eens met dit punt. = Я не согласен с этим пунктом.
+Ik teken alleen voor gezien. = Я подписываю только, что ознакомился.
+Ik bespreek dit eerst met mijn adviseur. = Сначала я обсужу это с консультантом.
+Ik teken vandaag niets. = Сегодня я ничего не подписываю.
+Waarom is mijn loon niet betaald? = Почему мне не выплатили зарплату?
+Kunt u de reden op papier zetten? = Напишите, пожалуйста, причину.
+@tab Телефон
+Goedemorgen, ik wil graag een afspraak maken. = Доброе утро, я хочу записаться на приём.
+Ik spreek een beetje Nederlands. Kunt u langzaam praten? = Я немного говорю по-нидерландски. Можете говорить медленно?
+Ik moet mijn afspraak verzetten. = Мне нужно перенести приём.
+Kan er een tolk bij zijn? = Можно, чтобы был переводчик?
+Mag er iemand met mij mee? = Можно мне прийти не одному?
+Kunt u mij terugbellen? = Можете мне перезвонить?
+Ik ben bereikbaar op dit nummer. = Я доступен по этому номеру.
+Met wie spreek ik? = С кем я говорю?
+Kunt u dat per e-mail sturen? = Можете прислать это по почте?
+Ik meld me ziek. = Я сообщаю, что болен.
+Ik kan vandaag niet werken. = Я не могу сегодня работать.
+Ik weet nog niet hoe lang het duurt. = Я пока не знаю, сколько это продлится.
+@tab UWV
+Ik heb een brief gekregen, maar ik begrijp hem niet. = Я получил письмо, но не понимаю его.
+Welke documenten heeft u van mij nodig? = Какие документы вам от меня нужны?
+Ik vraag een deskundigenoordeel aan bij het UWV. = Я запрашиваю заключение эксперта в UWV.
+Mijn contract eindigt en ik ben nog ziek. = Мой договор заканчивается, а я ещё болен.
+Wanneer meldt u mij ziek bij het UWV? = Когда вы сообщите в UWV о моей болезни?
+Wat betekent spoor 2 voor mij? = Что для меня значит spoor 2?
+Zijn alle mogelijkheden bij mijn eigen werkgever onderzocht? = Все ли возможности у моего работодателя изучены?
+Hoe vraag ik een uitkering aan? = Как мне подать заявку на пособие?
+Wanneer krijg ik de beslissing? = Когда я получу решение?
+Kunt u mij helpen met het formulier? = Можете помочь мне с бланком?
+
+@rep Приём у huisarts | Вы пришли к семейному врачу с болью в запястье. | Huisarts
+> Goedemorgen. Wat kan ik voor u doen? = Доброе утро. Чем могу помочь?
++ Ik heb al zes weken pijn in mijn pols. = У меня уже шесть недель болит запястье. | Сразу понятно, где болит и как давно.
+- Ik ben ziek. = Я болен. | Слишком общо: врач не знает, что болит.
+- Het gaat wel goed. = Да всё нормально. | Врач подумает, что помощь не нужна.
+> Wanneer is de pijn erger? = Когда боль сильнее?
++ De pijn is erger als ik iets til. = Боль сильнее, когда я что-то поднимаю. | Названо конкретное действие.
+- Altijd en overal. = Всегда и везде. | Неточно. Врачу нужен пример.
+- Dat weet ik niet. = Я не знаю. | Если правда не знаете, так и скажите. Но лучше заранее вспомнить пример.
+> De pees is ontstoken. Uw hand heeft rust nodig. = Сухожилие воспалено. Руке нужен покой.
++ Wat mag ik nu niet doen met mijn hand? = Чего мне сейчас нельзя делать рукой? | Вы узнаете, что именно значит «покой».
+- Goed, tot ziens. = Хорошо, до свидания. | Вы уйдёте и не узнаете, чего нельзя делать.
+- Ja, ik begrijp het. = Да, понимаю. | Говорите так, только если правда поняли.
+> U mag niet zwaar tillen. Ga ook naar de fysiotherapeut. = Нельзя поднимать тяжёлое. Сходите и к физиотерапевту.
++ Kunt u mij verwijzen? = Можете дать мне направление? | Вежливо и по делу.
+- Nee, dat helpt niet. = Нет, это не поможет. | Звучит как отказ от лечения.
+- Welke fysiotherapeut? Ik ken er geen. = Какой физиотерапевт? Я никого не знаю. | Можно, но сначала спросите о направлении.
+> Ja, dat kan. Heeft u nog vragen? = Да, можно. У вас ещё есть вопросы?
++ Ja, kunt u uw advies op papier zetten? = Да, можете написать ваш совет на бумаге? | Дома можно спокойно перечитать и перевести.
+- Nee, dank u. = Нет, спасибо. | Подходит, только если вопросов нет.
+- Ik bel later wel. = Я потом позвоню. | Лучше спросить сейчас, пока врач рядом.
+
+@rep У специалиста | Врач в больнице рассказывает о результате снимка. | Specialist
+> Op de foto zie ik een ontstoken gewricht. = На снимке я вижу воспалённый сустав.
++ Welke behandelingen zijn mogelijk? = Какие есть варианты лечения? | Сначала узнайте все варианты.
+- Dat kan niet. = Этого не может быть. | Спор не поможет. Лучше спросить, что делать дальше.
+- Ik wil meteen een operatie. = Хочу сразу операцию. | Сначала узнайте варианты и риски.
+> Een spalk, een injectie of een operatie. = Шина, укол или операция.
++ Wat zijn de risico's van de operatie? = Какие риски у операции? | Важный вопрос до решения.
+- U kiest maar. = Выбирайте сами. | Врач советует, но решаете вы.
+- Dan doe ik niets. = Тогда я ничего не буду делать. | Вы отказываетесь, ещё не узнав подробностей.
+> Soms blijft de hand stijf. Dat gebeurt niet vaak. = Иногда рука остаётся малоподвижной. Это бывает нечасто.
++ Hoe lang duurt het herstel? = Сколько длится восстановление? | Это нужно знать, чтобы планировать.
+- Dat is niet erg. = Это не страшно. | Не спешите: спросите, что будет потом.
+- Goed, kan het morgen? = Хорошо, можно завтра? | Слишком рано: вы ещё не всё узнали.
+> Ongeveer zes weken. U mag dan niet tillen. = Примерно шесть недель. Поднимать тяжёлое тогда нельзя.
++ Kunt u dat in de brief zetten? = Можете написать это в письме? | Тогда запрет будет записан, а не только сказан.
+- Zes dagen? Goed. = Шесть дней? Хорошо. | Weken — недели, dagen — дни. Не поняли — переспросите.
+- Een beetje tillen kan wel. = Немного поднимать можно. | Врач сказал, что нельзя.
+> Wilt u vandaag beslissen? = Хотите решить сегодня?
++ Ik wil hier graag over nadenken. = Я хочу об этом подумать. | Вежливо, и вы не отказываетесь.
+- Ja, doe maar. = Да, давайте. | Так можно, только если вы уверены.
+- Nee. = Нет. | Слишком коротко: врач не поймёт, чего вы хотите.
+
+@rep Приём у bedrijfsarts | Врач спрашивает, что вы можете делать на работе. | Bedrijfsarts
+> Hoe gaat het met uw hand? = Как ваша рука?
++ Ik kan tien minuten schrijven. Daarna heb ik pijn. = Я могу писать десять минут. Потом болит. | Действие, время и что бывает после.
+- Het gaat wel goed. = Да всё нормально. | Врач может решить, что ограничений нет.
+- Ik kan niets. = Я ничего не могу. | Неточно. Назовите, что получается, а что нет.
+> Kunt u tillen? = Можете поднимать?
++ Een kopje lukt wel, maar een zware doos lukt niet. = Чашку могу, а тяжёлую коробку нет. | Честно сказано и о том, и о другом.
+- Nee, helemaal niets. = Нет, совсем ничего. | Если лёгкое поднять получается, скажите об этом.
+- Ja hoor. = Да, конечно. | Врач запишет, что ограничения нет.
+> En hoe is het de volgende dag? = А как на следующий день?
++ Na een uur werken heb ik de volgende dag meer pijn. = После часа работы на следующий день болит сильнее. | Врач видит связь с нагрузкой.
+- Slecht. = Плохо. | Слишком коротко. Скажите, что именно бывает и после чего.
+- Dat staat in mijn dossier. = Это есть в моём деле. | Врач спрашивает вас. Лучше ответить самому.
+> Ik denk aan vier uur werk per dag. = Я думаю о четырёх часах работы в день.
++ Na twee uur wordt de pijn erger. Kunnen we met twee uur beginnen? = Через два часа боль усиливается. Можем начать с двух часов? | Есть причина и своё предложение.
+- Goed. = Хорошо. | Не соглашайтесь, если знаете, что не получится.
+- Nee, ik ga niet werken. = Нет, работать я не пойду. | Звучит как отказ участвовать.
+> Dat is goed. Ik schrijf nu het advies. = Хорошо. Сейчас я пишу заключение.
++ Welke beperkingen schrijft u op? = Какие ограничения вы записываете? | Можно сразу проверить, всё ли верно.
+- Schrijf maar op dat ik niets kan. = Напишите, что я ничего не могу. | Это преувеличение. Просите записать, как есть.
+- Dank u, tot ziens. = Спасибо, до свидания. | Вы не узнаете, что записано.
+
+@rep Звонок работодателя | Вы на больничном. Звонит начальник. | Werkgever
+> Goedemorgen. Hoe gaat het met u? = Доброе утро. Как вы?
++ Ik ben nog ziek. Ik kan nog niet werken. = Я ещё болен. Работать пока не могу. | Коротко и ясно.
+- Prima, dank u. = Отлично, спасибо. | Начальник подумает, что вы здоровы.
+- Waarom belt u? = Зачем вы звоните? | Звучит резко.
+> Wat heeft u precies? = А что у вас именно?
++ Over mijn klachten praat ik met de bedrijfsarts. = О жалобах я говорю с bedrijfsarts. | Вежливо, и вы ничего не рассказываете о болезни.
+- Dat zeg ik niet! = Не скажу! | По сути верно, но звучит грубо.
+- Ik stuur u de brief van mijn arts. = Я пришлю вам письмо моего врача. | О здоровье говорите с bedrijfsarts, а не с начальником.
+> Goed. Hoe lang duurt het nog? = Хорошо. Сколько это ещё продлится?
++ Dat weet ik nog niet. Donderdag praat ik met de bedrijfsarts. = Пока не знаю. В четверг я говорю с bedrijfsarts. | Честно, и начальник знает, что будет дальше.
+- Morgen ben ik beter. = Завтра я буду здоров. | Не обещайте того, чего не знаете.
+- Heel lang. = Очень долго. | Неточно. Не знаете — так и скажите.
+> Welk werk moet een collega overnemen? = Какую работу должен взять коллега?
++ De bestellingen van deze week. = Заказы этой недели. | Ясный ответ на рабочий вопрос.
+- Dat is niet mijn probleem. = Это не моя проблема. | Звучит как отказ помогать.
+- Alles. = Всю. | Лучше назвать, что срочно.
+> Kunt u maandag komen praten? = Можете прийти в понедельник поговорить?
++ Waar gaat het gesprek over? Kunt u dat per e-mail sturen? = О чём будет разговор? Можете прислать это по почте? | Вы не отказываетесь и сможете подготовиться.
+- Nee, ik ben ziek. = Нет, я болен. | Звучит как отказ. Сначала узнайте тему.
+- Ja, goed. = Да, хорошо. | Можно, но спросите тему, чтобы подготовиться.
+
+@rep Предложение passend werk | Работодатель предлагает работу на время болезни. | Werkgever
+> Wij hebben ander werk voor u. = У нас есть для вас другая работа.
++ Dat is goed. Welk werk is het precies? = Хорошо. Какая именно это работа? | Вы открыты к разговору и узнаёте подробности.
+- Dat doe ik niet. = Я это делать не буду. | Звучит как отказ, хотя вы ещё не знаете, что за работа.
+- Goed, ik begin morgen. = Хорошо, начну завтра. | Сначала узнайте, что это за работа.
+> U pakt dozen in, vier uur per dag. = Упаковывать коробки, четыре часа в день.
++ Past dit werk bij het advies van de bedrijfsarts? = Эта работа соответствует заключению bedrijfsarts? | Вопрос по делу: сравнить с заключением.
+- Dat is te veel! = Это слишком много! | Без причины звучит как жалоба. Сошлитесь на заключение.
+- Goed. = Хорошо. | Сначала проверьте, что написано в заключении.
+> In het advies staat: niet tillen. Maar de dozen zijn klein. = В заключении написано: не поднимать. Но коробки маленькие.
++ Ik wil graag meewerken, maar dit past niet bij mijn beperkingen. = Я хочу участвовать, но это не подходит к моим ограничениям. | Видно и желание, и причину.
+- Dan probeer ik het toch. = Тогда я всё равно попробую. | Врач записал, что поднимать нельзя.
+- U begrijpt er niets van. = Вы ничего не понимаете. | Грубо. Разговор станет труднее.
+> U kunt ook lijsten controleren, twee uur per dag. = Можно ещё проверять списки, два часа в день.
++ Ik wil het proberen, maar ik stop als de pijn erger wordt. = Я готов попробовать, но остановлюсь, если боль усилится. | Готовность и понятное условие.
+- Nee, dat is saai. = Нет, это скучно. | Скучно — не причина. Если дело в здоровье, скажите об этом.
+- Goed, acht uur kan ook. = Хорошо, можно и восемь часов. | Не обещайте больше, чем можете.
+> Mooi, dan begint u maandag. = Отлично, тогда начинаете в понедельник.
++ Kunt u dit per e-mail bevestigen? = Подтвердите это, пожалуйста, по почте. | Договорённость останется на письме.
+- Oké. = Окей. | Позже будет трудно вспомнить, о чём договорились.
+- Misschien. = Может быть. | Непонятно, согласны вы или нет.
+
+@rep Просят подписать сразу | На встрече вам дают документ и ручку. | Werkgever
+> Hier is een document. Kunt u even tekenen? = Вот документ. Подпишете?
++ Wat voor document is het? = Что это за документ? | Первый вопрос перед любой подписью.
+- Ja, natuurlijk. = Да, конечно. | Вы ещё не знаете, что подписываете.
+- Nee! = Нет! | Резко. Сначала спросите, что это.
+> Het gaat over het einde van uw contract. = Он об окончании вашего договора.
++ Ik teken vandaag niets. Ik wil het eerst rustig lezen. = Сегодня я ничего не подписываю. Сначала хочу спокойно прочитать. | Спокойно и твёрдо.
+- Waar moet ik tekenen? = Где подписать? | Не подписывайте то, что не прочитали и не проверили.
+- Is het goed voor mij? = Это хорошо для меня? | Спросите об этом своего консультанта, а не работодателя.
+> Maar het voorstel is alleen vandaag geldig. = Но предложение действует только сегодня.
++ Ik bespreek dit eerst met mijn adviseur. = Сначала я обсужу это с консультантом. | Спешка — не причина подписывать.
+- Dan teken ik snel. = Тогда быстро подпишу. | Именно в спешке легко ошибиться.
+- Dat is niet waar! = Это неправда! | Не спорьте. Просто скажите, что вам нужно время.
+> Waarom? Het is een goed voorstel. = Зачем? Это хорошее предложение.
++ Ik begrijp het document nog niet goed. Ik heb tijd nodig. = Я ещё не очень понимаю документ. Мне нужно время. | Честная и понятная причина.
+- Sorry, dan teken ik. = Извините, тогда подпишу. | Извиняться не за что. Время подумать — обычная просьба.
+- Ik vertrouw u niet. = Я вам не доверяю. | Разговор станет труднее. Говорите о документе, а не о человеке.
+> Goed. Wanneer krijg ik uw antwoord? = Хорошо. Когда я получу ваш ответ?
++ Mag ik een kopie? U krijgt mijn antwoord per e-mail. = Можно мне копию? Вы получите мой ответ по почте. | Документ будет у вас, а ответ — на письме.
+- Nooit. = Никогда. | Грубо и закрывает разговор.
+- Morgenochtend. = Завтра утром. | Не обещайте, если не успеете проверить документ.
+! Соглашение об увольнении (_vaststellingsovereenkomst_) во время болезни может лишить пособия. До подписи его должен проверить юрист.
+
+@brief Перенести приём | Врачу, физиотерапевту или bedrijfsarts, если не можете прийти. | Afspraak verzetten
+Goedemorgen, = Доброе утро!
+Ik heb een afspraak op {День приёма: dinsdag} om {Время приёма: tien uur}. = У меня приём {1} в {2}.
+Dan kan ik helaas niet komen. = К сожалению, тогда я не могу прийти.
+Ik wil de afspraak graag verzetten. = Я хочу перенести приём.
+Kan het op {Новый день: donderdag}? = Можно в другой день: {3}?
+Kunt u de nieuwe afspraak per e-mail bevestigen? = Подтвердите, пожалуйста, новую запись по почте.
+Met vriendelijke groet, = С уважением,
+@brief Попросить отчёт bedrijfsarts | Если приём был, а отчёта у вас нет. | Verslag van de bedrijfsarts
+Goedemorgen, = Доброе утро!
+Op {День приёма: 4 mei} had ik een afspraak met de bedrijfsarts. = {1} у меня был приём у bedrijfsarts.
+Ik heb het verslag nog niet gekregen. = Я ещё не получил отчёт.
+Kunt u mij het verslag sturen? = Можете прислать мне отчёт?
+Ik krijg het graag per {Как прислать, e-mail или post: e-mail}. = Я хотел бы получить его так: {2}.
+Alvast bedankt. = Заранее спасибо.
+Met vriendelijke groet, = С уважением,
+@brief Подтвердить договорённости | Работодателю после встречи или звонка. | Onze afspraken
+Goedemiddag, = Добрый день!
+Dank u voor het gesprek op {День встречи: 4 mei}. = Спасибо за разговор {1}.
+Dit zijn onze afspraken. = Вот наши договорённости.
+Vanaf {С какого дня: maandag} werk ik {Сколько часов: twee uur} per dag. = Начиная с ({2}) я работаю {3} в день.
+Mijn taak is: {Какая работа: lijsten controleren}. = Моя задача: {4}.
+Op {День следующей встречи: 18 mei} praten we weer. = {5} мы снова поговорим.
+Klopt dit? Kunt u dit per e-mail bevestigen? = Всё верно? Подтвердите это, пожалуйста, по почте.
+Met vriendelijke groet, = С уважением,
+@brief Попросить описание работы | Работодатель предложил работу, а подробностей мало. | Vraag over het aangepaste werk
+Goedemiddag, = Добрый день!
+Dank u voor uw voorstel van {День предложения: 4 mei}. = Спасибо за ваше предложение от {1}.
+Ik wil graag meewerken aan mijn re-integratie. = Я хочу участвовать в своей реинтеграции.
+Kunt u het werk op papier beschrijven? = Можете описать эту работу письменно?
+Welke taken zijn het precies? = Какие именно это задачи?
+Hoeveel uur per dag is het, en op welke dagen? = Сколько часов в день и в какие дни?
+Moet ik daarbij tillen? = Нужно ли при этом поднимать тяжёлое?
+Past dit werk bij het advies van de bedrijfsarts? = Соответствует ли эта работа заключению bedrijfsarts?
+Met vriendelijke groet, = С уважением,
+@brief Боль усилилась | Работодателю, если от облегчённой работы стало хуже. | Aangepast werk gaat niet goed
+Goedemorgen, = Доброе утро!
+Sinds {С какого дня: maandag} doe ik aangepast werk. = Начиная с ({1}) я делаю облегчённую работу.
+Na {Через сколько времени: een uur} wordt de pijn erger. = Боль усиливается, когда проходит {2}.
+Dit lukt niet: {Что не получается: dozen inpakken}. = Это не получается: {3}.
+Dit lukt wel: {Что получается: lijsten controleren}. = Это получается: {4}.
+Ik wil graag blijven meewerken. = Я хочу и дальше участвовать.
+Kunnen we het werk aanpassen? = Можем ли мы изменить эту работу?
+Ik wil ook graag een nieuwe afspraak met de bedrijfsarts. = Ещё я хочу новый приём у bedrijfsarts.
+Met vriendelijke groet, = С уважением,
+@brief Попросить время на ответ | Если вам прислали документ и ждут быстрого ответа. | Mijn reactie op uw brief
+Goedemiddag, = Добрый день!
+Ik heb uw brief van {День письма: 4 mei} ontvangen. = Я получил ваше письмо от {1}.
+Ik wil de brief rustig lezen en met mijn adviseur bespreken. = Я хочу спокойно прочитать письмо и обсудить его с консультантом.
+Daarvoor heb ik wat tijd nodig. = Для этого мне нужно немного времени.
+U krijgt mijn antwoord op {День ответа: 18 mei}. = Вы получите мой ответ {2}.
+Is dat goed? Kunt u dit bevestigen? = Это подходит? Подтвердите, пожалуйста.
+Met vriendelijke groet, = С уважением,

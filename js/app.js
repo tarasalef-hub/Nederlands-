@@ -3,7 +3,7 @@
 'use strict';
 const $ = s => document.querySelector(s), G = GEN, C = GEN.C, S = () => ST.S;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const P = { heart: 'M12 20S4 15 4 9a4 4 0 018-1.500A4 4 0 0120 9c0 6-8 11-8 11zM7 12h3l1.500-3 2 5 1.200-2H17', home: 'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10', book: 'M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 21a2 2 0 002 0h13M8 7h7', dict: 'M5 4h14v16H5zM9 4v16M12 9h4M12 13h4', play: 'M7 4l13 8-13 8z', run: 'M4 12l5 5L20 6', chart: 'M4 20V10M10 20V4M16 20v-8M21 20H3', vol: 'M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 010 7M19 6a9 9 0 010 12', back: 'M15 5l-7 7 7 7', gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5', x: 'M6 6l12 12M18 6L6 18', mic: 'M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4', stop: 'M7 7h10v10H7z', ok: 'M5 12l5 5 9-11', rep: 'M4 12a8 8 0 0113.7-5.7L20 8M20 4v4h-4M20 12a8 8 0 01-13.7 5.7L4 16M4 20v-4h4', pen: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3', card: 'M4 8h12v12H4zM8 8V4h12v12h-4', ear: 'M7 9a5 5 0 0110 0c0 4-4 5-4 8a3 3 0 01-5 2M10 9a2 2 0 014 0', num: 'M9 4L7 20M17 4l-2 16M4 9h16M3 15h16', clock: 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3 2', warn: 'M12 4l9 16H3zM12 10v4M12 17v.5', list: 'M8 6h12M8 12h12M8 18h12M4 6h.5M4 12h.5M4 18h.5', q: 'M9 9a3 3 0 116 0c0 2-3 2-3 5M12 18v.5', no: 'M12 3a9 9 0 100 18 9 9 0 000-18zM6 6l12 12', swap: 'M4 8h14l-4-4M20 16H6l4 4', copy: 'M8 8h12v12H8zM4 16V4h12', down: 'M12 4v11M7 11l5 5 5-5M4 20h16', up: 'M12 16V5M7 9l5-5 5 5M4 20h16', next: 'M9 5l7 7-7 7' };
+const P = { talk: 'M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5', mail: 'M3 6h18v12H3zM3 7l9 7 9-7', star: 'M12 4l2.500 5.200 5.500.8-4 4 1 5.700-5-2.700-5 2.700 1-5.700-4-4 5.500-.8z', heart: 'M12 20S4 15 4 9a4 4 0 018-1.500A4 4 0 0120 9c0 6-8 11-8 11zM7 12h3l1.500-3 2 5 1.200-2H17', home: 'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10', book: 'M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 21a2 2 0 002 0h13M8 7h7', dict: 'M5 4h14v16H5zM9 4v16M12 9h4M12 13h4', play: 'M7 4l13 8-13 8z', run: 'M4 12l5 5L20 6', chart: 'M4 20V10M10 20V4M16 20v-8M21 20H3', vol: 'M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 010 7M19 6a9 9 0 010 12', back: 'M15 5l-7 7 7 7', gear: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5', x: 'M6 6l12 12M18 6L6 18', mic: 'M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4', stop: 'M7 7h10v10H7z', ok: 'M5 12l5 5 9-11', rep: 'M4 12a8 8 0 0113.7-5.7L20 8M20 4v4h-4M20 12a8 8 0 01-13.7 5.7L4 16M4 20v-4h4', pen: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3', card: 'M4 8h12v12H4zM8 8V4h12v12h-4', ear: 'M7 9a5 5 0 0110 0c0 4-4 5-4 8a3 3 0 01-5 2M10 9a2 2 0 014 0', num: 'M9 4L7 20M17 4l-2 16M4 9h16M3 15h16', clock: 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3 2', warn: 'M12 4l9 16H3zM12 10v4M12 17v.5', list: 'M8 6h12M8 12h12M8 18h12M4 6h.5M4 12h.5M4 18h.5', q: 'M9 9a3 3 0 116 0c0 2-3 2-3 5M12 18v.5', no: 'M12 3a9 9 0 100 18 9 9 0 000-18zM6 6l12 12', swap: 'M4 8h14l-4-4M20 16H6l4 4', copy: 'M8 8h12v12H8zM4 16V4h12', down: 'M12 4v11M7 11l5 5 5-5M4 20h16', up: 'M12 16V5M7 9l5-5 5 5M4 20h16', next: 'M9 5l7 7-7 7' };
 const ic = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[n]}"/></svg>`;
 const SLOW = '<b class="slow">0,4×</b>';
 const cyr = s => /[а-яё]/i.test(s);
@@ -97,9 +97,10 @@ function render() {
   if (!C.days.length) return; VO.stop(); if (!$('#sheet').hidden) closeSheet();
   const h = here(), p = h.split('-'); document.body.classList.toggle('run', h === 'run'); if (h !== lastH) scrollTo(0, 0); lastH = h;
   if (p[0] === 'les' && C.lessons.find(l => l.n === +p[1])) return lesson(+p[1]);
+  if (p[0] === 'rep' && HU && HU.rep[p[1] - 1]) return repPage(+p[1] - 1); if (p[0] === 'brief' && HU && HU.brief[p[1] - 1]) return briefPage(+p[1] - 1);
   if (p[0] === 'day' && G.day(+p[1], +p[2])) return dayPage(G.day(+p[1], +p[2]));
   if (p[0] === 'step' && G.day(+p[1], +p[2])) return stepPage(G.day(+p[1], +p[2]), +p[3] - 1);
-  (({ course, werk, lessons, words, practice, progress, setup, verbs, run: runPage })[h] || course)();
+  (({ course, werk, frazy, brief, rep, lessons, words, practice, progress, setup, verbs, run: runPage })[h] || course)();
 }
 
 /* ---- Курс ---- */
@@ -123,7 +124,7 @@ function course() {
   show(`<div class="hero">${town()}</div><section class="today"><h1>${all ? 'Все занятия пройдены' : esc(d.ru)}</h1><p class="mut" style="margin:0">Les ${d.les}, занятие ${d.n} из 5 · <span lang="nl">${esc(d.nl)}</span></p><div class="dots" role="img" aria-label="Пройдено шагов: ${ST.steps(k)} из 6">${STEP.map((s, j) => `<i class="${ST.step(k, j) ? 'on' : ''}"></i>`).join('')}</div>
   <button class="btn big" data-a="cont">${ic('play')}Продолжить</button><p class="mut" style="text-align:center;margin:10px 0 0">${run ? 'Незаконченная серия заданий' : all ? 'Повторение слов и практика' : 'Дальше: ' + STEP[i].toLowerCase()}</p></section>
   <div class="facts"><button data-a="due"><b>${due}</b><span>${plur(due, 'слово', 'слова', 'слов')} повторить</span></button><div><b>${st}</b><span>${plur(st, 'день', 'дня', 'дней')} подряд</span></div></div>
-  ${C.werk ? `<div class="list" style="margin-top:14px">${wcard()}</div>` : ''}
+  ${C.werk ? `<div class="list" style="margin-top:14px">${wcard()}${HU ? `<button class="card" data-go="frazy"><span class="n">${ic('talk')}</span><div><h3>Фразы под рукой</h3><span class="mut">для приёма, встречи и звонка</span></div></button>` : ''}</div>` : ''}
   ${VO.ok ? '' : `<button class="warn" data-a="voice"><b>Нет нидерландского голоса.</b> Нажмите, чтобы включить звук.</button>`}`, 'course');
 }
 function startDue(ctx) {
@@ -143,7 +144,7 @@ const line = x => `<div class="line"><p>${nl(x.nl)}</p><p class="ru">${esc(x.ru)
 const notes = d => d.note.map(n => `<div class="${n.t === 'Не говорить' ? 'err' : 'info'}"><h3>${esc(n.t)}</h3>${n.text.map(t => `<p>${md(t)}</p>`).join('')}</div>`).join('');
 function werk() {
   const D = C.werk.days, cur = D.find(d => key(d) === S().wcur && !ST.full(key(d))) || D.find(d => !ST.full(key(d))); top(esc(C.werk.ru), 'course');
-  show(`<h1>${esc(C.werk.ru)}</h1><p class="mut">Для разговоров с врачом, bedrijfsarts и работодателем. Все занятия открыты, начинайте с того, что нужно сейчас.</p><h2>Занятия</h2><div class="list">${D.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cur ? 'next' : ''}" data-go="day-${d.les}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut" lang="nl">${esc(d.nl)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}</div><div class="sp"></div><button class="btn sec" data-a="lwords" data-v="${C.werk.n}">Слова раздела: ${C.werk.words.length}</button>${DISC}`, 'course');
+  show(`<h1>${esc(C.werk.ru)}</h1><p class="mut">Для разговоров с врачом, bedrijfsarts и работодателем. Все занятия открыты, начинайте с того, что нужно сейчас.</p>${HU ? `<div class="list">${TOOLS.map(([h, i, t, u]) => `<button class="card" data-go="${h}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>` : ''}<h2>Занятия</h2><div class="list">${D.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cur ? 'next' : ''}" data-go="day-${d.les}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut" lang="nl">${esc(d.nl)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}</div><div class="sp"></div><button class="btn sec" data-a="lwords" data-v="${C.werk.n}">Слова раздела: ${C.werk.words.length}</button>${DISC}`, 'course');
 }
 const TESTS = { A: 'Контрольная А: Les 1–5', B: 'Контрольная Б: Les 6–10' };
 const tline = id => { const t = S().test[id]; return t ? `лучший результат ${t.b}%` : 'ещё не сдавали'; };
@@ -267,6 +268,53 @@ function result() {
   $('#main').innerHTML = `<section class="task">${head}${bad.length ? `<h2>Обратите внимание</h2>${bad.map(([t, i]) => { const f = full(t), q = t.type === 'card' ? '' : (t.q || (t.audio ? 'На слух' : '')); return `<div class="rv row"><div style="flex:1">${q ? `<p class="mut sm">${qfmt(q)}</p>` : ''}${R.given && R.given[i] ? `<p class="sm">Ваш ответ: ${esc(R.given[i])}</p>` : ''}<p><b lang="nl">${esc(t.type === 'card' ? G.label(C.byId[t.q]) : t.ans[0])}</b></p><p class="sm">${esc(t.why || '')}</p></div>${f ? spk(f) : ''}</div>`; }).join('')}` : ''}<div class="act">${btn}</div></section>`; scrollTo(0, 0);
 }
 
+/* ---- Фразы под рукой, репетиция, письма ---- */
+let HU = null; const TOOLS = [['frazy', 'talk', 'Фразы под рукой', 'крупный текст и звук для встречи'], ['rep', 'mic', 'Репетиция разговора', '6 разговоров с выбором ответа'], ['brief', 'mail', 'Письма', '6 образцов, которые можно скопировать']];
+const FZ = { t: 0, q: '' }, fav = () => S().fav || [];
+function frazy() {
+  top('Фразы под рукой', 'course');
+  show(`<div class="sos">${HU.sos.map((x, i) => `<button data-a="big" data-v="${i}">${esc(x.t)}</button>`).join('')}</div><input type="search" id="fq" placeholder="Поиск: боль или pijn" aria-label="Поиск фразы" value="${esc(FZ.q)}" autocomplete="off" autocapitalize="none"><div class="chips scroll">${['Избранное', ...HU.tab.map(t => t.t)].map((t, i) => `<button class="chip" data-a="ft" data-v="${i - 1}" aria-pressed="${FZ.t === i - 1}">${i ? esc(t) : ic('star') + '<span class="vh">' + t + '</span>'}</button>`).join('')}</div><div id="fr"></div>${DISC}`, 'course'); flist();
+}
+function flist() {
+  const box = $('#fr'); if (!box) return; const n = s => AN.bare(s.toLowerCase().replace(/ё/g, 'е')), q = n(FZ.q.trim()), all = HU.tab.flatMap(t => t.l), f = fav();
+  const a = q ? all.filter((x, i) => (n(x.nl).includes(q) || n(x.ru).includes(q)) && all.findIndex(y => y.nl === x.nl) === i) : FZ.t < 0 ? all.filter(x => f.includes(x.nl)) : HU.tab[FZ.t].l;
+  box.innerHTML = a.map(x => `<div class="fz"><button class="tx" data-a="big" data-v="${esc(x.nl)}"><b lang="nl">${esc(x.nl)}</b><span>${esc(x.ru)}</span></button><button class="ib st ${f.includes(x.nl) ? 'on' : ''}" data-a="fav" data-v="${esc(x.nl)}" aria-label="В избранное" aria-pressed="${f.includes(x.nl)}">${ic('star')}</button>${spk(x.nl)}</div>`).join('') || `<p style="padding:20px 0">${q ? 'Ничего не нашлось. Попробуйте одно слово.' : 'Пока пусто. Нажмите на звёздочку рядом с фразой, и она появится здесь.'}</p>`;
+}
+function rep() {
+  top('Репетиция разговора', 'werk');
+  show(`<h1>Репетиция разговора</h1><p class="mut">Собеседник говорит, вы выбираете ответ или говорите сами. Все разговоры вымышленные.</p><div class="list">${HU.rep.map((r, i) => `<button class="card ${(S().rep || {})[i] ? 'done' : ''}" data-go="rep-${i + 1}"><span class="n">${(S().rep || {})[i] ? ic('ok') : i + 1}</span><div><h3>${esc(r.t)}</h3><span class="mut">${esc(r.intro)}</span></div></button>`).join('')}</div>${DISC}`, 'course');
+}
+let RP = null;
+function repPage(n, keep) {
+  const r = HU.rep[n]; if (!keep || !RP || RP.n !== n) RP = { n, i: 0, ok: 0, my: 0, pick: null, open: 0, ord: null }; top(esc(r.t), 'rep'); if (!RP.my) VO.clearRec();
+  if (RP.i >= r.turns.length) {
+    S().rep = { ...S().rep, [n]: 1 }; ST.save();
+    return show(`<h1>Разговор окончен</h1><p>${RP.ok === r.turns.length ? 'Все ответы удачные.' : `Удачных ответов: ${RP.ok} из ${r.turns.length}. Ниже — разговор целиком с лучшими ответами.`}</p>${r.note ? `<div class="info"><h3>Полезно знать</h3><p>${md(r.note)}</p></div>` : ''}<button class="btn sec" data-a="rall">${ic('vol')}Прослушать разговор</button><div>${r.turns.map((t, i) => { const b = t.o.find(x => x.ok); return `<div class="line" data-l="${i * 2}"><span class="who">${esc(r.who)}</span><p>${nl(t.nl)}</p><p class="ru">${esc(t.ru)}</p>${spk(t.nl, 0, 1)}</div><div class="line" data-l="${i * 2 + 1}"><span class="who">Ik</span><p>${nl(b.nl)}</p><p class="ru">${esc(b.ru)}</p>${spk(b.nl)}</div>`; }).join('')}</div><div class="act"><button class="btn" data-a="ragain">Ещё раз</button><button class="btn ln" data-go="rep">К списку разговоров</button></div>${DISC}`, 'course');
+  }
+  const t = r.turns[RP.i], b = t.o.find(x => x.ok); RP.ord = RP.ord || G.shuf([0, 1, 2]); const pk = RP.pick == null ? null : t.o[RP.pick], done = pk || RP.my === 2;
+  show(`<p class="mut">${RP.i ? '' : esc(r.intro) + ' '}Реплика ${RP.i + 1} из ${r.turns.length}</p><div class="says"><span class="who">${esc(r.who)}</span><div class="ear"><button data-say="${esc(t.nl)}" data-sec="1" aria-label="Прослушать">${ic('vol')}</button><button data-say="${esc(t.nl)}" data-slow="1" data-sec="1" aria-label="Прослушать медленно">${SLOW}</button></div>${RP.open || done ? `<p class="q">${nl(t.nl)}</p><p class="sub">${esc(t.ru)}</p>` : '<button class="chip" data-a="ropen">Показать текст</button>'}</div>
+  ${done ? `<div class="fb ${!pk || pk.ok ? 'ok' : 'no'}" role="status">${pk ? `<h3>${ic(pk.ok ? 'ok' : 'x')}${pk.ok ? 'Хороший ответ' : 'Можно лучше'}</h3><p><b lang="nl">${esc(pk.nl)}</b><br>${esc(pk.ru)}</p><p>${esc(pk.why)}</p>` : `<h3>Сравните с образцом</h3>`}${pk && pk.ok ? '' : `<p style="margin-top:10px">${pk ? 'Лучше так:' : 'Образец:'}</p><p><b lang="nl">${esc(b.nl)}</b><br>${esc(b.ru)}</p><p>${esc(b.why)}</p>`}<div class="row wrap">${spk(b.nl)}${spk(b.nl, 1)}${VO.canRec ? `<button class="ib recb" data-a="rec" aria-label="Записать себя">${ic('mic')}</button><button class="ib" data-a="recplay" aria-label="Послушать мою запись">${ic('play')}</button>` : ''}</div><button class="btn" data-a="rnext">Дальше</button></div>`
+    : RP.my ? `<h2>Скажите свой ответ вслух</h2>${VO.canRec ? `<div class="row" id="recrow"><button class="btn ln" data-a="rec">${ic('mic')}Записать себя</button><button class="btn ln" data-a="recplay">${ic('play')}Моя запись</button></div><div class="sp"></div>` : ''}<button class="btn" data-a="rsee">Сравнить с образцом</button><div class="sp"></div><button class="btn ln" data-a="rmy" data-v="0">Выбрать из трёх</button>`
+    : `<h2>Ваш ответ</h2><div class="opts">${RP.ord.map(k => `<button class="opt" data-a="rpick" data-v="${k}"><span><span lang="nl">${esc(t.o[k].nl)}</span><small>${esc(t.o[k].ru)}</small></span></button>`).join('')}</div><div class="sp"></div><button class="btn ln" data-a="rmy" data-v="1">${ic('mic')}Скажу сам</button>`}`, 'course');
+  if (!done && !RP.said && VO.ok) { RP.said = 1; const at = here(); setTimeout(() => here() === at && VO.say(t.nl, 0, 1), 250); }
+  if (done) { const f = $('#main .fb'); f.scrollIntoView({ block: 'end', behavior: 'smooth' }); $('[data-a=rnext]').focus({ preventScroll: true }); if (VO.ok) VO.say(b.nl); }
+}
+function brief() {
+  top('Письма', 'werk');
+  show(`<h1>Письма</h1><p class="mut">Заполните пропуски и скопируйте письмо. То, что вы впишете, не сохраняется и никуда не отправляется.</p><div class="list">${HU.brief.map((r, i) => `<button class="card" data-go="brief-${i + 1}"><span class="n">${ic('mail')}</span><div><h3>${esc(r.t)}</h3><span class="mut">${esc(r.intro)}</span></div></button>`).join('')}</div>${DISC}`, 'course');
+}
+let BR = { n: -1, v: [] };
+function briefPage(n) {
+  const b = HU.brief[n]; BR = { n, v: b.f.map(() => '') }; top(esc(b.t), 'brief');
+  show(`<h1>${esc(b.t)}</h1><p class="mut">${esc(b.intro)}</p>${b.f.map((f, i) => `<label class="fl">${esc(f.t)}<input type="text" class="bf" data-i="${i}" lang="nl" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="${esc(f.ex)}"></label>`).join('')}<p class="mut sm">Пишите по-нидерландски, как в примере. Ничего не сохраняется: закроете страницу — текст исчезнет.</p><h2>Письмо</h2><p class="mut">Тема: <b lang="nl">${esc(b.subj)}</b></p><div class="letter" lang="nl" id="bt"></div><div class="sp"></div><button class="btn" data-a="bcopy">${ic('copy')}Скопировать</button><p class="mut sm" style="margin-top:10px">Имя допишите сами в конце письма.</p><button class="btn sec" data-a="bplay">${ic('vol')}Прослушать образец</button><h2>Перевод</h2><div class="letter tr" id="br"></div>${DISC}`, 'course'); bfill();
+}
+const btext = () => HU.brief[BR.n].l.map(l => l.p.map(x => typeof x === 'number' ? BR.v[x].trim() || '…' : x).join('')).join('\n');
+function bfill() {
+  const b = HU.brief[BR.n];
+  $('#bt').innerHTML = b.l.map(l => `<p>${l.p.map(x => typeof x === 'number' ? `<mark${BR.v[x].trim() ? '' : ' class="e"'}>${esc(BR.v[x].trim() || b.f[x].ex)}</mark>` : esc(x)).join('')}</p>`).join('');
+  $('#br').innerHTML = b.l.map(l => `<p>${esc(l.ru).replace(/\{(\d)\}/g, (m, k) => `<mark lang="nl"${BR.v[k - 1].trim() ? '' : ' class="e"'}>${esc(BR.v[k - 1].trim() || b.f[k - 1].ex)}</mark>`)}</p>`).join('');
+}
+
 /* ---- Словарь ---- */
 const F = [['all', 'Все'], ['noun', 'Существительные'], ['verb', 'Глаголы'], ['adj', 'Прилагательные'], ['prep', 'С предлогом'], ['ant', 'Антонимы'], ['phr', 'Фразы'], ['learn', 'В изучении'], ['known', 'Изучено'], ['due', 'На повторение']];
 const W = { les: 0, f: 'all', q: '', n: 60 };
@@ -327,7 +375,7 @@ function report() {
   const D = weekData(0), sk = skills(), ws = Object.values(S().w);
   return [`Нидерландский, отчёт за ${ST.today().split('-').reverse().join('.')}`, `Дней подряд: ${ST.streak()}`, `Занятий пройдено: ${C.days.filter(d => ST.full(key(d))).length} из ${C.days.length}. Сейчас: Les ${curDay().les}, занятие ${curDay().n}`, `Слов начато: ${ws.length}, изучено: ${ws.filter(x => x.s >= 4).length}, на повторение сегодня: ${ST.due().length}`, `За неделю: ${D.reduce((a, x) => a + cnt(x.l), 0)} ответов, ${Math.round(D.reduce((a, x) => a + (x.l ? x.l.t : 0), 0) / 60)} мин`, `Навыки (30 дней): ${Object.keys(SK).map(k => `${SK[k].toLowerCase()} ${pc(sk[k]) == null ? '—' : pc(sk[k]) + '%'}`).join(', ')}`, `Тесты: ${Object.entries(S().test).map(([k, v]) => `${k[0] === 'L' ? 'Les ' + k.slice(1) : 'контрольная ' + (k === 'A' ? 'А' : 'Б')} ${v.b}%`).join(', ') || 'ещё не сдавались'}`, `Слабые темы: ${weak().map(([k, v]) => `${byKey(k).g.ru} (${pc(v)}%)`).join('; ') || 'нет'}`].join('\n');
 }
-async function copy(t) { try { await navigator.clipboard.writeText(t); toast('Скопировано'); } catch (e) { sheet(shead('Отчёт') + `<p class="mut">Нажмите на текст и удерживайте, чтобы скопировать.</p><textarea readonly style="min-height:260px">${esc(t)}</textarea>`); } }
+async function copy(t, name = 'Отчёт', quiet) { try { await navigator.clipboard.writeText(t); toast(quiet ? 'Скопировано. Вместо пустых пропусков стоит «…»' : 'Скопировано'); } catch (e) { sheet(shead(name) + `<p class="mut">Нажмите на текст и удерживайте, чтобы скопировать.</p><textarea readonly style="min-height:260px">${esc(t)}</textarea>`); } }
 
 /* ---- Настройки ---- */
 function setup() {
@@ -365,6 +413,13 @@ const A = {
     try { await VO.rec(); b.classList.add('on'); if (b.lastChild.nodeType === 3) b.lastChild.data = 'Остановить'; toast('Говорите. Нажмите ещё раз, чтобы остановить.'); VO.fin.then(() => { b.classList.remove('on'); if (b.isConnected && b.lastChild.nodeType === 3) b.lastChild.data = 'Записать себя'; }); }
     catch (e) { document.querySelectorAll('[data-a=rec],[data-a=recplay]').forEach(x => x.remove()); toast('Микрофон недоступен. Слушайте и повторяйте вслух.'); }
   },
+  big(v) { const x = /^\d$/.test(v) ? HU.sos[+v] : HU.tab.flatMap(t => t.l).find(y => y.nl === v); if (!x) return; sheet(`<div class="bigp"><p lang="nl">${esc(x.nl)}</p><p class="mut">${esc(x.ru)}</p><div class="ear"><button data-say="${esc(x.nl)}" aria-label="Прослушать">${ic('vol')}</button><button data-say="${esc(x.nl)}" data-slow="1" aria-label="Прослушать медленно">${SLOW}</button></div><button class="btn ln" data-a="close">Закрыть</button></div>`); if (VO.ok) VO.say(x.nl); },
+  ft(v) { FZ.t = +v; FZ.q = ''; $('#fq').value = ''; document.querySelectorAll('[data-a=ft]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); flist(); },
+  fav(v) { const f = fav(); S().fav = f.includes(v) ? f.filter(x => x !== v) : [...f, v]; ST.save(); flist(); },
+  ropen() { RP.open = 1; repPage(RP.n, 1); }, rpick(v) { const o = HU.rep[RP.n].turns[RP.i].o[+v]; RP.pick = +v; if (o.ok) RP.ok++; ST.touch(); repPage(RP.n, 1); }, rmy(v) { RP.my = +v; repPage(RP.n, 1); }, rsee() { RP.my = 2; RP.ok++; ST.touch(); repPage(RP.n, 1); },
+  rnext() { VO.stop(); RP = { ...RP, i: RP.i + 1, pick: null, my: 0, open: 0, ord: null, said: 0 }; scrollTo(0, 0); repPage(RP.n, 1); }, ragain() { const n = RP.n; RP = null; scrollTo(0, 0); repPage(n); },
+  rall() { VO.all(HU.rep[RP.n].turns.flatMap((t, i) => [{ t: t.nl, second: 1, el: () => document.querySelector(`[data-l="${i * 2}"]`) }, { t: t.o.find(x => x.ok).nl, el: () => document.querySelector(`[data-l="${i * 2 + 1}"]`) }])); },
+  bcopy() { copy(btext(), 'Письмо', BR.v.some(x => !x.trim())); }, bplay() { VO.all(HU.brief[BR.n].l.map(l => ({ t: l.nl }))); },
   recplay() { VO.url ? VO.play() : toast('Сначала запишите себя'); },
   opt(v, b) { const t = R.tasks[R.q[0]]; answer(t.opts[+v], b); },
   chk() { const t = R.tasks[R.q[0]]; if (t.type === 'order') return answer(order.map(i => t.toks[i]).join(' ')); const v = $('#ans').value; if (!v.trim()) return $('#ans').focus(); answer(v); },
@@ -397,7 +452,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#sheet').hidden) return closeSheet(); if (e.key === 'Enter' && e.target.id === 'ans') { e.preventDefault(); A.chk(); }
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('g[role=button]')) { e.preventDefault(); go(e.target.dataset.go); }
 });
-document.addEventListener('input', e => { if (e.target.id === 'wq') { W.q = e.target.value; W.n = 60; wlist(); } if (e.target.id === 'txt') { S().txt[e.target.dataset.k] = e.target.value; ST.touch(); ST.save(); } });
+document.addEventListener('input', e => { if (e.target.id === 'wq') { W.q = e.target.value; W.n = 60; wlist(); } if (e.target.id === 'fq') { FZ.q = e.target.value; flist(); } if (e.target.classList.contains('bf')) { BR.v[+e.target.dataset.i] = e.target.value; bfill(); } if (e.target.id === 'txt') { S().txt[e.target.dataset.k] = e.target.value; ST.touch(); ST.save(); } });
 document.addEventListener('change', e => { const v = e.target.value; if (e.target.id === 'wl') { W.les = +v; W.n = 60; wlist(); } if (e.target.id === 'vv') { VB.v = v; verbs(); } if (e.target.id === 'sv') { S().set.voice = v; ST.save(); VO.say('Goed zo! Dit is mijn stem.'); } if (e.target.id === 'fl' && e.target.files[0]) { restore(e.target.files[0]); e.target.value = ''; } });
 addEventListener('hashchange', render);
 let hadVoice = false; VO.onchange = () => { if (VO.ok !== hadVoice) { hadVoice = VO.ok; if (['course', 'practice', 'setup'].includes(here()) && C.days.length && $('#sheet').hidden) render(); } };
@@ -407,7 +462,7 @@ async function boot() {
   try {
     const get = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u); return r.text(); };
     const ix = JSON.parse(await get('content/index.json')); const [g, ...t] = await Promise.all(['content/glos.txt', ...ix.les.map(n => `content/les${n}.txt`), ...(ix.werk ? [`content/${ix.werk}.txt`] : [])].map(get)), L = t.map(GZ.parse), wr = ix.werk ? L.pop() : null;
-    G.load(L, GZ.glos(g), wr);
+    G.load(L, GZ.glos(g), wr); if (wr) HU = GZ.hulp(await get('content/hulp.txt'));
   } catch (e) { $('#main').innerHTML = `<h1>Уроки не загрузились</h1><p>Проверьте интернет и попробуйте ещё раз. Прогресс сохранён.</p><button class="btn" onclick="location.reload()">Загрузить снова</button>`; return; }
   render(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 }

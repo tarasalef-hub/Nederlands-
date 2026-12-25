@@ -21,7 +21,7 @@ function merge(a, b) { // ничего не теряем: берём более 
   r.test = { ...o.test }; for (const k in n.test) if (!r.test[k] || n.test[k].b >= r.test[k].b) r.test[k] = n.test[k];
   const sum = l => (l ? ['w', 'g', 'l', 's'].reduce((x, k) => x + (l[k] ? l[k][1] : 0), 0) + (l.t || 0) / 1000 : -1);
   r.log = { ...o.log }; for (const k in n.log) if (sum(n.log[k]) >= sum(r.log[k])) r.log[k] = n.log[k];
-  r.txt = { ...o.txt, ...n.txt }; r.top = { ...o.top, ...n.top };
+  r.txt = { ...o.txt, ...n.txt }; r.fav = [...new Set([...(n.fav || []), ...(o.fav || [])])]; r.top = { ...o.top, ...n.top };
   return r;
 }
 function replace(n, quiet) { for (const k in S) delete S[k]; Object.assign(S, slower(n)); save(quiet); flush(); }

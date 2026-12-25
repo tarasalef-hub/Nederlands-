@@ -92,6 +92,19 @@ function parse(txt) {
   }
   return L;
 }
+/* content/hulp.txt: фразы под рукой, репетиции, письма */
+function hulp(txt) {
+  const H = { sos: [], tab: [], rep: [], brief: [] }; let sec = '', o = null;
+  for (const l of txt.split('\n').map(x => x.trim())) {
+    if (!l || l.startsWith('//')) continue;
+    if (l[0] === '@') { const m = l.match(/^@(\w+) ?(.*)$/), a = cut(m[2]); sec = m[1]; if (sec !== 'sos') H[sec].push(o = sec === 'tab' ? { t: a[0], l: [] } : sec === 'rep' ? { t: a[0], intro: a[1], who: a[2], turns: [], note: '' } : { t: a[0], intro: a[1], subj: a[2], l: [], f: [] }); continue; }
+    if (sec === 'sos') { const [t, p] = cut(l); H.sos.push({ t, ...pair(p) }); }
+    else if (sec === 'tab') o.l.push(pair(l));
+    else if (sec === 'rep') { if (l[0] === '!') o.note = l.slice(2); else if (l[0] === '>') o.turns.push({ ...pair(l.slice(2)), o: [] }); else { const [p, why] = cut(l.slice(2)); o.turns[o.turns.length - 1].o.push({ ...pair(p), why, ok: l[0] === '+' }); } }
+    else { const p = pair(l); p.p = p.nl.split(/(\{[^}]+\})/).filter(Boolean).map(x => { if (x[0] !== '{') return x; const [t, ex] = x.slice(1, -1).split(': '); o.f.push({ t, ex }); return o.f.length - 1; }); p.nl = p.p.map(x => typeof x === 'number' ? o.f[x].ex : x).join(''); o.l.push(p); }
+  }
+  return H;
+}
 function glos(txt) {
   const o = {};
   for (const l of txt.split('\n')) { const i = l.indexOf(' = '); if (i > 0 && !l.startsWith('//')) for (const k of l.slice(0, i).split(', ')) o[k.trim().toLowerCase()] = l.slice(i + 3).trim(); }
@@ -107,6 +120,6 @@ function forms(w) {
   return [...s];
 }
 const TOK = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ÿ]+)*|['’][smtnk]\b/g;
-root.GZ = { parse, glos, forms, stem, present, adjE, TOK };
+root.GZ = { parse, hulp, glos, forms, stem, present, adjE, TOK };
 if (typeof module !== 'undefined') module.exports = root.GZ;
 })(typeof window !== 'undefined' ? window : globalThis);

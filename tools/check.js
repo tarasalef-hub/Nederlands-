@@ -35,6 +35,10 @@ for(const L of all){ if(only.length&&!only.includes(L.n))continue;
    if(t.k==='c'&&t.o.some(o=>/[а-я]/i.test(o))&&/^[a-z ?]+$/i.test(t.q))E('ru opts '+t.q);
    if(t.k==='g'&&!/___/.test(t.q))E('gap? '+t.q);if(!'gctonqm'.includes(t.k))E('kind '+t.k);}
  }}
+if(!only.length||only.includes(101)){const H=GZ.hulp(fs.readFileSync(C+'/hulp.txt','utf8')),E=(...x)=>P('hulp !!',...x),A=(o,w)=>{add(o.nl,w);if(!o.ru)E('no ru',o.nl);if(/[а-яё]/i.test(o.nl))E('cyr',o.nl);};
+ if(H.sos.length!==6||H.tab.length!==5||H.rep.length!==6||H.brief.length!==6)E('состав',H.sos.length,H.tab.length,H.rep.length,H.brief.length);H.sos.forEach(o=>A(o,'sos'));H.tab.forEach(t=>t.l.forEach(o=>A(o,'tab '+t.t)));
+ H.rep.forEach(r=>{if(!r.who||r.turns.length<4)E(r.t);r.turns.forEach(t=>{A(t,'rep '+r.t);if(t.o.length!==3||t.o.filter(x=>x.ok).length!==1)E('ответы',t.nl);t.o.forEach(o=>{A(o,'rep '+r.t);if(!o.why)E('why',o.nl);});});});
+ H.brief.forEach(b=>{if(!b.subj)E(b.t);add(b.subj,'brief');b.l.forEach(l=>A(l,'brief '+b.t));const n=[...b.l.map(l=>l.ru).join().matchAll(/\{(\d)\}/g)].map(m=>+m[1]).sort().join();if(n!==b.f.map((f,i)=>i+1).join())E('поля',b.t,n);b.f.forEach(f=>f.ex||E('пример',f.t));});}
 P('UNKNOWN:',Object.entries(unk).map(([k,v])=>k+(sp.correct(k)?'':'(!spell)')+'@'+v[0]).join(', '));
 const env={...process.env};delete env.JAVA_TOOL_OPTIONS;const J=(m,f)=>execFileSync('java',['-Dfile.encoding=UTF-8','-Dsun.stdout.encoding=UTF-8','-Dstdout.encoding=UTF-8','-cp',`${S}/lt/lib/*:${S}/lt`,'LT',m,f],{env,maxBuffer:1e8,stdio:['ignore','pipe','ignore']}).toString();
 fs.writeFileSync(S+'/s.txt',sent.map(x=>x[1]).join('\n')+'\n');
