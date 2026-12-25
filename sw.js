@@ -1,9 +1,9 @@
 /* Приложение работает без интернета: сначала сеть (свежая версия), при сбое — сохранённая копия */
-const C = 'goedzo-3';
+const C = 'goedzo-4';
 const BASE = ['./', 'index.html', 'css/app.css', 'js/parse.js', 'js/answer.js', 'js/gen.js', 'js/store.js', 'js/voice.js', 'js/app.js', 'content/index.json', 'content/glos.txt', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon.svg'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C); await c.addAll(BASE);
-  const ix = await (await fetch('content/index.json')).json(); await c.addAll(ix.les.map(n => `content/les${n}.txt`)); self.skipWaiting();
+  const ix = await (await fetch('content/index.json')).json(); await c.addAll([...ix.les.map(n => `content/les${n}.txt`), ...(ix.werk ? [`content/${ix.werk}.txt`] : [])]); self.skipWaiting();
 })()));
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k !== C && k.startsWith('goedzo')) await caches.delete(k); await clients.claim(); })()));
 self.addEventListener('fetch', e => {

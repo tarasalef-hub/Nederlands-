@@ -1,0 +1,870 @@
+@les 101 | Здоровье и работа | Ziek en werk | 0
+@dag 1 | Тело и боль | Lichaam en pijn
+@w
+=pijn
+=hand
+=pols
+=vinger
+kracht | de krachten | сила | in | | Ik heb geen kracht in mijn arm. | В руке нет силы.
+stijf | adj stijve | негибкий, скованный | | | Mijn vingers zijn stijf. | Пальцы плохо гнутся.
+gevoelloos | adj gevoelloze | онемевший, без чувствительности | | | Mijn duim is gevoelloos. | Большой палец онемел.
+tintelen | v tintelde tintelden getinteld h | покалывать | | | Mijn vingers tintelen. | Пальцы покалывает.
+zwelling | de zwellingen | отёк, опухлость | aan, in | | Ik heb een zwelling aan mijn pols. | У меня отёк на запястье.
+tillen | v tilde tilden getild h | поднимать (тяжёлое) | | | Ik kan de tas niet tillen. | Я не могу поднять сумку.
+draaien | v draaide draaiden gedraaid h | поворачивать, крутить | aan | | Ik kan mijn pols niet draaien. | Я не могу повернуть запястье.
+knijpen | v kneep knepen geknepen h | сжимать, щипать | in | | Kunt u in mijn hand knijpen? | Можете сжать мою руку?
+gewricht | het gewrichten | сустав | in | | Het gewricht is dik. | Сустав опух.
+duim | de duimen | большой палец (руки) | | | Mijn duim doet pijn. | Болит большой палец.
+pees | de pezen | сухожилие | | | De pees is ontstoken. | Сухожилие воспалено.
+zeuren | v zeurde zeurden gezeurd h | ныть (о боли) | | | De pijn zeurt de hele dag. | Боль ноет весь день.
+steken | v stak staken gestoken h | колоть (о боли) | | | De pijn steekt in mijn pols. | В запястье колет.
+schaal | de schalen | шкала | op | | De pijn is een vijf op de schaal. | Боль на пять по шкале.
+erger | adj ergere | сильнее, хуже | dan | minder | De pijn is vandaag erger. | Сегодня боль сильнее.
+@k
+Ik heb pijn in mijn hand en mijn pols. = У меня болят кисть и запястье.
+De pijn is erger als ik iets til. = Боль сильнее, когда я что-то поднимаю.
+Ik heb al drie maanden pijn. = У меня болит уже три месяца.
+Mijn duim is stijf in de ochtend. = Утром большой палец не гнётся.
+Ik heb weinig kracht in mijn hand. = В руке мало силы.
+Op een schaal van nul tot tien is de pijn een zes. = По шкале от нуля до десяти боль на шесть.
+@g Где болит и как давно: pijn in, doet pijn, sinds, al | Waar en hoe lang
+**Ik heb pijn in…** — «у меня болит…»: _Ik heb pijn in mijn hand._
+**… doet pijn** — то же самое: _Mijn hand doet pijn._ Если болит несколько частей: _Mijn vingers **doen** pijn._
+**Боль ещё есть — глагол в настоящем времени:** _Ik **heb** al drie maanden pijn._ По-русски так же: «болит уже три месяца».
+**al** + срок — «уже»: _al drie weken_. **sinds** + начало — «с»: _sinds maandag, sinds januari_.
+**als** — «когда, если». Глагол уходит в конец: _De pijn is erger als ik iets **til**._
+@t
+Вопрос | Ответ
+Waar? | in mijn pols
+Hoe lang? | al drie weken
+Sinds wanneer? | sinds maandag
+Wanneer is het erger? | als ik iets til
+@e
+Mijn pols doet pijn. = У меня болит запястье.
+Ik heb al twee weken pijn. = У меня болит уже две недели.
+Sinds maandag is mijn hand dik. = С понедельника у меня опухла кисть.
+De pijn is minder als ik rust. = Боль меньше, когда я отдыхаю.
+@f
+Говорят «Ik had pijn drie maanden». Это значит, что боль уже прошла. Если болит до сих пор: _Ik **heb al** drie maanden pijn._
+@x
+c| Mijn hand ___ pijn. | *doet / heeft / is | … doet pijn.
+c| Ik ___ pijn in mijn pols. | *heb / doe / ben | pijn hebben.
+c| Mijn vingers ___ pijn. | *doen / doet / hebben | Несколько пальцев → doen.
+c| Ik heb ___ drie maanden pijn. (уже) | *al / sinds / om | Срок → al.
+c| Ik heb pijn ___ maandag. (с) | *sinds / al / voor | Начало → sinds.
+c| De pijn is erger als ik iets ___. | *til / tillen / tilt | После als глагол в конце, форма ik til.
+g| Ik heb pijn ___ mijn duim. | in | pijn in mijn duim.
+g| Mijn duim is ___ in de ochtend. (не гнётся) | stijf | stijf — скованный.
+o| Ik heb weinig kracht in mijn hand. | В руке мало силы. | Подлежащее, глагол, остальное.
+t| У меня болит запястье. | Ik heb pijn in mijn pols. / Mijn pols doet pijn. | Два способа, оба верны.
+@z
+c| Mijn vingers ___. (покалывает) | *tintelen / tillen / draaien | tintelen — покалывать.
+c| ___ januari heb ik pijn. | *Sinds / Al / Om | Начало → sinds.
+g| Ik kan mijn pols niet ___. (повернуть) | draaien | После kan инфинитив.
+o| De pijn is minder als ik rust. | Боль меньше, когда я отдыхаю. | После als глагол в конце.
+t| У меня болит уже две недели. | Ik heb al twee weken pijn. | al + срок, глагол в настоящем.
+@d Где болит? | Разговор с врачом о руке.
+Arts: Waar heeft u pijn? = Где у вас болит?
+*Patiënt: Ik heb pijn in mijn hand en mijn pols. = У меня болят кисть и запястье.
+Arts: Hoe lang heeft u al pijn? = Как давно у вас болит?
+*Patiënt: Al drie maanden. = Уже три месяца.
+Arts: Wanneer is de pijn erger? = Когда боль сильнее?
+*Patiënt: De pijn is erger als ik iets til. = Боль сильнее, когда я что-то поднимаю.
+Arts: Kunt u in mijn hand knijpen? = Можете сжать мою руку?
+Patiënt: Ja, maar ik heb weinig kracht. = Да, но силы мало.
+Arts: Zijn uw vingers gevoelloos? = Пальцы немеют?
+Patiënt: Nee, maar mijn duim tintelt soms. = Нет, но большой палец иногда покалывает.
+@v
+c| Hoe lang heeft de patiënt al pijn? | *drie maanden / drie weken / drie dagen | Al drie maanden.
+c| Wanneer is de pijn erger? | *als de patiënt iets tilt / als de patiënt slaapt / in de vakantie | De pijn is erger als ik iets til.
+c| Wat is er met de duim? | *Hij tintelt soms. / Hij is gevoelloos. / Hij is dik. | Mijn duim tintelt soms.
+@p
+Waar heeft u pijn? = Где у вас болит? | Ik heb pijn in mijn pols. = У меня болит запястье.
+Hoe lang heeft u al pijn? = Как давно у вас болит? | Al zes weken. = Уже шесть недель.
+Wanneer is de pijn erger? = Когда боль сильнее? | Als ik iets zwaars til. = Когда я поднимаю что-то тяжёлое.
+Hoe erg is de pijn van nul tot tien? = Насколько сильная боль от нуля до десяти? | Vandaag is de pijn een zes. = Сегодня боль на шесть.
+@s Напишите врачу 4–5 коротких предложений: где болит, как давно, когда сильнее. Пример вымышленный. | Ik heb pijn in mijn rechterhand. Ik heb al zes weken pijn. In de ochtend zijn mijn vingers stijf. De pijn is erger als ik iets til. Als ik rust, is de pijn minder. | У меня болит правая кисть. Болит уже шесть недель. Утром пальцы не гнутся. Боль сильнее, когда я что-то поднимаю. Когда я отдыхаю, боль меньше.
+
+@dag 2 | Запись к врачу по телефону | Een afspraak maken
+@w
+=telefoon
+=vragen
+=wachten
+=langzaam
+afspraak | de afspraken | приём, встреча; договорённость | met, bij | | Ik heb morgen een afspraak. | Завтра у меня приём.
+verzetten | v verzette verzetten verzet h | переносить (встречу) | naar | | Kan ik de afspraak verzetten? | Можно перенести приём?
+tolk | de tolken | устный переводчик | | | De tolk belt mee. | Переводчик участвует в звонке.
+kopie | de kopieën | копия | van | | Mag ik een kopie van de brief? | Можно мне копию письма?
+dossier | het dossiers | дело, папка с документами | in | | Het staat in uw dossier. | Это есть в вашем деле.
+medisch | adj | медицинский | | | Dat is een medische vraag. | Это медицинский вопрос.
+assistente | de assistentes | помощница врача | | | De assistente belt u terug. | Помощница врача вам перезвонит.
+spoed | de - | срочность; срочный случай | | | Is het spoed? | Это срочно?
+terugbellen | v belde-terug belden-terug teruggebeld h | перезванивать | | | Kunt u mij terugbellen? | Можете мне перезвонить?
+nummer | het nummers | номер | op | | Mijn nummer is veranderd. | Мой номер изменился.
+herhalen | v herhaalde herhaalden herhaald h | повторять | | | Kunt u dat herhalen? | Можете повторить?
+arts | de artsen | врач | bij, naar | | De arts heeft morgen tijd. | У врача есть время завтра.
+geboortedatum | de geboortedata | дата рождения | | | Wat is uw geboortedatum? | Какая у вас дата рождения?
+helpen | v hielp hielpen geholpen h | помогать | met | | Kunt u mij helpen? | Вы можете мне помочь?
+@k
+Goedemorgen, ik wil graag een afspraak maken. = Доброе утро, я хочу записаться на приём.
+Ik spreek een beetje Nederlands. Kunt u langzaam praten? = Я немного говорю по-нидерландски. Можете говорить медленно?
+Ik moet mijn afspraak verzetten. = Мне нужно перенести приём.
+Kan er een tolk bij zijn? = Можно, чтобы был переводчик?
+Mag er iemand met mij mee? = Можно мне прийти не одному?
+Ik wil graag een kopie van mijn medisch dossier. = Я хочу получить копию своей медкарты.
+@g Вежливые просьбы: graag, kunt u, zou ik … kunnen | Beleefd vragen
+**Ik wil graag…** — «я хотел бы». Второй глагол в конце: _Ik wil **graag** een afspraak **maken**._
+**Kunt u…?** — «не могли бы вы»: _**Kunt u** langzaam **praten**?_
+**Mag ik…?** — «можно мне»: _**Mag ik** een vraag **stellen**?_
+**Zou ik … kunnen…?** — ещё вежливее: _**Zou ik** morgen **kunnen komen**?_
+Слово _alstublieft_ в конце делает просьбу мягче: _Kunt u dat herhalen, alstublieft?_
+@t
+Просьба | Пример
+Ik wil graag… | Ik wil graag een kopie.
+Kunt u…? | Kunt u mij terugbellen?
+Mag ik…? | Mag ik iets vragen?
+Zou ik … kunnen…? | Zou ik eerder kunnen komen?
+@e
+Ik wil graag de arts spreken. = Я хотел бы поговорить с врачом.
+Kunt u mij morgen terugbellen? = Можете перезвонить мне завтра?
+Mag ik een kopie, alstublieft? = Можно мне копию, пожалуйста?
+Zou ik de afspraak kunnen verzetten? = Можно ли перенести приём?
+@f
+«Ik wil een afspraak» понятно, но звучит резко. Добавьте _graag_: _Ik wil **graag** een afspraak maken._
+@x
+c| Ik wil ___ een afspraak maken. (вежливо) | *graag / goed / beter | wil graag — вежливая просьба.
+c| ___ u langzaam praten? | *Kunt / Kan ik / Wilt graag | Просим другого → Kunt u.
+c| ___ ik iets vragen? (можно мне) | *Mag / Moet / Kunt | «Можно мне» → Mag ik.
+c| Zou ik morgen ___? | *kunnen komen / komen kan / kan komen | В конце два инфинитива.
+c| Ik moet mijn afspraak ___. (перенести) | *verzetten / herhalen / vergeten | verzetten — переносить.
+g| Kan er een ___ bij zijn? (переводчик) | tolk | tolk — устный переводчик.
+g| Kunt u dat ___? (повторить) | herhalen | После kunt u инфинитив в конце.
+g| Ik wil graag een ___ van de brief. (копию) | kopie | een kopie van.
+o| Ik wil graag een afspraak maken. | Я хочу записаться на приём. | maken — в самый конец.
+t| Можете мне перезвонить? | Kunt u mij terugbellen? / Kunt u me terugbellen? | Kunt u … инфинитив.
+@z
+c| Mag er iemand met mij ___? | *mee / naar / bij | met mij mee — вместе со мной.
+g| Het is geen ___. (не срочно) | spoed | spoed — срочный случай.
+o| Kunt u langzaam praten, alstublieft? | Можете говорить медленно, пожалуйста? | Kunt u … praten.
+t| Мне нужно перенести приём. | Ik moet mijn afspraak verzetten. / Ik moet de afspraak verzetten. | moet … verzetten.
+@d Звонок в практику | Пациент переносит приём.
+Assistente: Goedemorgen, met de assistente. = Доброе утро, помощница врача слушает.
+*Patiënt: Goedemorgen, ik moet mijn afspraak verzetten. = Доброе утро, мне нужно перенести приём.
+Assistente: Dat kan. Wat is uw geboortedatum? = Можно. Какая у вас дата рождения?
+*Patiënt: Kunt u langzaam praten, alstublieft? = Можете говорить медленно, пожалуйста?
+Assistente: Natuurlijk. Wat is uw geboortedatum? = Конечно. Какая у вас дата рождения?
+Patiënt: Dat is drie mei negentientachtig. = Третье мая 1980 года.
+Assistente: Kunt u donderdag om tien uur komen? = Вы можете прийти в четверг в десять?
+Patiënt: Ja, dat kan. Kan er een tolk bij zijn? = Да, могу. Можно, чтобы был переводчик?
+Assistente: Ja, ik regel een tolk. = Да, я договорюсь о переводчике.
+*Patiënt: Dus donderdag om tien uur. Dank u wel. = Значит, в четверг в десять. Большое спасибо.
+@v
+c| Wat wil de patiënt? | *de afspraak verzetten / een kopie / een medicijn | Ik moet mijn afspraak verzetten.
+c| Wanneer is de nieuwe afspraak? | *donderdag om tien uur / dinsdag om tien uur / donderdag om twee uur | Dus donderdag om tien uur.
+c| Wat regelt de assistente? | *een tolk / een brief / een foto | Ik regel een tolk.
+@p
+Waarvoor belt u? = По какому вопросу вы звоните? | Ik wil graag een afspraak maken. = Я хочу записаться на приём.
+Is het spoed? = Это срочно? | Nee, het is geen spoed. = Нет, не срочно.
+Kunt u morgen komen? = Вы можете прийти завтра? | Ja, na twaalf uur kan ik. = Да, после двенадцати могу.
+Spreekt u Nederlands? = Вы говорите по-нидерландски? | Een beetje. Kunt u langzaam praten? = Немного. Можете говорить медленно?
+@s Подготовьте звонок: напишите 4–5 фраз, которые вы скажете помощнице врача. | Goedemorgen, ik wil graag een afspraak maken. Ik spreek een beetje Nederlands. Kunt u langzaam praten? Zou ik donderdag kunnen komen? Mag er iemand met mij mee? Dank u wel. | Доброе утро, я хочу записаться на приём. Я немного говорю по-нидерландски. Можете говорить медленно? Можно мне прийти в четверг? Можно мне прийти не одному? Большое спасибо.
+
+@dag 3 | У специалиста и физиотерапевта | Bij de specialist en de fysiotherapeut
+@w
+=foto
+=oefening
+=duren
+=brief
+verwijzing | de verwijzingen | направление (к врачу) | naar, voor | | Ik heb een verwijzing voor de specialist. | У меня направление к специалисту.
+behandeling | de behandelingen | лечение | van | | De behandeling duurt zes weken. | Лечение длится шесть недель.
+spalk | de spalken | шина, ортез | om | | Ik draag een spalk om mijn pols. | Я ношу шину на запястье.
+injectie | de injecties | укол | in | | De injectie heeft niet geholpen. | Укол не помог.
+operatie | de operaties | операция | aan | | Is een operatie nodig? | Нужна операция?
+herstel | het - | восстановление | van | | Het herstel duurt lang. | Восстановление длится долго.
+bijwerking | de bijwerkingen | побочное действие | van | | Heeft dit medicijn bijwerkingen? | У этого лекарства есть побочные действия?
+pijnstiller | de pijnstillers | обезболивающее | tegen | | Ik neem twee pijnstillers per dag. | Я принимаю два обезболивающих в день.
+uitslag | de uitslagen | результат (анализа, снимка) | van | | Wanneer krijg ik de uitslag? | Когда я получу результат?
+onderzoek | het onderzoeken | обследование, исследование | naar | | Het onderzoek is op vrijdag. | Обследование в пятницу.
+risico | het risico's | риск | van | | Wat is het risico? | Какой риск?
+specialist | de specialisten | специалист, врач-специалист | bij, naar | | Ik ben bij de specialist geweest. | Я был у специалиста.
+fysiotherapeut | de fysiotherapeuten | физиотерапевт | bij, naar | | De fysiotherapeut geeft mij oefeningen. | Физиотерапевт даёт мне упражнения.
+opereren | v opereerde opereerden geopereerd h | оперировать | aan | | De arts wil mijn pols opereren. | Врач хочет оперировать моё запястье.
+ziekenhuis | het ziekenhuizen | больница | in, naar | | Ik moet naar het ziekenhuis. | Мне надо в больницу.
+@k
+Wat laat de foto zien? = Что видно на снимке?
+Welke behandelingen zijn mogelijk? = Какие есть варианты лечения?
+Wat zijn de risico's van de operatie? = Какие риски у операции?
+Hoe lang duurt het herstel? = Сколько длится восстановление?
+Wat mag ik nu niet doen met mijn hand? = Чего мне сейчас нельзя делать рукой?
+Kunt u dat in de brief zetten? = Можете написать это в письме?
+@g Что уже было: перфект | Wat is er al gedaan?
+О том, что уже сделано, говорят перфектом: **heb / heeft** + причастие в конце.
+_Ik **heb** een injectie **gehad**._ — «Мне делали укол».
+_De arts **heeft** een foto **gemaakt**._ — «Врач сделал снимок».
+С движением и _zijn_ — **ben / is**: _Ik **ben** bij de specialist **geweest**._
+**al** — «уже»: _Ik heb **al** oefeningen gedaan._ **nog niet** — «ещё не»: _Ik heb de uitslag **nog niet** gekregen._ **nog nooit** — «ещё никогда».
+@t
+Что было | Перфект
+injectie | Ik heb een injectie gehad.
+foto | Ik heb een foto laten maken.
+oefeningen | Ik heb oefeningen gedaan.
+specialist | Ik ben bij de specialist geweest.
+uitslag | Ik heb de uitslag gekregen.
+@e
+Ik heb zes weken een spalk gedragen. = Я шесть недель носил шину.
+De oefeningen hebben een beetje geholpen. = Упражнения немного помогли.
+Ik heb de uitslag nog niet gekregen. = Я ещё не получил результат.
+Ik ben al bij de fysiotherapeut geweest. = Я уже был у физиотерапевта.
+@f
+«Мне сделали снимок» — не «Ik heb een foto gemaakt»: это значит, что вы сами фотографировали. Верно: _Ik heb een foto **laten maken**_ или _De arts heeft een foto gemaakt._
+@x
+c| Ik ___ een injectie gehad. | *heb / ben / heeft | gehad → hebben.
+c| Ik ___ bij de specialist geweest. | *ben / heb / is | geweest → zijn.
+c| De oefeningen hebben een beetje ___. | *geholpen / helpen / hielpen | Перфект: hebben + причастие.
+c| Ik heb de uitslag ___ gekregen. (ещё не) | *nog niet / al niet / niet meer | Ещё не → nog niet.
+g| Ik heb oefeningen ___. (doen) | gedaan | doen → gedaan.
+g| Ik heb een spalk ___. (dragen) | gedragen | dragen → gedragen.
+g| Hoe lang duurt het ___? (восстановление) | herstel | het herstel.
+m| Скажите в перфекте: _Ik krijg een verwijzing._ | Ik heb een verwijzing gekregen. | krijgen → gekregen.
+o| Welke behandelingen zijn mogelijk? | Какие есть варианты лечения? | Вопросительное слово, глагол, остальное.
+t| Когда я получу результат? | Wanneer krijg ik de uitslag? | wanneer + глагол + ik.
+@z
+c| Wat ___ ik nu niet doen met mijn hand? (нельзя) | *mag / wil / heb | Нельзя → mag niet.
+g| Heeft dit medicijn ___? (побочные действия) | bijwerkingen | Множественное число: bijwerkingen.
+o| Ik ben al bij de fysiotherapeut geweest. | Я уже был у физиотерапевта. | geweest — в самый конец.
+t| Какие риски у операции? | Wat zijn de risico's van de operatie? | risico → risico's.
+@d У специалиста | Врач объясняет результат снимка.
+Specialist: Ik heb de uitslag van de foto. = У меня есть результат снимка.
+*Patiënt: Wat laat de foto zien? = Что видно на снимке?
+Specialist: Het gewricht van uw duim is ontstoken. = Сустав большого пальца воспалён.
+*Patiënt: Welke behandelingen zijn mogelijk? = Какие есть варианты лечения?
+Specialist: Een spalk, oefeningen of een injectie. = Шина, упражнения или укол.
+Patiënt: Heeft de injectie bijwerkingen? = У укола есть побочные действия?
+Specialist: Soms is de pijn een paar dagen erger. = Иногда боль пару дней сильнее.
+Patiënt: Ik wil eerst graag een spalk proberen. = Сначала я хотел бы попробовать шину.
+Specialist: Goed. U mag nu niet zwaar tillen. = Хорошо. Сейчас вам нельзя поднимать тяжёлое.
+*Patiënt: Kunt u dat in de brief zetten? = Можете написать это в письме?
+@v
+c| Wat laat de foto zien? | *Het gewricht is ontstoken. / De hand is goed. / De pols is stijf. | Het gewricht van uw duim is ontstoken.
+c| Wat wil de patiënt eerst proberen? | *een spalk / een operatie / een injectie | Ik wil eerst graag een spalk proberen.
+c| Wat mag de patiënt nu niet? | *zwaar tillen / lopen / oefeningen doen | U mag nu niet zwaar tillen.
+@p
+Welke behandeling heeft u al gehad? = Какое лечение у вас уже было? | Ik heb oefeningen gedaan. = Я делал упражнения.
+Heeft het geholpen? = Помогло? | Een beetje, maar ik heb nog pijn. = Немного, но ещё болит.
+Neemt u pijnstillers? = Вы принимаете обезболивающие? | Ja, soms neem ik een pijnstiller. = Да, иногда принимаю обезболивающее.
+Heeft u nog vragen? = У вас ещё есть вопросы? | Ja, hoe lang duurt het herstel? = Да, сколько длится восстановление?
+@s Коротко расскажите историю лечения вымышленного пациента: что уже делали и что помогло. | Ik heb drie maanden pijn in mijn pols. Ik ben bij de huisarts geweest. Ik heb een spalk gedragen. De fysiotherapeut heeft mij oefeningen gegeven. De oefeningen hebben een beetje geholpen. | У меня три месяца болит запястье. Я был у семейного врача. Я носил шину. Физиотерапевт дал мне упражнения. Упражнения немного помогли.
+
+@dag 4 | Сообщить о болезни | Je ziek melden
+@w
+=ziek
+=vandaag
+=collega
+ziekmelden | v meldde-ziek meldden-ziek ziekgemeld h | сообщать о болезни; zich ziekmelden — сообщить, что болен | bij | | Hij meldt zich ziek. | Он сообщает, что болен.
+werkgever | de werkgevers | работодатель | van, met | werknemer | Ik bel mijn werkgever. | Я звоню своему работодателю.
+werknemer | de werknemers | работник | | werkgever | De werknemer is ziek. | Работник болен.
+bereikbaar | adj | доступный (для связи) | op, voor | | Bent u morgen bereikbaar? | С вами можно связаться завтра?
+klacht | de klachten | жалоба (на здоровье) | over | | Ik heb nog steeds klachten. | У меня всё ещё есть жалобы.
+bedrijfsarts | de bedrijfsartsen | врач по вопросам труда, врач компании | bij, met | | Ik heb een gesprek met de bedrijfsarts. | У меня разговор с bedrijfsarts.
+overnemen | v nam-over namen-over overgenomen h | взять на себя (чужую работу) | van | | Een collega neemt mijn werk over. | Коллега берёт мою работу.
+overdragen | v droeg-over droegen-over overgedragen h | передавать (дела) | aan | overnemen | Ik draag mijn werk over. | Я передаю свою работу.
+ongeval | het ongevallen | несчастный случай | | | Het was geen ongeval. | Это не был несчастный случай.
+doorgeven | v gaf-door gaven-door doorgegeven h | сообщить, передать (информацию) | aan | | Ik geef het door aan de planning. | Я передам это в отдел планирования.
+ongeveer | adv | примерно | | precies | Het duurt ongeveer een week. | Это продлится примерно неделю.
+gesprek | het gesprekken | разговор, беседа | met, over | | Het gesprek is om tien uur. | Разговор в десять.
+begrijpen | v begreep begrepen begrepen h | понимать | van | | Ik begrijp u niet goed. | Я вас не очень понимаю.
+antwoord | het antwoorden | ответ | op | vraag | Dank u voor uw antwoord. | Спасибо за ваш ответ.
+@k
+Ik meld me ziek. = Я сообщаю, что болен.
+Ik kan vandaag niet werken. = Я не могу сегодня работать.
+Ik weet nog niet hoe lang het duurt. = Я пока не знаю, сколько это продлится.
+Ik ben bereikbaar op dit nummer. = Я доступен по этому номеру.
+Over mijn klachten praat ik met de bedrijfsarts. = О жалобах я говорю с bedrijfsarts.
+@g Отрицание: niet или geen | Niet of geen
+**niet** — отрицаем действие или всё предложение: _Ik kan vandaag **niet** werken._
+_niet_ стоит **перед** инфинитивом, прилагательным и предлогом: _niet werken, niet beter, niet op het werk_.
+_niet_ стоит **после** времени и определённого предмета: _Ik begrijp de vraag **niet**._
+**geen** — перед существительным с _een_ или без артикля: _Ik heb **geen** koorts. Het was **geen** ongeval._
+**nog niet** — «ещё не»: _Ik weet het **nog niet**._
+@t
+Что отрицаем | Пример
+действие | Ik kan niet komen.
+прилагательное | Ik ben niet beter.
+предмет без de/het | Ik heb geen koorts.
+«ещё не» | Ik weet het nog niet.
+@e
+Ik kan deze week niet werken. = На этой неделе я не могу работать.
+Ik weet het nog niet precies. = Я пока точно не знаю.
+Het was geen ongeval op het werk. = Это не был несчастный случай на работе.
+Ik begrijp uw vraag niet. = Я не понимаю ваш вопрос.
+@f
+«Ik kan niet werken vandaag» понятно, но естественнее сначала время, потом _niet_: _Ik kan **vandaag niet** werken._
+@x
+c| Ik kan vandaag ___ werken. | *niet / geen / nee | Отрицаем действие → niet.
+c| Ik heb ___ koorts. | *geen / niet / nee | Существительное без артикля → geen.
+c| Het was ___ ongeval. | *geen / niet / nee | een ongeval → geen ongeval.
+c| Ik weet het nog ___. | *niet / geen / nee | Ещё не → nog niet.
+c| Где верный порядок слов? | *Ik kan vandaag niet werken. / Ik niet kan vandaag werken. / Ik kan werken niet vandaag. | Время, niet, инфинитив в конце.
+n| Ik ben beter. | Ik ben niet beter. / Ik ben nog niet beter. | Прилагательное → niet.
+n| Ik begrijp de vraag. | Ik begrijp de vraag niet. | de vraag → niet после него.
+g| Ik ben ___ op dit nummer. (доступен) | bereikbaar | bereikbaar op.
+o| Ik weet nog niet hoe lang het duurt. | Я пока не знаю, сколько это продлится. | После hoe lang глагол в конце.
+t| Я не могу сегодня работать. | Ik kan vandaag niet werken. | Время, потом niet.
+@z
+n| Ik heb tijd. | Ik heb geen tijd. | Существительное без артикля → geen.
+g| Ik meld me ___. (болен) | ziek | zich ziekmelden: ik meld me ziek.
+o| Een collega neemt mijn werk over. | Коллега берёт мою работу. | over — в самый конец.
+t| Я не понимаю ваш вопрос. | Ik begrijp uw vraag niet. | niet в конце.
+@d Звонок на работу | Работник сообщает, что болен.
+*Werknemer: Goedemorgen, ik meld me ziek. = Доброе утро, я сообщаю, что болен.
+Werkgever: Wat vervelend. Hoe lang duurt het ongeveer? = Как жаль. Сколько это примерно продлится?
+*Werknemer: Ik weet nog niet hoe lang het duurt. = Я пока не знаю, сколько это продлится.
+Werkgever: Wat is er precies aan de hand? = А что именно случилось?
+*Werknemer: Over mijn klachten praat ik met de bedrijfsarts. = О жалобах я говорю с bedrijfsarts.
+Werkgever: Goed. Was het een ongeval op het werk? = Хорошо. Это был несчастный случай на работе?
+Werknemer: Nee, het was geen ongeval. = Нет, это не был несчастный случай.
+Werkgever: Welk werk moet een collega overnemen? = Какую работу должен взять коллега?
+Werknemer: De bestellingen van vandaag. = Сегодняшние заказы.
+Werknemer: Ik ben bereikbaar op dit nummer. = Я доступен по этому номеру.
+@v
+c| Weet de werknemer hoe lang het duurt? | *Nee, nog niet. / Ja, een week. / Ja, tot maandag. | Ik weet nog niet hoe lang het duurt.
+c| Met wie praat de werknemer over de klachten? | *met de bedrijfsarts / met een collega / met de werkgever | Over mijn klachten praat ik met de bedrijfsarts.
+c| Wat moet een collega overnemen? | *de bestellingen van vandaag / de telefoon / het gesprek | De bestellingen van vandaag.
+@p
+Hoe lang duurt het ongeveer? = Сколько это примерно продлится? | Dat weet ik nog niet. = Я пока не знаю.
+Hoe kan ik u bereiken? = Как с вами связаться? | Ik ben bereikbaar op dit nummer. = Я доступен по этому номеру.
+Welk werk moet iemand overnemen? = Какую работу надо передать? | De mails en de bestellingen. = Письма и заказы.
+Was het een ongeval op het werk? = Это был несчастный случай на работе? | Nee, het was geen ongeval. = Нет, это не был несчастный случай.
+@s Напишите короткое письмо на работу: вы больны, не знаете срок, как с вами связаться. Болезнь не называйте. | Goedemorgen, Ik meld me vandaag ziek. Ik kan niet werken. Ik weet nog niet hoe lang het duurt. Ik ben bereikbaar op mijn eigen nummer. Een collega kan de bestellingen overnemen. Met vriendelijke groet | Доброе утро! Сегодня я сообщаю о болезни. Работать я не могу. Пока не знаю, сколько это продлится. Я доступен по своему номеру. Заказы может взять коллега. С уважением
+@n Полезно знать
+Работодатель не должен спрашивать, чем вы больны и почему.
+Он может спросить, сколько это примерно продлится, как с вами связаться, какую работу надо передать и не было ли это несчастным случаем на работе.
+
+@dag 5 | Приём у bedrijfsarts | Bij de bedrijfsarts
+@w
+=schrijven
+=uur
+=vasthouden
+=lukken
+=daarna
+beperking | de beperkingen | ограничение | in, bij | mogelijkheid | Ik heb een beperking in mijn hand. | У меня ограничение в руке.
+belastbaarheid | de - | допустимая нагрузка, что человек может выдержать | | | De arts beschrijft mijn belastbaarheid. | Врач описывает, какую нагрузку я выдержу.
+mogelijkheid | de mogelijkheden | возможность | voor, van | beperking | Wat zijn mijn mogelijkheden? | Какие у меня возможности?
+verslag | het verslagen | отчёт | van, in | | Ik heb het verslag gelezen. | Я прочитал отчёт.
+advies | het adviezen | заключение, совет | van, over | | Het advies van de arts is duidelijk. | Заключение врача понятное.
+spreekuur | het spreekuren | приём, приёмные часы | op, bij | | Ik ga naar het spreekuur. | Я иду на приём.
+machtiging | de machtigingen | доверенность, разрешение | voor | | Moet ik een machtiging tekenen? | Мне нужно подписать разрешение?
+privacy | de - | личная тайна, приватность | | | Mijn privacy is belangrijk. | Моя личная тайна важна.
+doos | de dozen | коробка | in | | De doos is te zwaar. | Коробка слишком тяжёлая.
+opschrijven | v schreef-op schreven-op opgeschreven h | записывать | | | Kunt u dat opschrijven? | Можете это записать?
+volhouden | v hield-vol hielden-vol volgehouden h | выдерживать (долго) | | | Hoe lang houdt u dat vol? | Сколько вы это выдерживаете?
+langer | adv | дольше | dan | korter | Ik kan niet langer staan. | Я не могу дольше стоять.
+@k
+Ik kan niet langer dan tien minuten schrijven. = Я не могу писать дольше десяти минут.
+Ik kan geen zware dozen tillen. = Я не могу поднимать тяжёлые коробки.
+Na een uur wordt de pijn erger. = Через час боль усиливается.
+De volgende dag heb ik meer pijn. = На следующий день болит сильнее.
+Dit lukt wel, maar dit lukt niet. = Это получается, а это нет.
+Welke beperkingen schrijft u op? = Какие ограничения вы записываете?
+Wilt u dit in het verslag zetten? = Запишите это, пожалуйста, в отчёт.
+Wanneer krijg ik het verslag? = Когда я получу отчёт?
+@g Сколько и как долго: niet langer dan, niet meer dan, nog, niet meer | Hoe lang en hoeveel
+**niet langer dan** + время — «не дольше чем»: _Ik kan **niet langer dan** tien minuten schrijven._
+**niet meer dan** + количество — «не больше чем»: _Ik kan **niet meer dan** twee kilo tillen._
+**nog** — «ещё, пока могу»: _Ik kan **nog** lopen._ **nog steeds** — «всё ещё»: _Ik heb nog steeds pijn._
+**niet meer** — «уже не»: _Ik kan geen zware dozen **meer** tillen. Ik kan dat **niet meer**._
+Говорите тремя шагами: **действие — время — что потом**: _Ik kan tien minuten schrijven. Daarna doet mijn hand pijn._
+@t
+Смысл | Пример
+не дольше | niet langer dan een uur
+не больше | niet meer dan twee kilo
+ещё могу | Ik kan nog fietsen.
+уже не могу | Ik kan niet meer tillen.
+что потом | Daarna heb ik pijn.
+@e
+Ik kan niet langer dan een uur zitten. = Я не могу сидеть дольше часа.
+Ik kan niet meer dan twee kilo tillen. = Я не могу поднимать больше двух килограммов.
+Ik kan nog wel lopen. = Ходить я ещё могу.
+Ik kan de doos niet meer vasthouden. = Я уже не могу держать коробку.
+@f
+Путают _niet meer_ и _niet meer dan_. _Ik kan niet meer tillen_ — «я больше не могу поднимать». _Ik kan niet meer **dan** twee kilo tillen_ — «не больше двух килограммов».
+@x
+c| Ik kan niet langer ___ tien minuten schrijven. | *dan / als / van | niet langer dan.
+c| Ik kan niet meer ___ twee kilo tillen. | *dan / als / nog | niet meer dan + количество.
+c| Ik kan ___ lopen. (ещё могу) | *nog / niet meer / nooit | Ещё → nog.
+c| Ik kan dat ___. (уже не могу) | *niet meer / nog / nog niet | Уже не → niet meer.
+c| Какой ответ точнее всего? | *Ik kan tien minuten schrijven. Daarna heb ik pijn. / Ik kan niets. / Het gaat wel. | Действие, время и что бывает после.
+g| Ik kan geen zware ___ tillen. (коробки) | dozen | doos → dozen.
+g| Na een uur wordt de pijn ___. (сильнее) | erger | erger — сильнее.
+g| Wanneer krijg ik het ___? (отчёт) | verslag | het verslag.
+o| Ik kan niet langer dan een uur zitten. | Я не могу сидеть дольше часа. | zitten — в самый конец.
+t| Я не могу поднимать тяжёлые коробки. | Ik kan geen zware dozen tillen. | geen + zware dozen, tillen в конце.
+@z
+c| ___ heb ik meer pijn. (после этого) | *Daarna / Voordat / Sinds | После этого → daarna.
+g| Wilt u dit in het verslag ___? (записать) | zetten | in het verslag zetten.
+o| Welke beperkingen schrijft u op? | Какие ограничения вы записываете? | op — в самый конец.
+t| На следующий день болит сильнее. | De volgende dag heb ik meer pijn. / De volgende dag is de pijn erger. | Время, потом сразу глагол.
+c| Dit lukt ___, maar dit lukt niet. | *wel / niet / geen | wel — противоположность niet.
+@d На приёме | Разговор с bedrijfsarts о том, что получается, а что нет.
+Bedrijfsarts: Vertel eens, wat lukt er en wat lukt er niet? = Расскажите, что получается, а что нет?
+*Werknemer: Ik kan niet langer dan tien minuten schrijven. = Я не могу писать дольше десяти минут.
+Bedrijfsarts: En wat gebeurt er daarna? = А что бывает потом?
+Werknemer: Daarna doet mijn hand pijn en tintelen mijn vingers. = Потом болит рука и покалывает пальцы.
+Bedrijfsarts: Kunt u tillen? = Поднимать можете?
+*Werknemer: Een kopje lukt wel, maar een zware doos lukt niet. = Чашку могу, а тяжёлую коробку нет.
+Bedrijfsarts: En lopen en staan? = А ходить и стоять?
+Werknemer: Dat gaat goed. = Это нормально.
+*Werknemer: Welke beperkingen schrijft u op? = Какие ограничения вы записываете?
+Bedrijfsarts: Kort schrijven en niet zwaar tillen. = Недолго писать и не поднимать тяжёлое.
+Werknemer: Wilt u dit in het verslag zetten? = Запишите это, пожалуйста, в отчёт.
+Bedrijfsarts: Ja, u krijgt het verslag deze week. = Да, вы получите отчёт на этой неделе.
+@v
+c| Hoe lang kan de werknemer schrijven? | *tien minuten / een uur / twintig minuten | Niet langer dan tien minuten.
+c| Wat lukt niet? | *een zware doos tillen / lopen / een kopje tillen | Een zware doos lukt niet.
+c| Wanneer krijgt de werknemer het verslag? | *deze week / vandaag / volgende maand | U krijgt het verslag deze week.
+@p
+Wat kunt u niet doen? = Чего вы не можете делать? | Ik kan geen zware dozen tillen. = Я не могу поднимать тяжёлые коробки.
+Hoe lang kunt u schrijven? = Как долго вы можете писать? | Niet langer dan tien minuten. = Не дольше десяти минут.
+Wat gebeurt er daarna? = Что бывает потом? | Daarna heb ik meer pijn. = Потом болит сильнее.
+Wat lukt wel? = Что получается? | Ik kan goed lopen en staan. = Я хорошо хожу и стою.
+@s Подготовьтесь к приёму: опишите 3 действия, сколько они длятся и что бывает потом. Пишите честно: и что получается, и что нет. | Ik kan tien minuten schrijven. Daarna doet mijn hand pijn. Ik kan een licht pakje tillen, maar geen zware doos. Na een uur wordt de pijn erger. Lopen en staan lukt goed. De volgende dag heb ik soms meer pijn. | Я могу писать десять минут. Потом болит рука. Лёгкий пакет поднять могу, а тяжёлую коробку нет. Через час боль усиливается. Ходить и стоять получается хорошо. На следующий день иногда болит сильнее.
+@n Не говорить
+_Ik kan niets._ — «Я ничего не могу». Звучит неточно.
+_Het gaat wel goed._ — «Да всё нормально». Врач может решить, что ограничений нет.
+Лучше назвать действие, время и что бывает после: _Ik kan tien minuten schrijven. Daarna doet mijn hand pijn._
+
+@dag 6 | Связана ли болезнь с работой | Komt het door het werk?
+@w
+=vakantie
+beroepsziekte | de beroepsziekten | профессиональное заболевание | | | Is dit een beroepsziekte? | Это профессиональное заболевание?
+oorzaak | de oorzaken | причина | van | gevolg | Wat is de oorzaak van de pijn? | В чём причина боли?
+herhaling | de herhalingen | повторение | van | | Het werk heeft veel herhaling. | В работе много повторений.
+beweging | de bewegingen | движение | met | rust | Ik maak steeds dezelfde beweging. | Я всё время делаю одно и то же движение.
+belasting | de belastingen | нагрузка; налог | van, op | | De belasting op mijn pols is groot. | Нагрузка на запястье большая.
+werkplek | de werkplekken | рабочее место | op | | Mijn werkplek is te laag. | Моё рабочее место слишком низкое.
+afdeling | de afdelingen | отдел | op | | Ik werkte op een andere afdeling. | Я работал в другом отделе.
+machine | de machines | станок, машина | aan, met | | De machine is snel. | Станок быстрый.
+inpakken | v pakte-in pakten-in ingepakt h | упаковывать | in | uitpakken | Ik pakte elke dag dozen in. | Каждый день я упаковывал коробки.
+vouwen | v vouwde vouwden gevouwen h | складывать (бумагу, картон) | | | Ik vouwde de dozen met de hand. | Я складывал коробки вручную.
+stapelen | v stapelde stapelden gestapeld h | складывать стопкой | op | | Wij stapelen de dozen. | Мы складываем коробки друг на друга.
+hetzelfde | pron | то же самое, одно и то же | als | anders | Ik deed elke dag hetzelfde. | Каждый день я делал одно и то же.
+verwijzen | v verwees verwezen verwezen h | направлять (к врачу) | naar | | De arts verwijst mij naar de specialist. | Врач направляет меня к специалисту.
+onderzoeken | v onderzocht onderzochten onderzocht h | исследовать, проверять | | | De arts onderzoekt mijn hand. | Врач осматривает мою руку.
+ontstaan | v ontstond ontstonden ontstaan z | возникать | door | | De pijn is langzaam ontstaan. | Боль возникла постепенно.
+schriftelijk | adj | письменный | | mondeling | Ik krijg graag een schriftelijk antwoord. | Я хотел бы получить письменный ответ.
+@k
+Ik deed elke dag hetzelfde werk met mijn handen. = Каждый день я делал одну и ту же работу руками.
+De klachten zijn op het werk begonnen. = Жалобы начались на работе.
+In de vakantie had ik minder pijn. = В отпуске болело меньше.
+Ik denk dat de klachten door mijn werk komen. = Я думаю, что жалобы из-за работы.
+Wilt u onderzoeken of dit een beroepsziekte is? = Проверьте, пожалуйста, профессиональное ли это заболевание.
+Kunt u mij verwijzen? = Можете дать мне направление?
+Kunt u uw antwoord op papier zetten? = Можете дать ответ письменно?
+@g Причина и прошлое: door, omdat, sinds; имперфект | Oorzaak en verleden
+**door** + существительное — «из-за»: _De pijn komt **door** het werk._
+**omdat** + предложение — «потому что», глагол в конце: _Ik heb pijn, **omdat** ik elke dag dozen **vouwde**._
+**sinds** — «с тех пор как», глагол в конце: _**Sinds** ik daar **werk**, heb ik klachten._
+**Как было раньше** — имперфект: _Ik **werkte** acht uur per dag. Ik **pakte** dozen in. Ik **had** weinig pauze._
+**Я думаю, что** — _Ik denk dat…_, глагол в конце: _Ik denk dat het door mijn werk **komt**._
+@t
+Слово | После него | Пример
+door | предмет | door de machine
+omdat | предложение | omdat ik veel tilde
+sinds | время или предложение | sinds ik hier werk
+имперфект | как было раньше | Ik vouwde dozen.
+@e
+De klachten komen door de herhaling. = Жалобы из-за повторений.
+Ik werkte aan een snelle machine. = Я работал за быстрым станком.
+Sinds ik thuis ben, is de pijn minder. = С тех пор как я дома, боль меньше.
+Ik denk dat de oorzaak mijn werkplek is. = Я думаю, что причина в моём рабочем месте.
+@f
+Путают _door_ и _omdat_: «omdat het werk». Перед существительным — _door_: _**door** het werk_. Перед целым предложением — _omdat_: _**omdat** ik veel tilde_.
+@x
+c| De pijn komt ___ het werk. | *door / omdat / want | Перед существительным → door.
+c| Ik heb klachten, ___ ik veel tilde. | *omdat / door / van | Перед предложением → omdat.
+c| ___ ik thuis ben, heb ik minder pijn. (с тех пор как) | *Sinds / Door / Voor | С тех пор как → sinds.
+c| Ik denk dat de klachten door mijn werk ___. | *komen / kom / gekomen | После dat глагол в конце, de klachten → komen.
+g| Vroeger ___ ik dozen. (vouwen) | vouwde | Имперфект: vouwde.
+g| Ik ___ aan een machine. (werken, раньше) | werkte | Имперфект: werkte.
+g| Is dit een ___? (профессиональное заболевание) | beroepsziekte | beroep + ziekte.
+m| Скажите в имперфекте: _Ik heb weinig pauze._ | Ik had weinig pauze. | hebben → had.
+o| In de vakantie had ik minder pijn. | В отпуске болело меньше. | Время, глагол, подлежащее.
+t| Жалобы начались на работе. | De klachten zijn op het werk begonnen. / De klachten begonnen op het werk. | beginnen → zijn begonnen.
+@z
+c| Ik deed elke dag ___ werk. | *hetzelfde / dezelfde / zelfde | het werk → hetzelfde.
+g| Kunt u mij ___ naar de specialist? (направить) | verwijzen | После kunt u инфинитив.
+m| Скажите в имперфекте: _Ik pak dozen in._ | Ik pakte dozen in. | inpakken → pakte … in.
+o| Ik denk dat het door mijn werk komt. | Я думаю, что это из-за работы. | komt — в самый конец.
+t| В чём причина боли? | Wat is de oorzaak van de pijn? | de oorzaak van.
+@d Какая у вас была работа? | Bedrijfsarts спрашивает о прежней работе.
+Bedrijfsarts: Wat voor werk deed u? = Какую работу вы делали?
+*Werknemer: Ik deed elke dag hetzelfde werk met mijn handen. = Каждый день я делал одну и ту же работу руками.
+Werknemer: Ik vouwde en stapelde dozen. = Я складывал коробки и ставил их друг на друга.
+Bedrijfsarts: Hoeveel uur per dag? = Сколько часов в день?
+Werknemer: Acht uur, met een korte pauze. = Восемь часов, с короткой паузой.
+Bedrijfsarts: Wanneer zijn de klachten begonnen? = Когда начались жалобы?
+Werknemer: Vorig jaar, op het werk. = В прошлом году, на работе.
+*Werknemer: In de vakantie had ik minder pijn. = В отпуске болело меньше.
+*Werknemer: Wilt u onderzoeken of dit een beroepsziekte is? = Проверьте, пожалуйста, профессиональное ли это заболевание.
+Bedrijfsarts: Dat ga ik onderzoeken. = Я это проверю.
+Werknemer: Kunt u uw antwoord op papier zetten? = Можете дать ответ письменно?
+@v
+c| Wat deed de werknemer op het werk? | *dozen vouwen en stapelen / brieven schrijven / eten koken | Ik vouwde en stapelde dozen.
+c| Wanneer zijn de klachten begonnen? | *vorig jaar / vorige week / in de vakantie | Vorig jaar, op het werk.
+c| Wanneer was er minder pijn? | *in de vakantie / op het werk / in de ochtend | In de vakantie had ik minder pijn.
+@p
+Wat voor werk deed u? = Какую работу вы делали? | Ik pakte dozen in. = Я упаковывал коробки.
+Hoe zijn de klachten begonnen? = Как начались жалобы? | Langzaam, op het werk. = Постепенно, на работе.
+Was de pijn in de vakantie minder? = В отпуске боль была меньше? | Ja, een beetje minder. = Да, немного меньше.
+Wat is volgens u de oorzaak? = В чём, по-вашему, причина? | Ik denk dat het door de herhaling komt. = Я думаю, что из-за повторений.
+@s Опишите вымышленную работу: что делал человек, сколько часов, когда начались жалобы. 5 предложений. | Ik werkte op de afdeling verpakking. Ik vouwde elke dag dozen. Ik werkte acht uur per dag aan een machine. De klachten zijn op het werk begonnen. In de vakantie had ik minder pijn. | Я работал в отделе упаковки. Каждый день складывал коробки. Восемь часов в день работал за станком. Жалобы начались на работе. В отпуске болело меньше.
+
+@dag 7 | Реинтеграция и passend werk | Weer aan het werk
+@w
+=proberen
+=zwaar
+=kort
+=helpen
+passend | adj | подходящий | voor | | Is er passend werk voor mij? | Есть ли для меня подходящая работа?
+aangepast | adj aangepaste | приспособленный, изменённый | | | Ik doe nu aangepast werk. | Сейчас я делаю облегчённую работу.
+re-integratie | de - | реинтеграция, возвращение к работе | aan, in | | Mijn re-integratie begint in mei. | Моя реинтеграция начинается в мае.
+opbouwen | v bouwde-op bouwden-op opgebouwd h | наращивать, увеличивать постепенно | | | Ik wil de uren langzaam opbouwen. | Я хочу увеличивать часы постепенно.
+functie | de functies | должность | in | | Mijn eigen functie is te zwaar. | Моя собственная должность слишком тяжёлая.
+werkhervatting | de - | возвращение на работу | | | Wij praten over de werkhervatting. | Мы говорим о возвращении на работу.
+meewerken | v werkte-mee werkten-mee meegewerkt h | сотрудничать, участвовать | aan | | Ik werk mee aan het plan. | Я участвую в выполнении плана.
+taak | de taken | задача, обязанность | | | Dit is een lichte taak. | Это лёгкая задача.
+pauze | de pauzes | перерыв | in | | Ik heb elk uur een korte pauze nodig. | Каждый час мне нужен короткий перерыв.
+rooster | het roosters | график, расписание | in, op | | Mag ik het rooster zien? | Можно посмотреть график?
+stoppen | v stopte stopten gestopt hz | останавливаться, прекращать | met | beginnen | Ik stop als het niet gaat. | Я остановлюсь, если не получится.
+precies | adv | точно, именно | | ongeveer | Wat moet ik precies doen? | Что именно я должен делать?
+passen | v paste pasten gepast h | подходить | bij | | Dit werk past bij mij. | Эта работа мне подходит.
+begeleiding | de - | сопровождение, поддержка | van, bij | | Krijg ik begeleiding op het werk? | Мне будут помогать на работе?
+situatie | de situaties | ситуация | in | | Mijn situatie is veranderd. | Моя ситуация изменилась.
+@k
+Ik wil graag meewerken aan mijn re-integratie. = Я хочу участвовать в своей реинтеграции.
+Welk werk is het precies? = Какая именно это работа?
+Hoeveel uur per dag is het? = Сколько часов в день?
+Past dit werk bij het advies van de bedrijfsarts? = Эта работа соответствует заключению bedrijfsarts?
+Ik wil het proberen, maar ik stop als de pijn erger wordt. = Я готов попробовать, но остановлюсь, если боль усилится.
+Dit werk is te zwaar voor mijn hand. = Эта работа слишком тяжёлая для моей руки.
+Heeft u ander werk voor mij? = Есть ли у вас другая работа для меня?
+@g Хочу, могу, можно — и условие als | Willen, kunnen, mogen en als
+**willen** — хочу: _Ik **wil** graag meewerken._ **kunnen** — могу по силам: _Ik **kan** twee uur werken._ **mogen** — разрешено: _Ik **mag** niet zwaar tillen._
+Второй глагол — в конце, без _te_: _Ik wil het werk **proberen**._
+**als** — «если»: глагол в конец. _Ik stop **als** de pijn erger **wordt**._
+Если _als_ стоит первым, потом сразу глагол: _Als de pijn erger wordt, **stop** ik._
+**te** + прилагательное — «слишком»: _te zwaar, te lang_.
+@t
+Глагол | Смысл | Пример
+willen | хочу | Ik wil meewerken.
+kunnen | могу по силам | Ik kan twee uur werken.
+mogen | врач разрешил | Ik mag niet tillen.
+als | если | als de pijn erger wordt
+@e
+Ik wil twee uur per dag proberen. = Я хочу попробовать два часа в день.
+Ik mag van de arts niet zwaar tillen. = Врач не разрешает мне поднимать тяжёлое.
+Als het niet gaat, bel ik u. = Если не получится, я вам позвоню.
+Dit werk is te zwaar voor mij. = Эта работа для меня слишком тяжёлая.
+@f
+Путают _kan niet_ и _mag niet_. _Ik kan niet tillen_ — не могу по здоровью. _Ik mag niet tillen_ — врач запретил. Скажите то, что верно в вашем случае.
+@x
+c| Ik ___ graag meewerken. (хочу) | *wil / mag / moet | Хочу → wil graag.
+c| Ik ___ van de arts niet tillen. (не разрешено) | *mag / wil / kan | Разрешение → mogen.
+c| Ik stop als de pijn erger ___. | *wordt / worden / geworden | После als глагол в конце.
+c| Als het niet gaat, ___ u. | *bel ik / ik bel / bellen ik | После придаточного сразу глагол.
+c| Предлагают слишком тяжёлую работу. Что сказать? | *Ik wil graag meewerken, maar dit past niet bij mijn beperkingen. / Dat doe ik niet. / Dat is dom werk. | Показываем готовность и называем причину.
+g| Dit werk is ___ zwaar voor mijn hand. (слишком) | te | te zwaar — слишком тяжёлый.
+g| Hoeveel uur ___ dag is het? (в день) | per | per dag — в день.
+g| Past dit werk ___ het advies? | bij | passen bij.
+o| Ik wil graag meewerken aan mijn re-integratie. | Я хочу участвовать в своей реинтеграции. | meewerken aan.
+t| Какая именно это работа? | Welk werk is het precies? | het werk → welk werk.
+@z
+c| Heeft u ___ werk voor mij? (другая) | *ander / andere / anders | het werk → ander werk.
+g| Ik wil de uren langzaam ___. (увеличивать) | opbouwen | uren opbouwen.
+o| Als de pijn erger wordt, stop ik. | Если боль усилится, я остановлюсь. | После запятой сразу глагол.
+t| Эта работа слишком тяжёлая для моей руки. | Dit werk is te zwaar voor mijn hand. | het werk → dit werk, te zwaar.
+@d Предложение работы | Работодатель предлагает другую работу.
+Werkgever: Wij hebben aangepast werk voor u. = У нас есть для вас облегчённая работа.
+*Werknemer: Dat is goed. Welk werk is het precies? = Хорошо. Какая именно это работа?
+Werkgever: U controleert de lijsten en u pakt kleine dozen in. = Вы проверяете списки и упаковываете маленькие коробки.
+*Werknemer: Hoeveel uur per dag is het? = Сколько часов в день?
+Werkgever: Vier uur per dag. = Четыре часа в день.
+Werknemer: Past dit werk bij het advies van de bedrijfsarts? = Эта работа соответствует заключению bedrijfsarts?
+Werkgever: In het advies staat: twee uur per dag, niet tillen. = В заключении написано: два часа в день, не поднимать.
+Werknemer: De lijsten lukken wel, maar de dozen zijn te zwaar. = Списки получатся, а коробки слишком тяжёлые.
+Werkgever: Dan beginnen we met twee uur en alleen de lijsten. = Тогда начнём с двух часов и только со списков.
+*Werknemer: Ik wil het proberen, maar ik stop als de pijn erger wordt. = Я готов попробовать, но остановлюсь, если боль усилится.
+@v
+c| Hoeveel uur staat er in het advies? | *twee uur per dag / vier uur per dag / acht uur per dag | Twee uur per dag, niet tillen.
+c| Wat is te zwaar? | *de dozen / de lijsten / de pauze | De dozen zijn te zwaar.
+c| Waarmee begint de werknemer? | *met de lijsten / met de dozen / met de machine | Twee uur en alleen de lijsten.
+@p
+Wilt u dit werk proberen? = Хотите попробовать эту работу? | Ja, ik wil het graag proberen. = Да, хочу попробовать.
+Hoeveel uur kunt u werken? = Сколько часов вы можете работать? | Het advies is twee uur per dag. = В заключении два часа в день.
+Is dit werk te zwaar? = Эта работа слишком тяжёлая? | Ja, het past niet bij mijn beperkingen. = Да, она не подходит к моим ограничениям.
+Wat doet u als de pijn erger wordt? = Что вы сделаете, если боль усилится? | Dan stop ik en bel ik u. = Тогда я остановлюсь и позвоню вам.
+@s Напишите ответ на предложение работы: вы готовы участвовать, спрашиваете, что за работа, сколько часов и соответствует ли она заключению врача. | Beste collega, Dank u voor uw voorstel. Ik wil graag meewerken aan mijn re-integratie. Welk werk is het precies? Hoeveel uur per dag is het? Past dit werk bij het advies van de bedrijfsarts? Ik hoor het graag van u. Met vriendelijke groet | Уважаемый коллега! Спасибо за ваше предложение. Я хочу участвовать в своей реинтеграции. Какая именно это работа? Сколько часов в день? Соответствует ли эта работа заключению bedrijfsarts? Жду вашего ответа. С уважением
+@n Не говорить
+_Dat doe ik niet._ — «Я это делать не буду». Звучит как отказ участвовать.
+Лучше: _Ik wil graag meewerken, maar dit past niet bij mijn beperkingen._ — «Я хочу участвовать, но это не подходит к моим ограничениям».
+
+@dag 8 | План и встреча с работодателем | Een gesprek over het plan
+@w
+=beginnen
+=lezen
+plan van aanpak | phr | план действий (документ о возвращении к работе) | | | Het plan van aanpak is klaar. | План действий готов.
+evaluatie | de evaluaties | оценка, подведение итогов | van | | De evaluatie is in mei. | Подведение итогов в мае.
+eerstejaarsevaluatie | de eerstejaarsevaluaties | подведение итогов первого года | | | Wij vullen de eerstejaarsevaluatie samen in. | Мы вместе заполняем итоги первого года.
+probleemanalyse | de probleemanalyses | анализ проблемы (документ bedrijfsarts) | van | | De bedrijfsarts maakt een probleemanalyse. | Bedrijfsarts составляет анализ проблемы.
+casemanager | de casemanagers | сотрудник, который ведёт ваше дело | met | | De casemanager belt mij morgen. | Casemanager позвонит мне завтра.
+doel | het doelen | цель | van | | Wat is het doel van dit gesprek? | Какая цель у этого разговора?
+termijn | de termijnen | срок | binnen | | Wat is de termijn? | Какой срок?
+bijstellen | v stelde-bij stelden-bij bijgesteld h | корректировать, изменять | | | Kunnen we het plan bijstellen? | Можем ли мы изменить план?
+ondertekenen | v ondertekende ondertekenden ondertekend h | подписывать | | | Ik moet het plan nog ondertekenen. | Мне ещё надо подписать план.
+voor gezien | phr | «ознакомлен» (пометка при подписи) | | | Ik teken alleen voor gezien. | Я подписываю только, что ознакомился.
+bijlage | de bijlagen | приложение (к письму) | in, bij | | Het plan zit in de bijlage. | План в приложении.
+reactie | de reacties | ответ, реакция | op | | Ik stuur u mijn reactie. | Я пришлю вам свой ответ.
+bevestigen | v bevestigde bevestigden bevestigd h | подтверждать | | | Kunt u de afspraak bevestigen? | Можете подтвердить встречу?
+bedoelen | v bedoelde bedoelden bedoeld h | иметь в виду | met | | Wat bedoelt u? | Что вы имеете в виду?
+punt | het punten | пункт, вопрос | over | | Ik heb nog een punt. | У меня ещё один вопрос.
+e-mail | de e-mails | электронное письмо | per, in | | Ik heb uw e-mail gelezen. | Я прочитал ваше письмо.
+@k
+Wat zijn de afspraken? = О чём мы договариваемся?
+Kunt u dat herhalen? Ik heb het niet begrepen. = Повторите, пожалуйста, я не понял.
+Bedoelt u dat ik maandag begin? = Вы имеете в виду, что я начинаю в понедельник?
+Kunt u dit per e-mail bevestigen? = Подтвердите это, пожалуйста, по почте.
+Ik wil het eerst thuis rustig lezen. = Сначала я хочу спокойно прочитать дома.
+Ik ben het niet eens met dit punt. = Я не согласен с этим пунктом.
+Ik teken alleen voor gezien. = Я подписываю только, что ознакомился.
+@g Договориться: zullen, laten we, даты и сроки | Afspraken maken
+**Zullen we…?** — предложение: _**Zullen we** het plan **bijstellen**?_
+**Laten we…** — «давайте»: _**Laten we** met twee uur **beginnen**._
+**Ik zal…** — обещание: _Ik **zal** het lezen en u **bellen**._
+**Даты:** _op_ + день: _op maandag, op 3 mei_. **vanaf** — «начиная с»: _vanaf maandag_. **tot** — «до»: _tot 1 juni_. **binnen** — «в течение»: _binnen een week_. **over** — «через»: _over twee weken_.
+**Переспросить:** _Bedoelt u dat…?_ Глагол в конце: _Bedoelt u dat ik maandag **begin**?_
+@t
+Слово | Смысл | Пример
+op | когда, день | op maandag
+vanaf | начиная с | vanaf 1 maart
+tot | до | tot vrijdag
+binnen | в течение | binnen een week
+over | через | over twee weken
+@e
+Zullen we het plan bijstellen? = Изменим план?
+Laten we over twee weken weer praten. = Давайте поговорим снова через две недели.
+Vanaf maandag werk ik twee uur per dag. = С понедельника я работаю два часа в день.
+Ik zal het plan thuis lezen. = Я прочитаю план дома.
+@f
+«Через неделю» — это _**over** een week_, а _**binnen** een week_ — «в течение недели, не позже». Перепутать легко, а срок получится другой.
+@x
+c| ___ we het plan bijstellen? (предложение) | *Zullen / Zal / Zijn | Zullen we…?
+c| ___ we met twee uur beginnen. (давайте) | *Laten / Zullen / Laat | Давайте → Laten we.
+c| Wij praten ___ twee weken weer. (через) | *over / binnen / tot | Через → over.
+c| Ik stuur mijn reactie ___ een week. (не позже чем через неделю) | *binnen / over / vanaf | В течение → binnen.
+c| ___ maandag werk ik twee uur. (начиная с) | *Vanaf / Tot / Over | Начиная с → vanaf.
+c| Bedoelt u dat ik maandag ___? | *begin / beginnen / begint | После dat глагол в конце, форма ik begin.
+g| Kunt u dit per e-mail ___? (подтвердить) | bevestigen | После kunt u инфинитив.
+g| Ik teken alleen voor ___. (ознакомлен) | gezien | voor gezien — ознакомлен.
+o| Ik wil het eerst thuis rustig lezen. | Сначала я хочу спокойно прочитать дома. | lezen — в самый конец.
+t| Я не согласен с этим пунктом. | Ik ben het niet eens met dit punt. | het eens zijn met.
+@z
+c| Het plan zit ___ de bijlage. | *in / op / aan | in de bijlage.
+g| Wat is de ___? (срок) | termijn | de termijn.
+o| Zullen we het plan bijstellen? | Изменим план? | bijstellen — в самый конец.
+t| О чём мы договариваемся? | Wat zijn de afspraken? | Дословно: какие договорённости.
+c| Вы не поняли. Что сказать? | *Kunt u dat herhalen? Ik heb het niet begrepen. / Ja, ja, goed. / Ik teken alles. | Лучше переспросить, чем соглашаться не поняв.
+@d Встреча о плане | Разговор с работодателем о плане действий.
+Werkgever: Dit is het plan van aanpak. U begint maandag. = Это план действий. Вы начинаете в понедельник.
+*Werknemer: Bedoelt u dat ik maandag begin met twee uur? = Вы имеете в виду, что в понедельник я начинаю с двух часов?
+Werkgever: Ja, en over twee weken vier uur. = Да, а через две недели четыре часа.
+Werknemer: Ik ben het niet eens met dit punt. = Я не согласен с этим пунктом.
+Werknemer: In het advies staat twee uur tot de volgende afspraak. = В заключении написано: два часа до следующего приёма.
+Werkgever: Goed, dan stellen we het plan bij. = Хорошо, тогда мы изменим план.
+Werkgever: Kunt u hier tekenen? = Можете здесь подписать?
+*Werknemer: Ik wil het eerst thuis rustig lezen. = Сначала я хочу спокойно прочитать дома.
+Werkgever: Dat is goed. Wanneer krijg ik uw reactie? = Хорошо. Когда я получу ваш ответ?
+Werknemer: Woensdag. = В среду.
+*Werknemer: Kunt u de afspraken per e-mail bevestigen? = Подтвердите, пожалуйста, договорённости по почте.
+Werkgever: Ja, dat doe ik vandaag. = Да, сделаю это сегодня.
+@v
+c| Met hoeveel uur begint de werknemer? | *twee uur / vier uur / acht uur | Maandag begin met twee uur.
+c| Tekent de werknemer het plan meteen? | *Nee, eerst thuis lezen. / Ja, meteen. / Nee, nooit. | Ik wil het eerst thuis rustig lezen.
+c| Wat doet de werkgever vandaag? | *de afspraken bevestigen / het plan tekenen / de arts bellen | Kunt u de afspraken per e-mail bevestigen? – Ja.
+@p
+Bent u het eens met het plan? = Вы согласны с планом? | Met één punt ben ik het niet eens. = С одним пунктом я не согласен.
+Kunt u hier tekenen? = Можете здесь подписать? | Ik wil het eerst thuis rustig lezen. = Сначала я хочу спокойно прочитать дома.
+Wanneer krijg ik uw reactie? = Когда я получу ваш ответ? | U krijgt mijn reactie binnen een week. = Вы получите мой ответ в течение недели.
+Is alles duidelijk? = Всё понятно? | Nee, kunt u dat herhalen? = Нет, повторите, пожалуйста.
+@s Напишите письмо после встречи: о чём договорились, с какого дня, сколько часов, попросите подтвердить. | Goedemiddag, Dank u voor het gesprek van vandaag. Dit zijn de afspraken. Vanaf maandag werk ik twee uur per dag. Ik controleer alleen de lijsten. Over twee weken praten we weer. Kunt u dit per e-mail bevestigen? Met vriendelijke groet | Добрый день! Спасибо за сегодняшний разговор. Вот наши договорённости. С понедельника я работаю два часа в день. Я только проверяю списки. Через две недели мы снова поговорим. Подтвердите это, пожалуйста, по почте. С уважением
+
+@dag 9 | Если вы не согласны | Als u het niet eens bent
+@w
+=betalen
+=nadenken
+deskundigenoordeel | het deskundigenoordelen | заключение эксперта (UWV) | van, bij | | Ik wacht op het deskundigenoordeel. | Я жду заключения эксперта.
+second opinion | phr | второе мнение (другого врача) | | | Ik vraag om een second opinion. | Я прошу второе мнение.
+bezwaar | het bezwaren | возражение | tegen | | Ik maak bezwaar tegen de beslissing. | Я подаю возражение на решение.
+loon | het lonen | зарплата | van | | Mijn loon komt aan het einde van de maand. | Зарплата приходит в конце месяца.
+loonstop | de - | прекращение выплаты зарплаты | | | De brief gaat over een loonstop. | В письме речь о прекращении выплаты зарплаты.
+loonopschorting | de - | приостановка выплаты зарплаты | | | Wat betekent loonopschorting? | Что значит loonopschorting?
+vaststellingsovereenkomst | de vaststellingsovereenkomsten | соглашение об увольнении | | | Ik teken de vaststellingsovereenkomst vandaag niet. | Сегодня я не подписываю соглашение.
+bedenktijd | de - | время на раздумье | | | Ik wil graag bedenktijd. | Я хотел бы время подумать.
+adviseur | de adviseurs | консультант | van, met | | Mijn adviseur leest de brief. | Мой консультант читает письмо.
+reden | de redenen | причина (почему так решили) | van, voor | | Wat is de reden? | В чём причина?
+bespreken | v besprak bespraken besproken h | обсуждать | met | | Ik wil dit met u bespreken. | Я хочу обсудить это с вами.
+aanvragen | v vroeg-aan vroegen-aan aangevraagd h | подавать заявку, запрашивать | bij | | Ik vraag het vandaag aan. | Я запрошу это сегодня.
+oneens | adj oneens | несогласный; het oneens zijn met — не соглашаться с | met | eens | Wij zijn het oneens. | Мы не согласны друг с другом.
+juridisch | adj | юридический | | | Ik heb een juridische vraag. | У меня юридический вопрос.
+beslissen | v besliste beslisten beslist h | решать, принимать решение | over | | Ik beslis vandaag niet. | Сегодня я ничего не решаю.
+@k
+Ik ben het niet eens met het advies. = Я не согласен с заключением.
+Ik wil graag een second opinion van een andere bedrijfsarts. = Я хочу мнение другого bedrijfsarts.
+Ik vraag een deskundigenoordeel aan bij het UWV. = Я запрашиваю заключение эксперта в UWV.
+Ik wil hier graag over nadenken. = Я хочу об этом подумать.
+Ik bespreek dit eerst met mijn adviseur. = Сначала я обсужу это с консультантом.
+Ik teken vandaag niets. = Сегодня я ничего не подписываю.
+Waarom is mijn loon niet betaald? = Почему мне не выплатили зарплату?
+Kunt u de reden op papier zetten? = Напишите, пожалуйста, причину.
+@g Согласен или нет: het (on)eens zijn met; dat | Het eens of oneens zijn
+**het eens zijn met** — «быть согласным с»: _Ik ben **het eens met** het plan._ Слово _het_ обязательно.
+**het niet eens zijn met** или **het oneens zijn met** — «не соглашаться»: _Ik ben **het niet eens met** het advies._
+**dat** — «что», глагол в конце: _Ik denk **dat** dit werk te zwaar **is**. Ik vind **dat** het plan niet **klopt**._
+Спокойно назвать причину: _Ik ben het niet eens met dit punt, **omdat** het niet bij het advies **past**._
+Взять паузу: _Ik wil hier graag over nadenken._
+@t
+Смысл | Пример
+согласен | Ik ben het eens met u.
+не согласен | Ik ben het niet eens met u.
+я считаю, что | Ik vind dat het te zwaar is.
+я думаю, что | Ik denk dat het niet klopt.
+@e
+Ik ben het eens met de eerste zin. = Я согласен с первым предложением.
+Ik vind dat het advies niet volledig is. = Я считаю, что заключение неполное.
+Ik denk dat de uren niet kloppen. = Я думаю, что часы указаны неверно.
+Wij zijn het oneens over de termijn. = Мы не согласны по поводу срока.
+@f
+Забывают _het_: «Ik ben niet eens met u». Верно: _Ik ben **het** niet eens met u._
+@x
+c| Ik ben ___ niet eens met het advies. | *het / er / dat | het eens zijn met.
+c| Ik ben het eens ___ het plan. | *met / over / van | het eens zijn met.
+c| Ik vind dat dit werk te zwaar ___. | *is / zijn / ben | После dat глагол в конце.
+c| Ik denk ___ de uren niet kloppen. | *dat / of / als | Думаю, что → dat.
+c| Просят подписать прямо сейчас. Что сказать? | *Ik wil het eerst rustig lezen en bespreken. / Goed, waar moet ik tekenen? / Ik lees het later wel, ik teken nu. | Сначала прочитать и обсудить, потом решать.
+g| Wat is de ___? (причина) | reden | de reden.
+g| Ik ___ dit eerst met mijn adviseur. (bespreken) | bespreek | ik bespreek.
+g| Waarom is mijn ___ niet betaald? (зарплата) | loon | het loon.
+o| Ik wil hier graag over nadenken. | Я хочу об этом подумать. | hier … over — «об этом».
+t| Сегодня я ничего не подписываю. | Ik teken vandaag niets. / Vandaag teken ik niets. | niets — ничего.
+@z
+c| Ik vraag een deskundigenoordeel aan ___ het UWV. | *bij / van / tegen | aanvragen bij.
+g| Ik wil graag ___. (время на раздумье) | bedenktijd | bedenken + tijd.
+o| Kunt u de reden op papier zetten? | Напишите, пожалуйста, причину. | op papier zetten — написать.
+t| Я не согласен с заключением. | Ik ben het niet eens met het advies. / Ik ben het oneens met het advies. | het niet eens zijn met.
+@d Просят подписать | Работодатель даёт документ и просит подписать.
+Werkgever: Hier is een document. Kunt u vandaag tekenen? = Вот документ. Можете сегодня подписать?
+*Werknemer: Wat voor document is het? = Что это за документ?
+Werkgever: Een vaststellingsovereenkomst. = Соглашение об увольнении.
+*Werknemer: Ik teken vandaag niets. = Сегодня я ничего не подписываю.
+Werkgever: Waarom niet? Het is een goed voorstel. = Почему? Это хорошее предложение.
+Werknemer: Ik wil hier graag over nadenken. = Я хочу об этом подумать.
+*Werknemer: Ik bespreek dit eerst met mijn adviseur. = Сначала я обсужу это с консультантом.
+Werkgever: Ik wil morgen een antwoord. = Я хочу ответ завтра.
+Werknemer: Dat is te snel. U krijgt mijn antwoord per e-mail. = Это слишком быстро. Вы получите мой ответ по почте.
+Werkgever: Goed, dan wacht ik op uw e-mail. = Хорошо, тогда я жду ваше письмо.
+@v
+c| Wat voor document is het? | *een vaststellingsovereenkomst / een plan van aanpak / een verslag | Een vaststellingsovereenkomst.
+c| Tekent de werknemer vandaag? | *Nee. / Ja. / Ja, maar alleen voor gezien. | Ik teken vandaag niets.
+c| Met wie bespreekt de werknemer het document? | *met een adviseur / met een collega / met de bedrijfsarts | Ik bespreek dit eerst met mijn adviseur.
+@p
+Bent u het eens met het advies? = Вы согласны с заключением? | Nee, ik ben het niet eens met het advies. = Нет, я не согласен с заключением.
+Waarom bent u het niet eens? = Почему вы не согласны? | Omdat het werk te zwaar is. = Потому что работа слишком тяжёлая.
+Kunt u nu tekenen? = Можете сейчас подписать? | Nee, ik wil hier graag over nadenken. = Нет, я хочу об этом подумать.
+Wat wilt u graag? = Чего бы вы хотели? | Ik wil graag een second opinion. = Я хочу второе мнение.
+@s Напишите спокойное письмо: вы не согласны с одним пунктом, назовите причину и попросите время. | Goedemiddag, Ik heb uw brief gelezen. Ik ben het niet eens met punt twee. Het werk past niet bij het advies van de bedrijfsarts. Ik wil hier graag over nadenken en het met mijn adviseur bespreken. Kunt u de reden op papier zetten? Met vriendelijke groet | Добрый день! Я прочитал ваше письмо. Я не согласен с пунктом два. Эта работа не соответствует заключению bedrijfsarts. Я хочу подумать и обсудить это с консультантом. Напишите, пожалуйста, причину. С уважением
+@n Полезно знать
+Соглашение об увольнении (_vaststellingsovereenkomst_) во время болезни может лишить пособия. До подписи его должен проверить юрист.
+
+@dag 10 | Spoor 2, UWV и конец договора | Spoor 2, UWV en einde contract
+@w
+=ontvangen
+=vraag
+spoor 1 | phr | возвращение к работе у своего работодателя | | | Wij beginnen met spoor 1. | Мы начинаем со spoor 1.
+spoor 2 | phr | поиск работы у другого работодателя | | | Het gesprek gaat over spoor 2. | Разговор о spoor 2.
+uitkering | de uitkeringen | пособие | van | | Ik vraag een uitkering aan. | Я подаю заявку на пособие.
+Ziektewet | name | закон о пособии по болезни | in | | Zij zit in de Ziektewet. | Она получает пособие по болезни.
+WIA | name | закон о пособии при потере трудоспособности | | | De brief gaat over de WIA. | Письмо о WIA.
+aanvraag | de aanvragen | заявка, заявление | voor, van | | Mijn aanvraag is verstuurd. | Моя заявка отправлена.
+formulier | het formulieren | бланк, форма | | | Ik vul het formulier in. | Я заполняю бланк.
+beslissing | de beslissingen | решение | over | | Ik wacht op de beslissing. | Я жду решения.
+bezwaartermijn | de bezwaartermijnen | срок для возражения | | | De bezwaartermijn staat in de brief. | Срок для возражения указан в письме.
+contract | het contracten | договор | in | | Mijn contract eindigt in juni. | Мой договор заканчивается в июне.
+eindigen | v eindigde eindigden geëindigd z | заканчиваться | op, in | beginnen | Het gesprek eindigt om drie uur. | Разговор заканчивается в три.
+ziek uit dienst | phr | увольнение во время болезни (договор закончился, а человек болен) | | | Hij gaat ziek uit dienst. | Его договор заканчивается, а он ещё болен.
+document | het documenten | документ | | | Het document is belangrijk. | Документ важный.
+betekenen | v betekende betekenden betekend h | значить | voor | | Wat betekent dit woord? | Что значит это слово?
+invullen | v vulde-in vulden-in ingevuld h | заполнять | | | Kunt u mij helpen met invullen? | Можете помочь мне заполнить?
+melden | v meldde meldden gemeld h | сообщать (официально) | bij | | Ik meld het bij het UWV. | Я сообщаю об этом в UWV.
+@k
+Wat betekent spoor 2 voor mij? = Что для меня значит spoor 2?
+Zijn alle mogelijkheden bij mijn eigen werkgever onderzocht? = Все ли возможности у моего работодателя изучены?
+Mijn contract eindigt en ik ben nog ziek. = Мой договор заканчивается, а я ещё болен.
+Wanneer meldt u mij ziek bij het UWV? = Когда вы сообщите в UWV о моей болезни?
+Welke documenten heeft u van mij nodig? = Какие документы вам от меня нужны?
+Ik heb een brief gekregen, maar ik begrijp hem niet. = Я получил письмо, но не понимаю его.
+@g Официальные письма: будущее время и worden | De taal van brieven
+**Будущее:** в письмах часто просто настоящее или _zullen_: _U **ontvangt** de beslissing per brief. Wij **zullen** u **bellen**._
+**worden + причастие** — «делается кем-то», кто именно, неважно: _Uw aanvraag **wordt behandeld**_ — «Ваша заявка рассматривается».
+Для нескольких предметов — _worden_: _De documenten **worden gelezen**._
+**is / zijn + причастие** — уже сделано: _Uw aanvraag **is ontvangen**_ — «Ваша заявка получена».
+Прочитали письмо — найдите три вещи: **кто пишет, что от вас хотят, до какого числа**.
+@t
+В письме | Что это значит
+wordt behandeld | сейчас рассматривается
+is ontvangen | уже получено
+wordt betaald | будет выплачено
+zullen u bellen | позвонят вам
+vóór 1 mei | до 1 мая
+@e
+Uw aanvraag wordt behandeld. = Ваша заявка рассматривается.
+Uw brief is ontvangen. = Ваше письмо получено.
+De beslissing wordt per brief gestuurd. = Решение отправляют письмом.
+Wij zullen u volgende week bellen. = Мы позвоним вам на следующей неделе.
+@f
+Путают _wordt_ и _is_. _De brief **wordt** gestuurd_ — ещё отправляют или отправят. _De brief **is** gestuurd_ — уже отправили.
+@x
+c| Uw aanvraag ___ behandeld. (рассматривается) | *wordt / worden / is | Одна заявка, сейчас → wordt.
+c| De documenten ___ gelezen. (читают) | *worden / wordt / is | Несколько → worden.
+c| Uw brief ___ ontvangen. (уже получено) | *is / wordt / worden | Уже сделано → is.
+c| Wij ___ u volgende week bellen. | *zullen / zal / worden | wij → zullen.
+c| «Vóór 1 mei» — это | *до 1 мая / после 1 мая / 1 мая | vóór — «до».
+g| Mijn ___ eindigt in juni. (договор) | contract | het contract.
+g| Welke documenten heeft u van mij ___? (нужны) | nodig | nodig hebben.
+g| Wat ___ dit woord? (betekenen) | betekent | dit woord → betekent.
+o| Ik begrijp deze brief niet. | Я не понимаю это письмо. | niet — в самый конец.
+t| Что для меня значит spoor 2? | Wat betekent spoor 2 voor mij? | betekenen voor.
+@z
+c| De beslissing ___ per brief gestuurd. (отправят) | *wordt / worden / zijn | Одно решение → wordt.
+g| Ik vul het ___ in. (бланк) | formulier | het formulier invullen.
+o| Mijn contract eindigt en ik ben nog ziek. | Мой договор заканчивается, а я ещё болен. | en + обычный порядок.
+t| Когда вы сообщите в UWV о моей болезни? | Wanneer meldt u mij ziek bij het UWV? | ziekmelden bij.
+@d Звонок в UWV | Человек получил письмо и не всё понял.
+Medewerker: Goedemiddag, UWV. Waarmee kan ik u helpen? = Добрый день, UWV. Чем могу помочь?
+*Beller: Ik heb een brief gekregen, maar ik begrijp hem niet. = Я получил письмо, но не понимаю его.
+Medewerker: Waar gaat de brief over? = О чём письмо?
+Beller: Over de Ziektewet. Mijn contract eindigt en ik ben nog ziek. = О пособии по болезни. Мой договор заканчивается, а я ещё болен.
+Medewerker: Uw aanvraag is ontvangen en wordt behandeld. = Ваша заявка получена и рассматривается.
+*Beller: Welke documenten heeft u van mij nodig? = Какие документы вам от меня нужны?
+Medewerker: Alleen het formulier uit de brief. = Только бланк из письма.
+Beller: Kunt u dat herhalen, alstublieft? = Можете повторить, пожалуйста?
+Medewerker: Het formulier. De datum staat in de brief. = Бланк. Срок указан в письме.
+*Beller: Ik vul het formulier vandaag in. Dank u wel. = Я заполню бланк сегодня. Большое спасибо.
+@v
+c| Wat heeft de beller gekregen? | *een brief / een formulier van de arts / een contract | Ik heb een brief gekregen.
+c| Is de aanvraag ontvangen? | *Ja, en hij wordt behandeld. / Nee, nog niet. / Nee, hij is weg. | Uw aanvraag is ontvangen en wordt behandeld.
+c| Welk document heeft het UWV nodig? | *het formulier / het contract / een foto | Alleen het formulier uit de brief.
+@p
+Waar gaat uw brief over? = О чём ваше письмо? | Over mijn aanvraag. = О моей заявке.
+Wanneer eindigt uw contract? = Когда заканчивается ваш договор? | Mijn contract eindigt in juni. = Мой договор заканчивается в июне.
+Begrijpt u de brief? = Вы понимаете письмо? | Nee, niet alles. Kunt u mij helpen? = Нет, не всё. Можете мне помочь?
+Heeft u het formulier ingevuld? = Вы заполнили бланк? | Nee, dat doe ik vandaag. = Нет, сделаю это сегодня.
+@s Напишите короткое письмо: вы получили письмо, не всё поняли, спрашиваете, какие документы нужны. | Goedemorgen, Ik heb uw brief ontvangen, maar ik begrijp hem niet goed. Welke documenten heeft u van mij nodig? Kunt u mij bellen? Ik spreek een beetje Nederlands. Mijn contract eindigt in juni en ik ben nog ziek. Met vriendelijke groet | Доброе утро! Я получил ваше письмо, но не очень его понимаю. Какие документы вам от меня нужны? Можете мне позвонить? Я немного говорю по-нидерландски. Мой договор заканчивается в июне, а я ещё болен. С уважением

@@ -25,7 +25,7 @@ const INV = {};
 const put = (inv, str) => { inv = bare(inv.toLowerCase()); (INV[inv] = INV[inv] || new Set()).add(bare(str.toLowerCase())); };
 for (const p of 'kun-kunt kun-kan kan-kunt kan-kan zul-zult zul-zal zal-zult zal-zal wil-wilt wil-wil mag-mag ben-bent heb-hebt ga-gaat sta-staat doe-doet zie-ziet'.split(' ')) put(...p.split('-'));
 /* основа на -t и частые неправильные формы прошедшего времени: с je не меняются */
-for (const f of 'zit eet weet heet moet laat praat wacht zet rust past groet haat sluit schiet geniet vergeet verlaat ontmoet was had ging stond deed zag kwam kon wou zou at zat liet bracht dacht kocht zocht mocht wist vergat las gaf nam lag liep sliep riep hield viel hing schreef bleef keek kreeg reed sprak dronk vond begon zwom vroeg droeg werd zei ontbeet'.split(' ')) put(f, f);
+for (const f of 'zit eet weet heet moet laat praat wacht zet rust groet haat sluit schiet geniet vergeet verlaat ontmoet was had ging stond deed zag kwam kon wou zou at zat liet bracht dacht kocht zocht mocht wist vergat las gaf nam lag liep sliep riep hield viel hing schreef bleef keek kreeg reed sprak dronk vond begon zwom vroeg droeg werd zei ontbeet'.split(' ')) put(f, f);
 function setVerbs(words) {
   for (const w of words) if (w.pos === 'verb') {
     const [a, b] = w.pres; put(a, b); if (w.past[0]) put(w.past[0], w.past[0]);

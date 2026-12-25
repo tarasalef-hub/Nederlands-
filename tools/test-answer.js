@@ -28,13 +28,13 @@ const T = [ // ответ ученика, образец, ожидаем
 let bad = 0;
 const run = (t, known, mode) => T.forEach(([u, a, r]) => { const g = AN.check(u, [a], known).r; if (g !== r) { bad++; console.log(`${mode}: «${u}» / «${a}» → ${g}, ожидалось ${r}`); } });
 run(T, undefined, 'без словаря');
-const les = JSON.parse(rd('index.json')).les.map(n => GZ.parse(rd(`les${n}.txt`))); G.load(les, GZ.glos(rd('glos.txt')));
+const les = JSON.parse(rd('index.json')).les.map(n => GZ.parse(rd(`les${n}.txt`))); G.load(les, GZ.glos(rd('glos.txt')), GZ.parse(rd('werk.txt')));
 run(T, G.known, 'со словарём');
 // все глаголы уроков: обе формы верны, перепутанные — ошибка
 let n = 0;
-for (const w of G.C.words) if (w.pos === 'verb' && !w.sep) {
+for (const w of G.C.allw) if (w.pos === 'verb' && !w.sep) {
   const a = w.pres[0], b = w.pres[1], S = `Je ${b} vandaag thuis.`, I = `Vandaag ${a} je thuis.`; n++;
   for (const [u, s] of [[S, I], [I, S]]) if (AN.check(u, [s], G.known).r !== 'ok') { bad++; console.log('не принято', u); }
-  if (a !== b && !(G.C.words.some(v => v.pos === 'verb' && v !== w && [v.pres[0], v.past[0]].some(x => x === a || x === b)))) for (const s of [S, I]) for (const u of [`Je ${a} vandaag thuis`, `Vandaag ${b} je thuis`]) if (!['kan', 'wil', 'zal'].includes(a) && AN.check(u, [s], G.known).r !== 'no') { bad++; console.log('принято неверное', u, '|', s); }
+  if (a !== b && !(G.C.allw.some(v => v.pos === 'verb' && v !== w && [v.pres[0], v.past[0]].some(x => x === a || x === b)))) for (const s of [S, I]) for (const u of [`Je ${a} vandaag thuis`, `Vandaag ${b} je thuis`]) if (!['kan', 'wil', 'zal'].includes(a) && AN.check(u, [s], G.known).r !== 'no') { bad++; console.log('принято неверное', u, '|', s); }
 }
 console.log(`${T.length * 2} проверок и ${n} глаголов; ошибок: ${bad}`); process.exit(bad ? 1 : 0);

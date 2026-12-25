@@ -9,24 +9,28 @@ const PERS = ['ik', 'jij', 'u', 'hij', 'zij (она)', 'wij', 'jullie', 'zij (о
 const IMPERS = new Set('regenen gebeuren waaien lukken meevallen tegenvallen duren kosten kloppen opengaan dichtgaan overgaan'.split(' '));
 const MOTION = new Set('fietsen wandelen lopen reizen rijden vliegen zwemmen varen rennen'.split(' '));
 const TENSE = { p: 'настоящее', i: 'имперфект', f: 'перфект', z: 'будущее' };
-const C = { days: [], words: [], byId: {}, lex: {}, sents: [] };
+const C = { days: [], words: [], alld: [], allw: [], byId: {}, lex: {}, sents: [] };
 const means = s => s.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map(x => x.trim()).filter(Boolean);
 const label = w => w.art ? (w.art + ' ' + w.nl) : w.nl;
 
-function load(lessons, gl) {
-  C.lessons = lessons; C.gl = gl; C.days = lessons.flatMap(l => l.days); C.words = lessons.flatMap(l => l.words); AN.setVerbs(C.words);
+/* werk — раздел «Здоровье и работа»: в days и words (курс A1) он не входит, в alld и allw входит */
+function load(lessons, gl, werk) {
+  C.lessons = lessons; C.gl = gl; C.days = lessons.flatMap(l => l.days); C.words = lessons.flatMap(l => l.words); 
+  C.werk = werk || null; C.alld = [...C.days, ...(werk ? werk.days : [])]; C.allw = [...C.words, ...(werk ? werk.words : [])]; AN.setVerbs(C.allw);
   C.lex = {}; C.byId = {}; C.sents = []; C.tasks = {};
   const put = (f, w) => { f = AN.bare(f.toLowerCase()); (C.lex[f] = C.lex[f] || []).includes(w) || C.lex[f].push(w); };
-  for (const w of C.words) { C.byId[w.id] = w; for (const f of GZ.forms(w)) if (!f.includes(' ')) put(f, w); }
-  for (const w of C.words) C.sents.push({ nl: w.ex, ru: w.exru, les: w.les, dag: w.dag, w: w.id, x: w.extra });
-  for (const d of C.days) {
+  for (const w of C.allw) { C.byId[w.id] = w; for (const f of GZ.forms(w)) if (!f.includes(' ')) put(f, w); }
+  for (const w of C.allw) C.sents.push({ nl: w.ex, ru: w.exru, les: w.les, dag: w.dag, w: w.id, x: w.extra });
+  for (const d of C.alld) {
+    if (d.refs && d.refs.length) d.words = [...d.refs.map(x => C.byId[x]).filter(Boolean), ...d.words];
+    d.k.forEach(l => C.sents.push({ nl: l.nl, ru: l.ru, les: d.les, dag: d.n, star: 1 }));
     d.d.lines.forEach(l => C.sents.push({ nl: l.nl, ru: l.ru, les: d.les, dag: d.n, dlg: 1, star: l.star }));
     d.g.e.forEach(l => C.sents.push({ nl: l.nl, ru: l.ru, les: d.les, dag: d.n }));
     [...d.x, ...d.z, ...d.v].forEach(t => C.tasks[t.id] = t);
   }
 }
 const known = t => { t = AN.bare(t.toLowerCase()); return !!(C.lex[t] || C.gl[t]); };
-const day = (l, n) => C.days.find(d => d.les === l && d.n === n);
+const day = (l, n) => C.alld.find(d => d.les === l && d.n === n);
 
 /* ---- задания из файла ---- */
 function fromX(t) {
@@ -49,14 +53,14 @@ const wwhy = w => `${label(w)} — ${w.ru}. ${w.pl ? 'Мн. число: de ' + w
 const wb = w => ({ w: w.id, top: w.les + '.' + w.dag, say: label(w), why: wwhy(w), skill: 'w' });
 function others(w, n, key) {
   const m = new Set(means(w.ru)), seen = new Set([key(w)]), out = [];
-  const near = C.words.filter(x => x !== w && x.pos === w.pos && x.les <= Math.max(w.les, 2)), pool = [...shuf(near), ...shuf(C.words)];
+  const src = w.les > 100 ? C.allw : C.words, near = src.filter(x => x !== w && x.pos === w.pos && (w.les > 100 ? x.les > 100 : x.les <= Math.max(w.les, 2))), pool = [...shuf(near), ...shuf(src)];
   for (const x of pool) { if (out.length >= n) break; if (x === w || seen.has(key(x)) || means(x.ru).some(a => m.has(a)) || x.ant === w.nl && w.pos === 'x') continue; seen.add(key(x)); out.push(x); }
   return out;
 }
 const chooseRu = w => ({ ...wb(w), type: 'choice', title: 'Что это значит?', q: `_${label(w)}_`, autosay: 1, opts: shuf([w.ru, ...others(w, 3, x => x.ru).map(x => x.ru)]), ans: [w.ru] });
 const chooseNl = w => ({ ...wb(w), type: 'choice', title: 'Как это по-нидерландски?', q: w.ru, nlo: 1, opts: shuf([label(w), ...others(w, 3, label).map(label)]), ans: [label(w)] });
 const listen = w => ({ ...wb(w), type: 'choice', title: 'Послушайте и выберите значение', q: '', audio: label(w), opts: shuf([w.ru, ...others(w, 3, x => x.ru).map(x => x.ru)]), ans: [w.ru], skill: 'l' });
-const synonyms = w => { const m = means(w.ru); return C.words.filter(x => x !== w && x.pos === w.pos && means(x.ru).some(a => m.includes(a))).flatMap(x => [x.nl, label(x)]); };
+const synonyms = w => { const m = means(w.ru); return C.allw.filter(x => x !== w && x.pos === w.pos && means(x.ru).some(a => m.includes(a))).flatMap(x => [x.nl, label(x)]); };
 const spell = w => ({ ...wb(w), type: 'type', title: 'Напишите по-нидерландски', q: w.ru + (w.pos === 'verb' ? ' (инфинитив)' : ''), ans: [...new Set([label(w), w.nl, ...(w.art ? ['een ' + w.nl] : [])])], syn: [...new Set(synonyms(w))], skill: 's' });
 const article = w => ({ ...wb(w), type: 'choice', title: 'de или het?', q: `___ ${w.nl}`, sub: w.ru, opts: ['de', 'het'], ans: w.art === 'de/het' ? ['de', 'het'] : [w.art], art: 1,
   why: /(je)$/.test(w.nl) && w.art === 'het' ? `Уменьшительные на -je всегда с het: het ${w.nl}.` : /(ing|heid|teit|ie|ij)$/.test(w.nl) && w.art === 'de' && !/ei$/.test(w.nl) ? `Слова на -ing, -heid, -teit, -ie, -ij обычно с de: de ${w.nl}.` : `Запомните вместе: ${label(w)}${w.pl ? ', de ' + w.pl : ''}.` });
@@ -78,6 +82,11 @@ const trans = s => ({ type: 'type', title: 'Переведите на нидер
 const orderS = s => order(s.nl, s.ru, { top: s.les + '.' + s.dag, say: s.nl });
 const okOrder = s => { const n = s.nl.split(' ').length; return n >= 3 && n <= 9 && !/[.!?,:].+/.test(s.nl.slice(0, -1)); };
 const short = s => { const n = s.nl.split(' ').length; return n >= 2 && n <= 8; };
+/* фраза занятия раздела «Здоровье и работа» */
+function phrase(d, l, back) {
+  const o = shuf(d.k.filter(x => x !== l)).slice(0, 2), b = { key: null, top: d.les + '.' + d.n, say: l.nl, why: `${l.nl} — ${l.ru}`, skill: 'w', type: 'choice' };
+  return back ? { ...b, title: 'Как это сказать?', q: l.ru, nlo: 1, opts: shuf([l, ...o]).map(x => x.nl), ans: [l.nl] } : { ...b, title: 'Что значит эта фраза?', q: `_${l.nl}_`, autosay: 1, opts: shuf([l, ...o]).map(x => x.ru), ans: [l.ru] };
+}
 /* ---- глаголы ---- */
 function conj(w, p, t) { // p: номер лица; возвращает варианты
   const sg = p < 5, sep = w.sep ? ' ' + w.sep : '';
@@ -114,7 +123,7 @@ function prepAuto(s) {
   return { type: 'choice', title: 'Выберите предлог', q, sub: s.ru, opts: shuf([a, ...o]), nlo: 1, ans: [a], why: `${s.nl} — ${s.ru}`, say: s.nl, skill: 'g', top: s.les + '.' + s.dag };
 }
 function questChoice(d) {
-  const p = pick(d.p), pool = shuf(C.days.filter(x => x.les <= Math.max(d.les, 1)).flatMap(x => x.p)).filter(x => x.q.nl !== p.q.nl && x.q.nl.split(' ')[0] !== p.q.nl.split(' ')[0]).filter((x, i, l) => l.findIndex(y => y.q.nl === x.q.nl) === i).slice(0, 2);
+  const p = pick(d.p), pool = shuf(C.alld.filter(x => d.les > 100 ? x.les === d.les : x.les <= Math.max(d.les, 1)).flatMap(x => x.p)).filter(x => x.q.nl !== p.q.nl && x.q.nl.split(' ')[0] !== p.q.nl.split(' ')[0]).filter((x, i, l) => l.findIndex(y => y.q.nl === x.q.nl) === i).slice(0, 2);
   return { type: 'choice', title: 'Какой вопрос подходит к ответу?', q: `_${p.a.nl}_`, sub: p.a.ru, opts: shuf([p.q.nl, ...pool.map(x => x.q.nl)]), nlo: 1, ans: [p.q.nl], why: `${p.q.nl} — ${p.q.ru}`, say: p.q.nl, skill: 'g', top: d.les + '.' + d.n };
 }
 /* ---- числа и время ---- */
@@ -180,6 +189,6 @@ function test(days, words, n, audio) {
   out.push(...drill('choice', days, words, Math.max(0, n - out.length)));
   return shuf(out).slice(0, n);
 }
-root.GEN = { C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
+root.GEN = { phrase, C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
 if (typeof module !== 'undefined') module.exports = root.GEN;
 })(typeof window !== 'undefined' ? window : globalThis);

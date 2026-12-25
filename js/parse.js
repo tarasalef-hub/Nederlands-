@@ -3,7 +3,7 @@
 'use strict';
 const V = 'aeiou';
 /* глаголы с безударным последним слогом: гласную в основе не удваиваем */
-const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen'.split(' '));
+const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen tintelen stapelen'.split(' '));
 const PRES = { zijn: ['ben', 'bent', 'is'], hebben: ['heb', 'hebt', 'heeft'], gaan: ['ga', 'gaat', 'gaat'], staan: ['sta', 'staat', 'staat'], doen: ['doe', 'doet', 'doet'], zien: ['zie', 'ziet', 'ziet'],
   kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'] };
 const BASES = ['gaan', 'staan', 'doen', 'zien', 'komen'];
@@ -61,13 +61,17 @@ function parse(txt) {
     if (l[0] === '@') {
       const m = l.match(/^@(\w+) ?(.*)$/); const a = cut(m[2]); sec = m[1];
       if (sec === 'les') { L.n = +a[0]; L.ru = a[1]; L.nl = a[2]; L.page = +a[3]; }
-      if (sec === 'dag') { D = { les: L.n, n: +a[0], ru: a[1], nl: a[2], words: [], g: null, x: [], z: [], d: null, v: [], p: [], s: null }; L.days.push(D); }
+      if (sec === 'dag') { D = { les: L.n, n: +a[0], ru: a[1], nl: a[2], words: [], g: null, x: [], z: [], d: null, v: [], p: [], s: null }; L.days.push(D); D.refs = []; D.k = []; D.note = []; }
       if (sec === 'g') D.g = { ru: a[0], nl: a[1], text: [], t: [], e: [], f: [] };
       if (sec === 'd') D.d = { title: a[0], intro: a[1], lines: [] };
+      if (sec === 'n') D.note.push({ t: m[2], text: [] });
       if (sec === 's') D.s = { ru: a[0], nl: a[1], tr: a[2] };
       continue;
     }
-    if (sec === 'w') { const w = word(l, L.n, D.n); D.words.push(w); L.words.push(w); }
+    if (sec === 'w' && l[0] === '=') D.refs.push(l.slice(1).trim()); // слово из уроков 1–10 или из прошлых занятий
+    else if (sec === 'w') { const w = word(l, L.n, D.n); D.words.push(w); L.words.push(w); }
+    else if (sec === 'k') D.k.push(pair(l));
+    else if (sec === 'n') D.note[D.note.length - 1].text.push(l);
     else if (sec === 'g') D.g.text.push(l);
     else if (sec === 't') D.g.t.push(l.replace(/^ ?\|/, ' |').split('|').map(x => x.trim()));
     else if (sec === 'e') D.g.e.push(pair(l));
