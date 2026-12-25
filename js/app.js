@@ -30,7 +30,7 @@ const spk = (t, slow, second) => `<button class="ib" data-say="${esc(t)}"${slow 
 const POS = { noun: 'существительное', verb: 'глагол', adj: 'прилагательное', adv: 'наречие', pron: 'местоимение', prep: 'предлог', conj: 'союз', num: 'числительное', int: 'восклицание', art: 'артикль', name: 'имя собственное', phr: 'выражение' };
 const AUX = { h: 'heeft', z: 'is', hz: 'heeft / is' };
 const past = (w, i) => w.past[i] + (w.sep ? ' ' + w.sep : '');
-const formsLine = w => w.pos === 'noun' ? (w.pl ? 'мн. de ' + w.pl : w.only ? 'только мн. число' : 'без мн. числа') : w.pos === 'verb' ? `${past(w, 0)}, ${past(w, 1)}${w.part && !w.imp ? ', ' + AUX[w.aux] + ' ' + w.part : ''}` : w.pos === 'adj' && w.e !== w.nl ? w.e : '';
+const formsLine = w => w.pos === 'noun' ? (w.pl ? 'мн. de ' + w.pl : w.only ? 'только мн. число' : 'обычно без мн. числа') : w.pos === 'verb' ? `${past(w, 0)}, ${past(w, 1)}${w.part && !w.imp ? ', ' + AUX[w.aux] + ' ' + w.part : ''}` : w.pos === 'adj' && w.e !== w.nl ? w.e : '';
 function wordRow(w) {
   const f = formsLine(w);
   return `<li class="w" data-row="${esc(w.id)}"><button class="h" data-a="word" data-v="${esc(w.id)}" lang="nl">${lab(w)}${f ? ` <small>${esc(f)}</small>` : ''}</button><p>${esc(w.ru)}${w.prep ? ` <span class="mut sm">+ ${esc(w.prep)}</span>` : ''}</p><p class="ex">${nl(w.ex)}</p><p class="mut sm">${esc(w.exru)}</p><div class="bt">${spk(w.pos === 'noun' ? G.label(w) : w.nl)}</div></li>`;
@@ -46,7 +46,7 @@ const shead = (t, say) => `<div class="row"><h2 style="flex:1" lang="nl">${t}</h
 function wordSheet(id) {
   const w = C.byId[id]; if (!w) return; const e = S().w[w.id], say = G.label(w), kv = [];
   kv.push(['Часть речи', POS[w.pos] || w.pos]);
-  if (w.pos === 'noun') kv.push(['Мн. число', w.pl ? `<span class="de">de</span> ${esc(w.pl)}` : 'нет']);
+  if (w.pos === 'noun') kv.push(['Мн. число', w.pl ? `<span class="de">de</span> ${esc(w.pl)}` : w.only ? 'только мн. число' : 'обычно не используется']);
   if (w.pos === 'adj') kv.push(['С окончанием -e', esc(w.e)]);
   if (w.prep) kv.push(['С предлогом', w.prep.split(', ').map(p => esc(w.nl + ' ' + p)).join('; ')]);
   if (w.ant) kv.push(['Антоним', nl(w.ant)]);
@@ -62,7 +62,7 @@ function tapWord(t) {
   VO.say(t); const { ws, gl } = look(t);
   if (R && here() === 'run' && !R.fb) { const k = R.tasks[R.q[0]]; if (k && (k.w || k.type === 'choice' && k.key == null)) return; }
   if (ws.length === 1 && !gl) return wordSheet(ws[0].id);
-  sheet(shead(esc(t), t) + (gl ? `<p style="font-size:20px;margin-top:6px">${esc(gl)}</p>` : '') + (ws.length ? `<div class="list" style="margin-top:12px">${ws.map(w => `<button class="card" data-a="word" data-v="${esc(w.id)}"><div><h3 lang="nl">${lab(w)}</h3><span class="mut">${esc(w.ru)}</span></div>${ic('next')}</button>`).join('')}</div>` : '') + (!gl && !ws.length ? '<p class="mut">Имя или название.</p>' : ''));
+  sheet(shead(esc(t), t) + (gl ? `<p style="font-size:20px;margin-top:6px">${esc(gl)}</p>` : '') + (ws.length ? `<div class="list" style="margin-top:12px">${ws.map(w => `<button class="card" data-a="word" data-v="${esc(w.id)}"><div><h3 lang="nl">${lab(w)}</h3><span class="mut">${esc(w.ru)}</span></div>${ic('next')}</button>`).join('')}</div>` : '') + (!gl && !ws.length ? '<p class="mut">Перевода для этого слова пока нет.</p>' : ''));
 }
 function voiceSheet() {
   sheet(shead('Нужен нидерландский голос') + `<p style="margin-top:10px">На телефоне нет нидерландского голоса, поэтому звук выключен. Скачайте его один раз, это бесплатно:</p><ol class="ol"><li>Откройте «Настройки» телефона.</li><li>В поиске настроек наберите «синтез речи» (или «преобразование текста в речь»).</li><li>Выберите «Синтезатор речи Google» и нажмите шестерёнку рядом.</li><li>«Установить голосовые данные» → «Нидерландский (Нидерланды)» → скачать.</li><li>Вернитесь сюда и нажмите «Проверить». Если голос не появился, закройте Chrome и откройте снова.</li></ol><button class="btn" data-a="vtest">Проверить голос</button><p id="vres" class="mut" style="margin:12px 0 0" role="status"></p>`);

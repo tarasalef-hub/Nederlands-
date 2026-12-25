@@ -1,0 +1,376 @@
+@les 3 | Язык, школа, просьбы | Taal en school | 44
+@dag 1 | Мой, твой, наш | Van wie is het?
+@w
+mijn | pron | мой, моя, моё, мои | | | Mijn school is klein. | Моя школа маленькая.
+jouw | pron | твой (с ударением); je — без ударения | | | Is dat jouw pen? | Это твоя ручка?
+uw | pron | ваш (вежливо) | | | Wat is uw naam? | Как ваше имя?
+onze | pron | наш, наша, наши (с de-словами) | | | Onze buurman is oud. | Наш сосед старый.
+naam | de namen | имя, фамилия | | | Mijn naam is Karim. | Моё имя Карим.
+buurman | de buurmannen | сосед | | buurvrouw | De buurman heeft een poes. | У соседа кошка.
+vriend | de vrienden | друг; парень | | vijand | Hij is mijn vriend. | Он мой друг.
+man | de mannen | мужчина; муж | | vrouw | Haar man heet Jan. | Её мужа зовут Ян.
+oma | de oma's | бабушка | | opa | Mijn oma vertelt graag. | Моя бабушка любит рассказывать.
+school | de scholen | школа | op, naar | | Zij gaan naar school. | Они идут в школу.
+pen | de pennen | ручка | | | De pen is van Els. | Ручка Элс.
+potlood | het potloden | карандаш | | | Ik heb een potlood. | У меня есть карандаш.
+letter | de letters | буква | | | Zijn naam heeft vijf letters. | В его имени пять букв.
++schoolvriend | de schoolvrienden | школьный друг | | | Daan is een schoolvriend van Jan. | Даан — школьный друг Яна.
++stamkroeg | de stamkroegen | любимый бар, где ты завсегдатай | | | Het café is onze stamkroeg. | Это кафе — наш постоянный бар.
+@g Притяжательные местоимения | Bezittelijke voornaamwoorden
+Они стоят перед существительным и не меняются: _mijn broer, mijn zus, mijn boeken_. Артикль рядом не нужен: не «de mijn pen».
+**ons или onze.** _Ons_ — только с _het_-словами в единственном числе: _ons huis_. _Onze_ — с _de_-словами и во множественном: _onze hond, onze huizen_.
+Краткое _je_ вместо _jouw_ звучит чаще: _Waar is je broer?_ _Jouw_ — когда выделяем: _Is dat jouw pen of mijn pen?_
+Одно слово — два значения: _zijn_ — «его» и «быть», _haar_ — «её» и «ей», _hun_ — «их» и «им».
+@t
+Кто | Чей | Пример
+ik | mijn | mijn naam
+jij / je | jouw / je | je pen
+u | uw | uw naam
+hij | zijn | zijn vriend
+zij / ze | haar | haar man
+wij / we | ons / onze | ons huis, onze school
+jullie | jullie | jullie oma
+zij / ze (они) | hun | hun potlood
+@e
+Onze buurman heeft een hond. = У нашего соседа есть собака.
+Ons huis is klein. = Наш дом маленький.
+Zijn naam is Daan. = Его имя Даан.
+Wat zijn jullie namen? = Как ваши имена?
+@f
+Русское «свой» отдельного слова не имеет: «Он читает свою книгу» — _Hij leest zijn boek_, «я читаю свою книгу» — _Ik lees mijn boek._
+@x
+c| ___ huis is oud. (наш) | *Ons / Onze | het huis → ons.
+c| ___ hond is lui. (наш) | *Onze / Ons | de hond → onze.
+c| ___ boeken zijn hier. (наши) | *Onze / Ons | Множественное число → onze.
+g| Hij leest ___ boek. (свою) | zijn | hij → zijn.
+g| Zij woont met ___ man. (своим) | haar | zij → haar.
+g| Meneer, wat is ___ naam? (ваше) | uw | Вежливо: uw.
+g| Els en Jan hebben een hond. ___ hond heet Max. (их) | Hun | Они → hun.
+c| Is dat ___ pen? (твоя) | *jouw / jou / jij | Чья → jouw. Jou — «тебя».
+o| Mijn oma heeft een klein huis. | У моей бабушки маленький дом. | Подлежащее — mijn oma, потом глагол.
+t| Наш сосед старый. | Onze buurman is oud. | de buurman → onze.
+@z
+c| ___ school is in het centrum. (наша) | *Onze / Ons | de school → onze.
+g| Ik heb ___ potlood. (твой) | jouw / je | Твой — jouw или je.
+c| ___ potlood is klein. (наш) | *Ons / Onze | het potlood → ons.
+t| Как ваше имя? (вежливо) | Wat is uw naam? / Hoe is uw naam? | uw naam — «ваше имя».
+@d Забытая ручка | После урока на столе остались вещи.
+*Docent: Van wie is deze pen? = Чья это ручка?
+Sofia: Dat is niet mijn pen. Is het jouw pen, Karim? = Это не моя ручка. Это твоя ручка, Карим?
+Karim: Nee, mijn pen is hier. Misschien is het haar pen? = Нет, моя ручка здесь. Может быть, это её ручка?
+Docent: Lotte, is dit jouw pen? = Лотте, это твоя ручка?
+*Lotte: Ja, dat is mijn pen! Dank u. = Да, это моя ручка! Спасибо.
+Docent: En dit potlood? Er staat een naam op. = А этот карандаш? На нём есть имя.
+Sofia: Welke naam? = Какое имя?
+Docent: Max. Wie is Max? = Макс. Кто такой Макс?
+*Lotte: Max is onze hond! Het is ons potlood. = Макс — наша собака! Это наш карандаш.
+Karim: Jullie hond heeft een potlood? = У вашей собаки есть карандаш?
+@v
+c| Van wie is de pen? | *van Lotte / van Karim / van Sofia | Ja, dat is mijn pen!
+c| Wie is Max? | *een hond / een vriend / een docent | Max is onze hond!
+c| Waar is de pen van Karim? | *bij Karim / op tafel / thuis | Mijn pen is hier.
+@p
+Wat is je naam? = Как твоё имя? | Mijn naam is Sofia. = Моё имя София.
+Heb je vrienden in Nederland? = У тебя есть друзья в Нидерландах? | Ja, mijn vriend Karim woont hier. = Да, мой друг Карим живёт здесь.
+Hoe heet jullie buurman? = Как зовут вашего соседа? | Onze buurman heet Jan. = Нашего соседа зовут Ян.
+Waar is jouw school? = Где твоя школа? | Mijn school is in het centrum. = Моя школа в центре.
+@s Расскажите о соседях или друзьях в 5 предложениях. Используйте mijn, zijn, haar, onze, hun. | Onze buurman heet Jan. Zijn vrouw heet Els. Haar oma woont ook hier. Hun hond is lief. Mijn vriend woont bij hen. | Нашего соседа зовут Ян. Его жену зовут Элс. Её бабушка тоже живёт здесь. Их собака ласковая. Мой друг живёт у них.
+
+@dag 2 | Какой он? | Hoe is het?
+@w
+mooi | adj | красивый | | lelijk | Het is een mooi huis. | Это красивый дом.
+nieuw | adj | новый | | oud | Ik heb een nieuwe fiets. | У меня новый велосипед.
+jong | adj | молодой | | oud | Zij heeft een jonge hond. | У неё молодая собака.
+duur | adj | дорогой | | goedkoop | De auto is duur. | Машина дорогая.
+lief | adj | милый, ласковый | | stout | Hij heeft een lieve oma. | У него милая бабушка.
+rood | adj | красный | | | Zij heeft een rode fiets. | У неё красный велосипед.
+slecht | adj | плохой | | goed | Dat is een slechte film. | Это плохой фильм.
+moeilijk | adj | трудный | | makkelijk | Het is een moeilijk woord. | Это трудное слово.
+makkelijk | adj | лёгкий | | moeilijk | Het is een makkelijke les. | Это лёгкий урок.
+interessant | adj | интересный | | saai | Zij leest een interessant boek. | Она читает интересную книгу.
+prachtig | adj | великолепный | | lelijk | Wat een prachtige bloem! | Какой великолепный цветок!
+tamelijk | adv | довольно | | | Het boek is tamelijk duur. | Книга довольно дорогая.
+vooral | adv | особенно, прежде всего | | | Ik lees vooral thuis. | Я читаю в основном дома.
+Russisch | adj Russische | русский; русский язык | | | Zij leest een Russisch boek. | Она читает русскую книгу.
++ongeduldig | adj | нетерпеливый | | geduldig | De man is ongeduldig. | Мужчина нетерпеливый.
++tijgerin | de tijgerinnen | тигрица | | tijger | De tijgerin is mooi. | Тигрица красивая.
+@g Прилагательное с -e и без -e | Bijvoeglijk naamwoord
+После глагола _zijn_ окончания нет: _De fiets is nieuw._
+**Перед существительным** почти всегда _-e_: _de nieuwe fiets, een nieuwe fiets, het nieuwe huis, nieuwe huizen._
+**Без -e** только один случай: слово с _het_, единственное число, с _een_, _geen_ или без артикля: _een nieuw huis, geen nieuw boek, lekker bier_.
+**Правописание** как у глаголов: _duur → dure, rood → rode, dik → dikke, lief → lieve_.
+@t
+ | de fiets | het huis
+de / het | de nieuwe fiets | het nieuwe huis
+een | een nieuwe fiets | een nieuw huis
+мн. число | nieuwe fietsen | nieuwe huizen
+после is | de fiets is nieuw | het huis is nieuw
+@e
+Ik lees een interessant boek. = Я читаю интересную книгу.
+Het interessante boek is van mij. = Интересная книга моя.
+Zij heeft een lieve hond. = У неё ласковая собака.
+Wij hebben geen groot huis. = У нас не большой дом.
+@f
+Говорят «een nieuwe huis» или «een nieuw fiets». Вспомните артикль: _het huis_ → _een nieuw huis_, _de fiets_ → _een nieuwe fiets_.
+@x
+g| Ik heb een ___ fiets. (nieuw) | nieuwe | de fiets → с -e.
+g| Ik heb een ___ huis. (nieuw) | nieuw | het huis + een → без -e.
+g| Het ___ boek is hier. (mooi) | mooie | После het всегда -e.
+g| Zij heeft een ___ auto. (rood) | rode | de auto → -e; oo → o: rode.
+g| Wat een ___ hond! (lief) | lieve | f → v: lieve.
+c| De fiets is ___. | *duur / dure | После is без окончания.
+c| Dat zijn ___ woorden. | *moeilijke / moeilijk | Множественное число → -e.
+c| Een ___ meisje. | *klein / kleine | het meisje + een → klein.
+o| Wij hebben een oude auto. | У нас старая машина. | de auto → oude.
+t| Это красивый дом. | Het is een mooi huis. / Dat is een mooi huis. / Dit is een mooi huis. | het huis + een → mooi без -e.
+@z
+g| Een ___ film. (slecht) | slechte | de film → slechte.
+g| Een ___ woord. (makkelijk) | makkelijk | het woord + een → без -e.
+c| Het ___ huis. | *kleine / klein | После het всегда -e.
+t| У меня новый велосипед. | Ik heb een nieuwe fiets. | de fiets → nieuwe.
+@d В книжном магазине | София выбирает книгу.
+Verkoper: Dag mevrouw. Wat voor boek zoekt u? = Здравствуйте. Какую книгу вы ищете?
+*Sofia: Ik zoek een makkelijk boek in het Nederlands. = Я ищу лёгкую книгу на нидерландском.
+Verkoper: Dit is een mooi boek. Het is nieuw. = Это красивая книга. Она новая.
+Sofia: Is het niet te moeilijk? = Она не слишком трудная?
+*Verkoper: Nee, het zijn korte verhalen met makkelijke woorden. = Нет, это короткие истории с простыми словами.
+Sofia: Interessant! En dat rode boek? = Интересно! А вон та красная книга?
+Verkoper: Dat is een Russisch boek. Tamelijk duur. = Это русская книга. Довольно дорогая.
+Sofia: O, prachtig! Maar ik leer nu vooral Nederlands. = О, великолепно! Но сейчас я учу прежде всего нидерландский.
+*Sofia: Ik neem het nieuwe boek. Dank u wel. = Я возьму новую книгу. Большое спасибо.
+@v
+c| Wat voor boek zoekt Sofia? | *een makkelijk boek / een duur boek / een rood boek | Ik zoek een makkelijk boek.
+c| Hoe is het Russische boek? | *tamelijk duur / heel nieuw / heel makkelijk | Tamelijk duur.
+c| Welk boek neemt Sofia? | *het nieuwe boek / het rode boek / geen boek | Ik neem het nieuwe boek.
+@p
+Hoe is je huis? = Какой у тебя дом? | Ik heb een klein, maar mooi huis. = У меня маленький, но красивый дом.
+Wat voor fiets heb je? = Какой у тебя велосипед? | Ik heb een oude rode fiets. = У меня старый красный велосипед.
+Is Nederlands moeilijk? = Нидерландский трудный? | Nee, het is een mooie taal. = Нет, это красивый язык.
+Lees je een interessant boek? = Ты читаешь интересную книгу? | Ja, ik lees een nieuw boek. = Да, я читаю новую книгу.
+@s Опишите 5 своих вещей с прилагательными. | Ik heb een nieuwe telefoon. Mijn tafel is oud, maar mooi. Ik heb een rode fiets. Ik lees een interessant boek. Wij hebben een kleine auto. | У меня новый телефон. Мой стол старый, но красивый. У меня красный велосипед. Я читаю интересную книгу. У нас маленькая машина.
+
+@dag 3 | Могу, хочу, должен | Kunnen, willen, moeten, mogen
+@w
+kunnen | v kon konden gekund h | мочь, уметь | | | Zij kan goed koken. | Она умеет хорошо готовить.
+willen | v wilde wilden gewild h | хотеть | | | Ik wil thuis blijven. | Я хочу остаться дома.
+moeten | v moest moesten gemoeten h | быть должным, надо | | hoeven | Wij moeten naar huis. | Нам надо домой.
+mogen | v mocht mochten gemogen h | иметь разрешение, можно | | | Mag ik hier staan? | Можно мне здесь стоять?
+hoeven | v hoefde hoefden gehoeven h | (не) нужно; только с отрицанием | te | moeten | Je hoeft niet te komen. | Тебе не нужно приходить.
+leren | v leerde leerden geleerd h | учить, учиться; научить | | | Ik leer Nederlands. | Я учу нидерландский.
+schrijven | v schreef schreven geschreven h | писать | aan, op | | Hij wil een boek schrijven. | Он хочет написать книгу.
+proberen | v probeerde probeerden geprobeerd h | пробовать, пытаться | te | | Ik probeer het nog eens. | Я попробую ещё раз.
+beginnen | v begon begonnen begonnen z | начинать | met, te | | De les begint nu. | Урок начинается сейчас.
+les | de lessen | урок | | | De les is leuk. | Урок приятный.
+taal | de talen | язык | | | Zij kan drie talen. | Она знает три языка.
+grammatica | de - | грамматика | | | De grammatica is moeilijk. | Грамматика трудная.
+minuut | de minuten | минута | | | De les begint over een minuut. | Урок начинается через минуту.
+lukken | v lukte lukten gelukt z | удаваться, получаться | | mislukken | Het lukt me niet. | У меня не получается.
+@g Модальные глаголы; niet hoeven te | Modale werkwoorden
+Модальный глагол стоит на втором месте, основной — **инфинитив в самом конце**: _Ik wil vandaag Nederlands leren._
+В единственном числе они особые: _ik kan, hij kan; ik mag, hij mag; ik wil, hij wil_ — без _-t_.
+_kunnen_ — уметь и мочь, _mogen_ — можно ли, разрешено, _moeten_ — надо, _willen_ — хотеть.
+**«Не нужно»** — это _niet hoeven te_, а не «niet moeten»: _Je hoeft niet te werken._ С существительным: _Je hoeft geen boek te lezen._ А _niet moeten_ значит «не следует».
+@t
+ | kunnen | willen | moeten | mogen
+ik | kan | wil | moet | mag
+jij / je | kunt / kan | wilt / wil | moet | mag
+hij, zij | kan | wil | moet | mag
+wij, jullie, zij | kunnen | willen | moeten | mogen
+@e
+Ik kan vanavond niet komen. = Я не могу прийти сегодня вечером.
+Mag ik iets vragen? = Можно спросить?
+Hij moet zondag werken. = Ему надо работать в воскресенье.
+Je hoeft niet te koken. = Тебе не нужно готовить.
+@f
+Второй глагол не меняем и ставим в конец: не «Ik wil leer Nederlands», а _Ik wil Nederlands leren._ И без _te_: не «Ik kan te komen».
+@x
+g| Hij ___ goed koken. (kunnen) | kan | hij kan, без -t.
+g| ___ ik hier staan? (mogen) | Mag | Разрешение: mag ik.
+g| Wij ___ nu naar huis. (moeten) | moeten | wij → инфинитив.
+g| Je hoeft niet ___ komen. | te | После hoeven нужно te.
+c| Je ___ niet te koken, ik heb rijst. (не нужно) | *hoeft / moet / mag | «Не нужно» — hoeft niet te.
+c| ___ ik je pen even gebruiken? (можно) | *Mag / Moet / Wil | Разрешение — mogen.
+o| Ik wil vandaag Nederlands leren. | Я хочу сегодня учить нидерландский. | Инфинитив в самом конце.
+o| Zij kan vanavond niet komen. | Она не может прийти сегодня вечером. | niet перед инфинитивом в конце.
+t| Он должен работать. | Hij moet werken. | moet + инфинитив.
+t| Тебе не нужно приходить. | Je hoeft niet te komen. | niet hoeven te.
+@z
+g| Zij ___ een brief schrijven. (willen, она) | wil | zij wil, без -t.
+c| Je ___ hier niet fietsen. (нельзя) | *mag / hoeft / wil | Запрет — mag niet.
+o| Mag ik je telefoon even zien? | Можно на минутку посмотреть твой телефон? | Инфинитив в конце.
+t| Я хочу учить нидерландский. | Ik wil Nederlands leren. | leren в самом конце.
+@d Трудный урок | София не успевает за курсом.
+Docent: Goedenavond! We beginnen met de les. = Добрый вечер! Начинаем урок.
+*Sofia: Sorry, mag ik iets vragen? = Извините, можно спросить?
+Docent: Natuurlijk, dat mag altijd. = Конечно, всегда можно.
+Sofia: Ik kan de grammatica niet leren. Het lukt niet. = Я не могу выучить грамматику. Не получается.
+*Docent: Je moet elke dag een beetje leren. = Нужно учить каждый день понемногу.
+Sofia: Hoeveel? Een uur? = Сколько? Час?
+Docent: Nee, je hoeft geen uur te leren. = Нет, целый час учить не нужно.
+Docent: Twintig minuten is genoeg. = Двадцати минут достаточно.
+*Sofia: Goed, ik wil het proberen. = Хорошо, я хочу попробовать.
+Docent: Prima. En je mag thuis fouten maken! = Отлично. И дома можно делать ошибки!
+@v
+c| Wat lukt niet? | *de grammatica leren / de les beginnen / een boek schrijven | Ik kan de grammatica niet leren.
+c| Hoeveel moet Sofia elke dag leren? | *twintig minuten / een uur / een minuut | Twintig minuten is genoeg.
+c| Wat mag Sofia thuis? | *fouten maken / slapen / koken | Je mag thuis fouten maken!
+@p
+Wat kun je goed? = Что ты хорошо умеешь? | Ik kan goed koken. = Я умею хорошо готовить.
+Wat moet je vandaag doen? = Что тебе сегодня надо сделать? | Ik moet werken en Nederlands leren. = Мне надо работать и учить нидерландский.
+Wat wil je leren? = Чему ты хочешь научиться? | Ik wil goed Nederlands leren. = Я хочу хорошо выучить нидерландский.
+Mag ik hier zitten? = Можно здесь сесть? | Ja, dat mag. = Да, можно.
+@s Напишите, что вы хотите, умеете, должны и чего вам не нужно делать на этой неделе. | Ik wil elke dag Nederlands leren. Ik kan al een beetje schrijven. Ik moet veel werken. Op zondag hoef ik niet te werken. Dan mag ik lang slapen. | Я хочу каждый день учить нидерландский. Я уже немного умею писать. Мне надо много работать. В воскресенье мне не нужно работать. Тогда можно долго спать.
+
+@dag 4 | Просьбы и команды | Verzoeken en opdrachten
+@w
+alsjeblieft | int | пожалуйста (на «ты»); вот, держи | | | Kom alsjeblieft hier. | Подойди, пожалуйста.
+alstublieft | int | пожалуйста (на «вы»); вот, прошу | | | Een koffie, alstublieft. | Кофе, пожалуйста.
+dank | de - | благодарность | voor | | Dank je wel voor je hulp! | Большое спасибо за помощь!
+geven | v gaf gaven gegeven h | давать | aan | nemen | Geef me het boek. | Дай мне книгу.
+nemen | v nam namen genomen h | брать | | geven | Neem een stoel! | Бери стул!
+zeggen | v zei zeiden gezegd h | сказать | tegen | | Zeg het nog eens. | Скажи ещё раз.
+gebruiken | v gebruikte gebruikten gebruikt h | использовать | | | Gebruik je woordenboek! | Пользуйся словарём!
+vinden | v vond vonden gevonden h | находить; считать | van | | Ik vind het leuk. | Мне это нравится.
+kloppen | v klopte klopten geklopt h | быть верным; стучать | op, aan | | Dat klopt! | Верно!
+men | pron | люди вообще, «говорят» | | | Men spreekt hier Nederlands. | Здесь говорят по-нидерландски.
+papier | het papieren | бумага | op | | Schrijf het op papier. | Напиши это на бумаге.
+woord | het woorden | слово | | | Leer elke dag een woord. | Учи каждый день слово.
+woordenboek | het woordenboeken | словарь | | | Het woordenboek is dik. | Словарь толстый.
+goedenavond | int | добрый вечер | | | Goedenavond, meneer. | Добрый вечер.
+eventjes | adv | на минуточку | | | Wacht eventjes. | Подожди минуточку.
+@g Повелительное наклонение; men; allemaal | Gebiedende wijs
+Команда — это основа глагола: _Kom! Kijk! Schrijf! Lees!_ Одинаково для одного и для многих. Нерегулярно только _zijn_: _Wees stil!_
+Вежливо, на «вы»: _Komt u binnen. Neemt u een stoel._
+Чтобы просьба звучала мягко, добавьте _even, maar, eens_ или _alsjeblieft_: _Geef me even je pen, alsjeblieft._ Ещё вежливее вопрос: _Kun je me helpen? Mag ik een pen?_
+Запрет: _Doe dat niet! Niet lachen!_
+**men** — «люди вообще», книжное слово. В разговоре говорят _je_ или _ze_: _Hier mag je niet fietsen._
+**allemaal** — «все» и стоит после подлежащего и глагола: _We leren allemaal Nederlands._
+@t
+Инфинитив | На «ты» | На «вы»
+komen | Kom! | Komt u!
+lezen | Lees! | Leest u!
+schrijven | Schrijf! | Schrijft u!
+geven | Geef! | Geeft u!
+zijn | Wees! | Weest u!
+@e
+Geef me je pen even, alsjeblieft. = Дай мне, пожалуйста, на минутку ручку.
+Schrijf je naam op het papier. = Напиши своё имя на бумаге.
+Komt u maar binnen! = Входите, пожалуйста!
+Wij komen allemaal. = Мы все придём.
+@f
+Пишут команду с _-en_ или _-t_: «Komen hier!», «Komt hier!» одному другу. Нужна просто основа: _Kom hier!_ И без вежливых слов команда звучит грубо.
+@x
+g| ___ je naam op het papier. (schrijven) | Schrijf | Основа: schrijf (v → f).
+g| ___ het woord nog eens. (lezen) | Lees | Основа: lees.
+g| ___ me even je pen. (geven) | Geef | Основа: geef.
+g| ___ een beetje geduldig! (zijn) | Wees | Особая форма: wees.
+c| Учитель говорит пожилому человеку: | *Neemt u een stoel. / Neem een stoel! / Nemen een stoel. | Вежливо: neemt u.
+c| Какая просьба самая вежливая? | *Kun je me even helpen, alsjeblieft? / Help me! / Helpen! | Вопрос с kunnen и alsjeblieft.
+c| Wij leren ___ Nederlands. (все) | *allemaal / iedereen / alles | После подлежащего и глагола — allemaal.
+c| Vrienden, ___ hier! | *kom / komt u / komen | Для одного и для многих — основа.
+o| Geef me even het woordenboek, alsjeblieft. | Дай мне на минутку словарь, пожалуйста. | Команда начинается с глагола.
+t| Скажи это ещё раз! | Zeg het nog eens! / Zeg dat nog eens! / Zeg het nog een keer! | Основа: zeg.
+@z
+g| ___ je woordenboek! (gebruiken) | Gebruik | Основа: gebruik.
+g| ___ eens! (kijken) | Kijk | Основа: kijk.
+c| Kaartje geven aan een vriend: | *Alsjeblieft! / Alstublieft! / Dank je! | Другу — alsjeblieft.
+t| Подойди сюда, пожалуйста. | Kom hier, alsjeblieft. / Kom alsjeblieft hier. / Kom even hier, alsjeblieft. | Основа: kom.
+@d Помощь с письмом | Карим просит соседа помочь.
+Karim: Goedenavond, buurman. Mag ik u iets vragen? = Добрый вечер, сосед. Можно вас спросить?
+*Buurman: Natuurlijk. Kom binnen en neem een stoel. = Конечно. Заходи и бери стул.
+Karim: Ik moet een brief schrijven. Kunt u me helpen? = Мне нужно написать письмо. Вы можете мне помочь?
+Buurman: Ja hoor. Geef me het papier eventjes. = Да, конечно. Дай мне бумагу на минуточку.
+*Karim: Alstublieft. Klopt dit woord? = Вот, пожалуйста. Это слово правильное?
+Buurman: Nee, dat klopt niet. Kijk eens in het woordenboek. = Нет, неправильное. Посмотри-ка в словаре.
+Karim: Ik vind het niet. = Я его не нахожу.
+Buurman: Gebruik mijn woordenboek maar. = Да возьми мой словарь.
+*Karim: O ja, hier is het. Dank u wel! = О да, вот оно. Большое спасибо!
+Buurman: Graag gedaan. En zeg maar ‘je’ tegen mij. = Пожалуйста. И говори мне просто «ты».
+@v
+c| Wat moet Karim schrijven? | *een brief / een boek / zijn naam | Ik moet een brief schrijven.
+c| Wat gebruikt Karim? | *het woordenboek van de buurman / zijn telefoon / een potlood | Gebruik mijn woordenboek maar.
+c| Wat wil de buurman? | *Karim mag ‘je’ zeggen. / Karim moet „u“ zeggen. / Karim moet naar huis. | Zeg maar ‘je’ tegen mij.
+@p
+Kun je me even helpen? = Можешь мне помочь на минутку? | Ja, natuurlijk. Wat is er? = Да, конечно. Что такое?
+Wat zeg je als je iets wilt vragen? = Что ты говоришь, когда хочешь о чём-то спросить? | Mag ik iets vragen, alstublieft? = Можно спросить, пожалуйста?
+Hoe vind je de les? = Как тебе урок? | Ik vind de les heel leuk. = Мне урок очень нравится.
+Gebruik je vaak een woordenboek? = Ты часто пользуешься словарём? | Ja, elke dag. = Да, каждый день.
+@s Напишите записку соседу или коллеге: 2 просьбы и благодарность. | Hoi Els! Kun je vandaag mijn poes eten geven, alsjeblieft? Neem ook even de post mee. Dank je wel! Karim | Привет, Элс! Можешь сегодня покормить мою кошку, пожалуйста? И захвати почту. Большое спасибо! Карим
+
+@dag 5 | Маленькие и длинные слова | Kleine en lange woorden
+@w
+al | adv | уже | | nog niet | Ik ken het woord al. | Я уже знаю это слово.
+dat | pron | то, это (там); что (союз) | | dit | Dat meisje is mijn zusje. | Та девочка — моя сестрёнка.
+dit | pron | это (здесь) | | dat | Dit huisje is te koop. | Этот домик продаётся.
+eindelijk | adv | наконец | | | Je bent er eindelijk! | Наконец-то ты здесь!
+er | adv | там; часть оборота «есть, имеется» | | | Er is een probleem. | Есть проблема.
+idee | het ideeën | идея | | | Dat is een goed idee! | Это хорошая идея!
+gevoel | het gevoelens | чувство | | | Ik heb een goed gevoel. | У меня хорошее чувство.
+geschiedenis | de geschiedenissen | история | | | De geschiedenis van Nederland is interessant. | История Нидерландов интересна.
+kennen | v kende kenden gekend h | знать, быть знакомым | | | Ken je dat liedje? | Ты знаешь эту песенку?
+lijken | v leek leken geleken h | казаться; быть похожим | op | | Zij lijkt op haar oma. | Она похожа на бабушку.
+namelijk | adv | дело в том, что; а именно | | | Ik kan niet komen, ik werk namelijk. | Я не могу прийти, дело в том, что я работаю.
+of | conj | или; ли | | | Koffie of thee? | Кофе или чай?
+te | prep | частица перед инфинитивом; слишком | | | Dat boekje is te duur. | Та книжечка слишком дорогая.
+twee | num | два | | | Zij heeft twee broertjes. | У неё два братика.
+vlakbij | adv | совсем рядом | | ver | Mijn school is vlakbij. | Моя школа совсем рядом.
++sterven | v stierf stierven gestorven z | умирать | aan | | Een taal kan sterven. | Язык может умереть.
++taalgevoel | het - | чувство языка | | | Hij heeft een goed taalgevoel. | У него хорошее чувство языка.
++hé | int | эй, о! | | | Hé, daar is Karim! | Эй, вон Карим!
++tjonge | int | ну и ну! | | | Tjonge, wat een dik boek! | Ну и ну, какая толстая книга!
+@g Уменьшительные, сложные слова, zo и zo'n | Verkleinwoorden en samenstellingen
+**Уменьшительные** всегда с _het_: _de hond → het hondje_. Обычно _-je_: _boekje, huisje_. После долгого гласного и _l, n, r, w_ — _-tje_: _zoontje, stoeltje, vrouwtje_. После краткого гласного и _l, m, n, r_ — _-etje_: _mannetje, belletje_. После _-m_ — _-pje_: _boompje_. Множественное — _-s_: _hondjes_.
+Их любят: _een kopje koffie_ — просто «чашка кофе», _biertje_ — «пиво».
+**Сложные слова** пишем вместе. Главное — последнее, от него и артикль: _de taal + het boek = het taalboek_; _het boek + de winkel = de boekwinkel_.
+**zo** — «так, такой»: _zo mooi_. **zo'n** = _zo een_ — «такой»: _zo'n huis_. Во множественном — _zulke huizen_.
+@t
+Слово | Уменьшительное | Перевод
+de hond | het hondje | собачка
+het huis | het huisje | домик
+de zoon | het zoontje | сынок
+de man | het mannetje | человечек
+de boom | het boompje | деревце
+@e
+Wil je een kopje koffie? = Хочешь чашку кофе?
+Dat is zo'n leuk hondje! = Это такая милая собачка!
+Het woordenboek is dik. = Словарь толстый.
+Zij is zo lief. = Она такая милая.
+@f
+Оставляют артикль _de_: «de hondje». С уменьшительными всегда _het_: _het hondje, een klein hondje_. И не пишите сложные слова раздельно: _de boekwinkel_, а не «boek winkel».
+@x
+c| ___ huisje is oud. | *Het / De | Уменьшительные → het.
+c| ___ hondje is lief. | *Het / De | de hond, но het hondje.
+g| de poes → het ___ (маленькая) | poesje | poes + je.
+g| de tafel → het ___ (маленький) | tafeltje | После l: -tje.
+g| het boek → het ___ (маленькая) | boekje | boek + je.
+c| de taal + het gevoel = | *het taalgevoel / de taalgevoel / het taal gevoel | Артикль от последнего слова, пишем вместе.
+c| Ik wil ook ___ fiets! (такой) | *zo'n / zo / zulke | Перед существительным в ед. числе: zo'n.
+c| Zij is ___ lief! (такая) | *zo / zo'n / zulk | Перед прилагательным — zo.
+o| Wil je een kopje koffie? | Хочешь чашку кофе? | Вопрос начинается с глагола.
+t| Это такая милая собачка! | Dat is zo'n lief hondje! / Het is zo'n lief hondje! / Dat is zo'n leuk hondje! / Dit is zo'n lief hondje! | zo'n + lief (het hondje, без -e).
+@z
+c| de school + de vriend = | *de schoolvriend / het schoolvriend / de school vriend | Вместе, артикль от de vriend.
+g| de man → het ___ (маленький) | mannetje | Краткая a + n: -etje, n удваивается.
+c| Hij heeft een klein ___. | *zoontje / zoonje / zonetje | zoon + tje.
+t| Это хорошая идея! | Dat is een goed idee! / Het is een goed idee! / Dit is een goed idee! | het idee → goed без -e.
+@d Маленький подарок | Лотте и София ищут подарок бабушке.
+*Lotte: Wat een leuk winkeltje! = Какой милый магазинчик!
+Sofia: Ja, en zo klein. Ik zoek een cadeautje voor mijn oma. = Да, и такой маленький. Я ищу подарочек для бабушки.
+Lotte: Kijk, zo'n mooi boekje! = Смотри, какая красивая книжечка!
+Sofia: Over de geschiedenis van Utrecht? Dat is een goed idee. = Об истории Утрехта? Хорошая идея.
+*Lotte: Of wil je dit kopje? Er staat een poesje op. = Или хочешь эту чашечку? На ней котёнок.
+Sofia: O, dat lijkt op het poesje van oma! = О, он похож на бабушкину кошечку!
+Lotte: Is het niet te duur? = Не слишком дорого?
+Sofia: Nee, het kost twee euro. = Нет, стоит два евро.
+*Lotte: Eindelijk een cadeautje! Nu een kopje koffie. = Наконец-то подарок! А теперь чашку кофе.
+Sofia: Graag! Het café is hier vlakbij. = С удовольствием! Кафе тут совсем рядом.
+@v
+c| Voor wie is het cadeautje? | *voor de oma van Sofia / voor Lotte / voor een poesje | Een cadeautje voor mijn oma.
+c| Wat koopt Sofia? | *een kopje / een boekje / een poesje | Dat lijkt op het poesje van oma! … het kost twee euro.
+c| Waar gaan ze nu naartoe? | *naar een café / naar huis / naar oma | Nu een kopje koffie. Het café is vlakbij.
+@p
+Wil je een kopje koffie of thee? = Хочешь чашку кофе или чая? | Een kopje thee, alsjeblieft. = Чашку чая, пожалуйста.
+Op wie lijk je? = На кого ты похож? | Ik lijk op mijn oma. = Я похож на бабушку.
+Is er een winkel vlakbij? = Рядом есть магазин? | Ja, er is een winkeltje op de hoek. = Да, на углу есть магазинчик.
+Hoeveel talen ken je? = Сколько языков ты знаешь? | Ik ken drie talen. = Я знаю три языка.
+@s Опишите любимый маленький магазин или кафе: 5 предложений, минимум 3 уменьшительных. | Vlak bij mijn huis is een leuk cafeetje. Er staan maar vijf tafeltjes. Ik drink er graag een kopje koffie. De eigenaar heeft een klein hondje. Het is zo'n gezellig plekje! | Рядом с моим домом есть милое кафе. Там всего пять столиков. Я люблю выпить там чашку кофе. У хозяина маленькая собачка. Это такое уютное местечко!

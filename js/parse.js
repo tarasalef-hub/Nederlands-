@@ -27,7 +27,7 @@ function adjE(a) {
   if (/(ig|lijk|en|er|el|em)$/.test(a) && a.length > 4 && !/(geel|heel|veel)$/.test(a)) return a + 'e';
   const m = a.match(/^(.*?)([aeiou])\2([^aeiou])$/);
   if (m) return m[1] + m[2] + m[3].replace('s', 'z').replace('f', 'v') + 'e';
-  if (/[^aeiou][aeiou][^aeiouw]$/.test(a)) return a + a.slice(-1) + 'e';
+  if (/[^aeiou][aeiou][^aeiouwj]$/.test(a)) return a + a.slice(-1) + 'e';
   if (/[aeiou]{2}s$|ijs$/.test(a)) return a.slice(0, -1) + 'ze';
   if (/ief$/.test(a)) return a.slice(0, -1) + 've';
   return a + 'e';

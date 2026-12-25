@@ -1,0 +1,370 @@
+@les 2 | Вечер дома | Een avond thuis | 29
+@dag 1 | Вопросы | Vragen stellen
+@w
+wie | pron | кто | | | Wie is dat? | Кто это?
+wat | pron | что | | | Wat drink je? | Что ты пьёшь?
+waar | adv | где | | | Waar woon je? | Где ты живёшь?
+waarom | adv | почему | | | Waarom blijf je thuis? | Почему ты остаёшься дома?
+hoe | adv | как | | | Hoe heet je broer? | Как зовут твоего брата?
+ja | int | да | | nee | Ja, ik kom. | Да, я приду.
+nee | int | нет | | ja | Nee, hij is thuis. | Нет, он дома.
+dag | de dagen | день; здравствуйте, до свидания | | | Dag, ik ga naar huis. | До свидания, я иду домой.
+café | het cafés | кафе, бар | | | Wij gaan naar het café. | Мы идём в кафе.
+collega | de collega's | коллега | | | Mijn collega heet Karim. | Моего коллегу зовут Карим.
+drinken | v dronk dronken gedronken h | пить | | | Zij drinkt wijn. | Она пьёт вино.
+bier | het - | пиво | | | Hij drinkt graag bier. | Он любит пиво.
+wijn | de wijnen | вино | | | De wijn is lekker. | Вино вкусное.
+met | prep | с (кем, чем) | | zonder | Ik woon met mijn zus. | Я живу с сестрой.
+@g Вопросительные слова; вопрос без вопросительного слова | Vraagwoorden en ja/nee-vragen
+**Вопрос со словом:** вопросительное слово — глагол — подлежащее: _Waar woon je?_
+**Вопрос «да или нет»:** глагол выходит на первое место: _Woon je hier?_ Русское «ли» не переводится.
+Если глагол стоит перед _je_ или _jij_, он теряет окончание _-t_: _jij woont_, но _woon jij?_ С _u, hij, zij_ буква _t_ остаётся: _Woont hij hier?_
+Никаких дополнительных слов, как английское «do», не нужно: _Drink je bier?_
+@t
+Слово | Перевод | Пример
+wie | кто | Wie is dat?
+wat | что | Wat doe je?
+waar | где | Waar woont hij?
+waarom | почему | Waarom werk je thuis?
+hoe | как | Hoe heet u?
+@e
+Hoe heet je collega? = Как зовут твоего коллегу?
+Waarom drinkt hij geen wijn? = Почему он не пьёт вино?
+Kom je ook? = Ты тоже придёшь?
+Heeft zij een hond? = У неё есть собака?
+@f
+По-русски вопрос можно задать интонацией: «Ты живёшь здесь?». По-нидерландски глагол надо вынести вперёд: _Woon je hier?_, а не «Je woont hier?».
+@x
+c| ___ woon je? – In Utrecht. | *Waar / Wie / Wat | Ответ — место, значит waar.
+c| ___ is dat? – Dat is mijn collega. | *Wie / Waar / Hoe | Спрашиваем о человеке: wie.
+c| ___ heet je zus? – Anna. | *Hoe / Wat / Wie | «Как зовут» — Hoe heet…
+c| ___ blijf je thuis? – Want ik werk. | *Waarom / Waar / Wie | Ответ — причина, значит waarom.
+g| ___ jij hier? (wonen) | Woon | Перед jij глагол без -t: woon jij.
+g| ___ hij bier? (drinken) | Drinkt | С hij буква t остаётся: drinkt hij.
+q| Ik woon in het centrum. (спросите «где», на «ты») | Waar woon je? | Вопросительное слово — глагол — подлежащее.
+q| Ja, ik heb een broer. (спросите на «ты») | Heb je een broer? | Глагол на первом месте, heb без t.
+o| Waarom werk je vandaag thuis? | Почему ты сегодня работаешь дома? | После вопросительного слова сразу глагол.
+t| Что ты пьёшь? | Wat drink je? | Перед je глагол без -t.
+@z
+q| Zij heet Anna. (спросите «как», о ней) | Hoe heet ze? | Hoe + heet + подлежащее.
+g| Waar ___ je zus? (werken) | werkt | Здесь подлежащее je zus (она), поэтому werkt.
+g| Wat ___ je? (doen) | doe | Перед je без -t: doe je.
+o| Gaat zij ook naar het café? | Она тоже идёт в кафе? | Вопрос без слова начинается с глагола.
+@d В кафе после работы | Карим встречает новую коллегу Лотте.
+*Karim: Dag! Wie ben jij? = Привет! Кто ты?
+Lotte: Ik ben Lotte. En hoe heet jij? = Я Лотте. А как тебя зовут?
+Karim: Karim. Ben je een collega van Els? = Карим. Ты коллега Элс?
+Lotte: Ja, wij werken samen. Wat doe jij? = Да, мы работаем вместе. А ты чем занимаешься?
+*Karim: Ik werk in een boekwinkel. Wat drink je? = Я работаю в книжном. Что будешь пить?
+Lotte: Een wijntje, lekker. En jij? = Бокал вина, с удовольствием. А ты?
+Karim: Ik neem een pilsje. Waar woon je, Lotte? = Я возьму пиво. Где ты живёшь, Лотте?
+Lotte: Hier op de hoek. En jij? = Здесь, на углу. А ты?
+*Karim: Ik woon met mijn broer in het centrum. = Я живу с братом в центре.
+@v
+c| Met wie werkt Lotte? | *met Els / met Karim / met haar broer | Wij werken samen (Lotte en Els).
+c| Wat drinkt Karim? | *een pilsje / wijn / jenever | Ik neem een pilsje.
+c| Waar werkt Karim? | *in een boekwinkel / in een café / op de universiteit | Ik werk in een boekwinkel.
+@p
+Wat drink je graag? = Что ты любишь пить? | Ik drink graag koffie. = Я люблю кофе.
+Met wie woon je? = С кем ты живёшь? | Ik woon met mijn man. = Я живу с мужем.
+Waarom ben je in Nederland? = Почему ты в Нидерландах? | Ik werk hier. = Я здесь работаю.
+Hoe heten je collega's? = Как зовут твоих коллег? | Ze heten Els en Karim. = Их зовут Элс и Карим.
+@s Вы познакомились с человеком. Напишите 5 вопросов к нему. | Hoe heet je? Waar woon je? Wat doe je? Heb je een broer of een zus? Drink je graag wijn? | Как тебя зовут? Где ты живёшь? Чем занимаешься? У тебя есть брат или сестра? Ты любишь вино?
+
+@dag 2 | Планы на вечер | Plannen voor vanavond
+@w
+vandaag | adv | сегодня | | | Vandaag werk ik thuis. | Сегодня я работаю дома.
+vanavond | adv | сегодня вечером | | | Vanavond kook ik. | Сегодня вечером готовлю я.
+nu | adv | сейчас | | straks | Nu eten we. | Сейчас мы едим.
+straks | adv | скоро, попозже | | nu | Straks komt Els. | Скоро придёт Элс.
+dan | adv | тогда, потом | | | Dan gaan we naar huis. | Тогда мы пойдём домой.
+daarna | adv | после этого | | | Daarna lees ik een boek. | После этого я читаю книгу.
+daarom | adv | поэтому | | | Daarom blijf ik thuis. | Поэтому я остаюсь дома.
+misschien | adv | может быть | | | Misschien komt hij ook. | Может быть, он тоже придёт.
+helaas | adv | к сожалению | | gelukkig | Helaas werk ik vanavond. | К сожалению, сегодня вечером я работаю.
+zondag | de zondagen | воскресенье | op | | Op zondag eten we samen. | В воскресенье мы едим вместе.
+regen | de - | дождь | | | Hij fietst in de regen. | Он едет на велосипеде под дождём.
+regenen | v regende regenden geregend h | идти (о дожде) | | | Het regent vandaag. | Сегодня идёт дождь.
+zon | de zonnen | солнце | | | De zon is heerlijk. | Солнце чудесное.
+schijnen | v scheen schenen geschenen h | светить | | | De zon schijnt. | Светит солнце.
+wandelen | v wandelde wandelden gewandeld hz | гулять пешком | | | Wij wandelen graag. | Мы любим гулять.
+@g Инверсия | Inversie
+Глагол всегда второй. Если предложение начинается не с подлежащего, а со времени, места или другого слова, подлежащее уходит **за глагол**: _Vandaag werk ik thuis._
+Сравните: _Ik werk vandaag thuis. — Vandaag werk ik thuis._ Оба варианта верны, смысл один.
+Инверсия бывает после _vandaag, nu, dan, daarna, daarom, misschien, helaas, hier, daar_ и так далее. После _en, maar, want, of_ инверсии нет.
+Перед _je/jij_ глагол теряет _-t_: _Je werkt vandaag. — Vandaag werk je._ С остальными лицами форма та же: _Vandaag werkt hij._
+@t
+1 | 2 (глагол) | 3 (подлежащее) | остальное
+Vandaag | werk | ik | thuis
+Straks | komt | Els | ook
+Daarom | blijf | je | hier
+Op zondag | wandelen | we | graag
+@e
+Vanavond kijken we een film. = Сегодня вечером мы смотрим фильм.
+Het regent, daarom blijf ik thuis. = Идёт дождь, поэтому я остаюсь дома.
+Misschien gaat zij ook. = Может быть, она тоже пойдёт.
+Dan drink je een wijntje. = Тогда ты выпьешь бокал вина.
+@f
+По-русски говорим «Сегодня я работаю», и хочется сказать «Vandaag ik werk». Это самая частая ошибка. Правильно: _Vandaag werk ik._
+@x
+o| Vandaag werk ik thuis. | Сегодня я работаю дома. | Время — глагол — подлежащее.
+o| Straks komt mijn zus. | Скоро придёт моя сестра. | После straks сразу глагол.
+o| Daarom blijven we vanavond thuis. | Поэтому мы сегодня вечером остаёмся дома. | После daarom инверсия.
+c| Vandaag ___ thuis. | *werk ik / ik werk | Глагол на втором месте.
+c| Ik blijf thuis, want ___ veel. | *ik werk / werk ik | После want инверсии нет.
+g| Vanavond ___ je. (koken) | kook | Перед je глагол без -t.
+g| Misschien ___ hij ook. (komen) | komt | С hij буква t остаётся.
+m| Начните со слова _Vandaag_: _Het regent vandaag._ | Vandaag regent het. | Глагол второй, подлежащее het за ним.
+m| Начните с _Op zondag_: _Wij wandelen op zondag._ | Op zondag wandelen wij. / Op zondag wandelen we. | Op zondag — это одно «место», дальше глагол.
+t| Сейчас мы едим. | Nu eten we. / We eten nu. | nu + глагол + подлежащее.
+@z
+c| Helaas ___ geen fiets. | *heeft hij / hij heeft | После helaas инверсия.
+g| Daarna ___ je naar huis. (gaan) | ga | Перед je без -t: ga je.
+o| Nu schijnt de zon weer. | Сейчас снова светит солнце. | Nu — глагол — подлежащее.
+t| Поэтому я остаюсь дома. | Daarom blijf ik thuis. | После daarom сразу глагол.
+@d Дождь и планы | Элс и Даан решают, что делать в воскресенье.
+*Els: Het regent. Wat doen we vandaag? = Идёт дождь. Что будем делать сегодня?
+Daan: Vandaag blijf ik thuis. = Сегодня я остаюсь дома.
+Els: Heel de dag? Dan lees je zeker? = Весь день? Тогда ты, наверное, читаешь?
+Daan: Ja, nu lees ik en straks kook ik. = Да, сейчас я читаю, а потом готовлю.
+*Els: En vanavond? Misschien komt Karim ook. = А вечером? Может быть, придёт и Карим.
+Daan: Leuk! Dan eten we samen. = Здорово! Тогда поедим вместе.
+Els: En daarna kijken we een film. = А после этого посмотрим фильм.
+*Daan: Kijk, nu schijnt de zon! = Смотри, сейчас светит солнце!
+Els: Dan gaan we eerst wandelen. Kom! = Тогда сначала пойдём гулять. Пошли!
+@v
+c| Wat doet Daan nu? | *Hij leest. / Hij kookt. / Hij wandelt. | Nu lees ik.
+c| Wie komt vanavond misschien? | *Karim / Anna / Lotte | Misschien komt Karim ook.
+c| Wat doen ze eerst als de zon schijnt? | *Ze gaan wandelen. / Ze kijken een film. / Ze eten samen. | Dan gaan we eerst wandelen.
+@p
+Wat doe je vanavond? = Что ты делаешь сегодня вечером? | Vanavond kook ik en daarna lees ik. = Сегодня вечером я готовлю, а потом читаю.
+Wat doe je op zondag? = Что ты делаешь в воскресенье? | Op zondag wandel ik met mijn hond. = В воскресенье я гуляю с собакой.
+Regent het vandaag? = Сегодня идёт дождь? | Nee, vandaag schijnt de zon. = Нет, сегодня светит солнце.
+Wat doe je nu? = Что ты делаешь сейчас? | Nu leer ik Nederlands. = Сейчас я учу нидерландский.
+@s Напишите план на сегодня: 5 предложений. Начинайте с nu, straks, vanavond, daarna, misschien. | Nu leer ik Nederlands. Straks ga ik naar de winkel. Vanavond kook ik voor mijn vrouw. Daarna kijken we televisie. Misschien wandelen we ook. | Сейчас я учу нидерландский. Потом пойду в магазин. Вечером готовлю для жены. После этого мы смотрим телевизор. Может быть, ещё погуляем.
+
+@dag 3 | Меня, тебя, его | Mij, jou, hem
+@w
+me | pron | меня, мне (без ударения) | | | Hoor je me? | Ты меня слышишь?
+mij | pron | меня, мне (с ударением) | | | Dat boek is van mij. | Эта книга моя.
+jou | pron | тебя, тебе (с ударением); je — без ударения | | | Ik denk aan jou. | Я думаю о тебе.
+hem | pron | его, ему | | | Ik zie hem vaak. | Я часто его вижу.
+haar | pron | её, ей; её (чья) | | | Ken je haar? | Ты её знаешь?
+ons | pron | нас, нам; наш | | | Hij helpt ons. | Он нам помогает.
+hen | pron | их, им (о людях, с ударением) | | | Wij wonen bij hen. | Мы живём у них.
+hun | pron | им; их (чей) | | | Ik geef hun een boek. | Я даю им книгу.
+zien | v zag zagen gezien h | видеть | | | Zie je de tram? | Ты видишь трамвай?
+horen | v hoorde hoorden gehoord h | слышать | | | Ik hoor de hond. | Я слышу собаку.
+geloven | v geloofde geloofden geloofd h | верить | in | | Ik geloof hem niet. | Я ему не верю.
+denken | v dacht dachten gedacht h | думать | aan | | Hij denkt aan haar. | Он думает о ней.
+telefoon | de telefoons | телефон | | | Waar is mijn telefoon? | Где мой телефон?
+voor | prep | для; перед | | | Dit is voor jou. | Это для тебя.
+cadeau | het cadeaus | подарок | voor | | Ik heb een cadeau voor je. | У меня для тебя подарок.
+@g Местоимения-дополнения | Voorwerpsvormen
+_Ik, jij, hij_ отвечают на вопрос «кто». Для «кого, кому, о ком» нужны другие формы: _Ik zie hem_ — «я вижу его». После предлога тоже они: _voor mij, met haar, van ons_.
+Краткие формы _me, je, ze_ — когда нет ударения. Полные _mij, jou, hen_ — когда выделяем: _Niet voor hem, maar voor jou!_
+О нескольких людях чаще всего говорят _ze_: _Ik zie ze._ _Hen_ и _hun_ встречаются в письме.
+О предмете с _de_ говорят _hem_, с _het_ — _het_: _Zie je de tram? Ja, ik zie hem._ _Zie je het huis? Ja, ik zie het._
+@t
+Кто? | Кого? Кому? | Пример
+ik | me / mij | Hij ziet me.
+jij / je | je / jou | Ik hoor je.
+u | u | Ik bel u.
+hij | hem | Ik zie hem.
+zij / ze | haar | Ik help haar.
+wij / we | ons | Zij ziet ons.
+jullie | jullie | Ik hoor jullie.
+zij / ze (они) | ze / hen / hun | Ik ken ze.
+@e
+Ik zie je straks. = Увидимся позже.
+Het cadeau is voor haar. = Подарок для неё.
+Hij woont met ons. = Он живёт с нами.
+Hoor je hem ook? = Ты его тоже слышишь?
+@f
+«У меня» после предлогов и «мне» — это не _ik_: нельзя «voor ik». Правильно: _voor mij, met mij, van mij_.
+@x
+g| Ik zie ___. (hij) | hem | «Его» — hem.
+g| Hij denkt aan ___. (zij, она) | haar | После предлога: haar.
+g| Het cadeau is voor ___. (ik) | mij / me | После предлога не ik, а mij.
+g| Zij hoort ___. (wij) | ons | «Нас» — ons.
+c| Zie je de tram? – Ja, ik zie ___. | *hem / het / hij | de tram → hem.
+c| Zie je het huis? – Ja, ik zie ___. | *het / hem / haar | het huis → het.
+c| Ik geloof ___ niet. (тебя) | *je / jij / jouw | «Тебе» — je или jou.
+o| Ik heb een cadeau voor jou. | У меня для тебя подарок. | voor + jou.
+t| Я его слышу. | Ik hoor hem. | «Его» — hem.
+t| Он живёт с нами. | Hij woont met ons. / Hij woont bij ons. / Hij woont met ons samen. | После предлога — ons.
+@z
+g| Ik ken ___ goed. (jullie) | jullie | Форма jullie не меняется.
+c| Dit boek is van ___. | *mij / ik / mijn | После van — mij.
+c| Els en Daan? Ik zie ___ vaak. | *ze / zij / hij | О людях во мн. числе: ze.
+t| Она думает о нём. | Ze denkt aan hem. | denken aan + hem.
+@d Чей это телефон? | В гостях звонит телефон.
+*Lotte: Hoor je dat? Is dat jouw telefoon? = Слышишь? Это твой телефон?
+Daan: Nee, die is niet van mij. = Нет, не мой.
+Lotte: Misschien is hij van Karim. Zie je hem? = Может, Карима. Ты его видишь?
+Daan: Ja, hij is daar met Els. Hij ziet ons niet. = Да, он там с Элс. Он нас не видит.
+Lotte: Karim! We hebben je telefoon! = Карим! У нас твой телефон!
+*Karim: Dank je! Mijn zus belt me vaak. = Спасибо! Мне часто звонит сестра.
+Lotte: Is ze ook hier in Nederland? = Она тоже здесь, в Нидерландах?
+Karim: Nee, maar ik denk veel aan haar. = Нет, но я много о ней думаю.
+*Karim: Straks heb ik een cadeau voor haar. = Скоро у меня будет для неё подарок.
+Lotte: Wat lief van je! = Как мило с твоей стороны!
+@v
+c| Van wie is de telefoon? | *van Karim / van Daan / van Lotte | We hebben je telefoon! (Карима)
+c| Wie belt Karim vaak? | *zijn zus / Els / zijn broer | Mijn zus belt me vaak.
+c| Voor wie is het cadeau? | *voor de zus van Karim / voor Lotte / voor Els | …een cadeau voor haar.
+@p
+Aan wie denk je vaak? = О ком ты часто думаешь? | Ik denk vaak aan mijn zus. = Я часто думаю о сестре.
+Zie je je collega's vaak? = Ты часто видишь коллег? | Ja, ik zie ze op het werk. = Да, я вижу их на работе.
+Is die telefoon van jou? = Это твой телефон? | Ja, hij is van mij. = Да, он мой.
+Voor wie kook je? = Для кого ты готовишь? | Ik kook voor hem en voor haar. = Я готовлю для него и для неё.
+@s Напишите 4–5 предложений о близком человеке. Не повторяйте имя: используйте hem, haar, met hem, voor haar. | Mijn broer heet Pavel. Ik zie hem vaak. Op zondag eet ik met hem. Ik heb een cadeau voor hem. Ik denk veel aan hem. | Моего брата зовут Павел. Я часто его вижу. В воскресенье я ем вместе с ним. У меня для него подарок. Я много о нём думаю.
+
+@dag 4 | Нет и не | Geen en niet
+@w
+geen | pron | никакой, ни одного; не (перед сущ.) | | | Ik heb geen auto. | У меня нет машины.
+niet | adv | не | | wel | Ik drink niet. | Я не пью.
+goed | adj | хороший; хорошо | | slecht | Het boek is goed. | Книга хорошая.
+kast | de kasten | шкаф | | | De kast is oud. | Шкаф старый.
+bed | het bedden | кровать | in | | Het bed is klein. | Кровать маленькая.
+tafel | de tafels | стол | aan, op | | Het boek is op de tafel. | Книга на столе.
+staan | v stond stonden gestaan h | стоять | | | De kast staat hier. | Шкаф стоит здесь.
+aan | prep | у, к, на (сбоку) | | | Wij zitten aan de tafel. | Мы сидим за столом.
+af | adv | готово, закончено; прочь | | | Het huis is af. | Дом готов.
+afwas | de - | мытьё посуды | | | Ik doe de afwas. | Я мою посуду.
+bij | prep | у, около | | | Zij woont bij de gracht. | Она живёт у канала.
+rijst | de - | рис | | | Wij eten vaak rijst. | Мы часто едим рис.
+vis | de vissen | рыба | | | Ik eet graag vis. | Я люблю рыбу.
+zonder | prep | без | | met | Koffie zonder melk. | Кофе без молока.
+@g geen и niet | Ontkenning
+**geen** ставим вместо _een_ или там, где артикля нет: _Ik heb een auto → Ik heb geen auto. Ik drink bier → Ik drink geen bier._
+**niet** — во всех остальных случаях: действие, прилагательное, слово с _de, het, mijn_, имя.
+**Место niet.** Обычно ближе к концу: _Ik zie hem niet. Ik lees het boek niet._ Но _niet_ стоит **перед** прилагательным, наречием и предлогом: _niet mooi, niet vaak, niet in Utrecht_.
+**wel** — противоположность _niet_: _Hij kookt niet, maar ik wel._
+**jawel** — «да» в ответ на вопрос с отрицанием: _Heb je geen fiets? — Jawel!_
+@t
+Утверждение | Отрицание | Почему
+Ik heb een fiets. | Ik heb geen fiets. | было een
+Hij drinkt wijn. | Hij drinkt geen wijn. | нет артикля
+De vis is lekker. | De vis is niet lekker. | прилагательное
+Ik zie de tram. | Ik zie de tram niet. | артикль de
+Zij woont in Utrecht. | Zij woont niet in Utrecht. | предлог
+@e
+Ik heb geen tafel. = У меня нет стола.
+Hij werkt vandaag niet. = Он сегодня не работает.
+Zij eet geen vis, maar ik wel. = Она не ест рыбу, а я ем.
+Kom je niet? – Jawel! = Ты не придёшь? – Приду!
+@f
+Не ставьте _niet_ перед глаголом, как русское «не»: «Ik niet werk». Правильно: _Ik werk niet._ И не говорите «niet een»: _Ik heb geen hond._
+@x
+c| Ik heb ___ auto. | *geen / niet | Было бы een auto → geen.
+c| De vis is ___ lekker. | *niet / geen | Перед прилагательным — niet.
+c| Hij drinkt ___ bier. | *geen / niet | bier без артикля → geen.
+c| Ik zie de tram ___. | *niet / geen | Слово с артиклем de → niet.
+n| Ik heb een kast. | Ik heb geen kast. | een → geen.
+n| Zij werkt vandaag. | Zij werkt vandaag niet. / Zij werkt niet vandaag. | Отрицаем действие, niet в конце.
+n| Wij wonen in Utrecht. | Wij wonen niet in Utrecht. | niet перед предлогом.
+n| Ik eet vis. | Ik eet geen vis. | Нет артикля → geen.
+c| Heb je geen fiets? – ___, ik heb een fiets! | *Jawel / Nee / Niet | Возражаем на отрицание: jawel.
+t| Я не пью вино. | Ik drink geen wijn. | wijn без артикля → geen.
+@z
+n| Het bed is goed. | Het bed is niet goed. | Перед прилагательным niet.
+n| Hij heeft een hond. | Hij heeft geen hond. | een → geen.
+o| Ik doe de afwas vandaag niet. | Я сегодня не мою посуду. | niet в конце.
+t| Он её не видит. | Hij ziet haar niet. | niet после дополнения.
+@d Пустая кухня | Карим пришёл помочь Софии в новой квартире.
+Karim: Waar is de tafel? = Где стол?
+*Sofia: Ik heb nog geen tafel. = У меня ещё нет стола.
+Karim: Geen tafel? En die kast? = Нет стола? А этот шкаф?
+Sofia: De kast is niet van mij. = Шкаф не мой.
+*Karim: Eten we vandaag niet? = Мы сегодня не едим?
+Sofia: Jawel! Er is rijst met vis. = Едим! Есть рис с рыбой.
+Karim: Lekker, maar ik eet geen vis. = Вкусно, но я не ем рыбу.
+*Sofia: Dan eet je rijst zonder vis. = Тогда ешь рис без рыбы.
+Karim: Goed. En ik doe de afwas niet! = Хорошо. И посуду я не мою!
+Sofia: Jij niet? Ik ook niet! = Ты нет? И я нет!
+@v
+c| Heeft Sofia een tafel? | *Nee, nog niet. / Ja, een oude tafel. / Ja, van Karim. | Ik heb nog geen tafel.
+c| Wat eet Karim niet? | *vis / rijst / alles | Ik eet geen vis.
+c| Wie doet graag de afwas? | *niemand / Karim / Sofia | Jij niet? Ik ook niet!
+@p
+Wat eet je niet? = Чего ты не ешь? | Ik eet geen vis. = Я не ем рыбу.
+Heb je geen auto? = У тебя нет машины? | Jawel, ik heb een kleine auto. = Есть, у меня маленькая машина.
+Drink je bier? = Ты пьёшь пиво? | Nee, ik drink geen bier, maar wel wijn. = Нет, пиво не пью, а вино пью.
+Werk je op zondag? = Ты работаешь по воскресеньям? | Nee, op zondag werk ik niet. = Нет, в воскресенье я не работаю.
+@s Напишите 5 предложений: чего у вас нет, чего вы не едите и не делаете. Используйте geen и niet, один раз maar … wel. | Ik heb geen auto. Ik eet geen vis. Ik woon niet in het centrum. Ik werk niet op zondag. Ik drink geen bier, maar wijn wel. | У меня нет машины. Я не ем рыбу. Я живу не в центре. Я не работаю в воскресенье. Я не пью пиво, а вино пью.
+
+@dag 5 | Приглашение и отказ | Uitnodigen en afslaan
+@w
+even | adv | на минутку; смягчает просьбу | | | Kom je even? | Подойдёшь на минутку?
+toch | adv | всё-таки; ведь, правда же? | | | Je komt toch? | Ты ведь придёшь?
+weer | adv | снова, опять | | | Het regent weer. | Опять идёт дождь.
+nou | int | ну; сейчас (разг.) | | | Nou, dat is leuk! | Ну, это здорово!
+prima | adj prima | отлично | | | Dat is prima. | Это отлично.
+doei | int | пока! | | hallo | Doei, tot straks! | Пока, до скорого!
+tot | prep | до | | | Tot vanavond! | До вечера!
+film | de films | фильм | | | De film is heel goed. | Фильм очень хороший.
+borrel | de borrels | встреча за напитками; рюмка | | | Vanavond is de borrel. | Сегодня вечером посиделки.
+jenever | de jenevers | женевер, нидерландская можжевеловая водка | | | De jenever is van Jan. | Женевер принёс Ян.
+verrassing | de verrassingen | сюрприз | voor | | Het is een verrassing. | Это сюрприз.
+zelfs | adv | даже | | | Zelfs mijn broer kookt. | Даже мой брат готовит.
+@g Частицы maar, even, eens, toch, nog, weer | Partikels
+Эти короткие слова меняют тон, без них нидерландский звучит резко.
+**even** — «на минутку», просьба становится мягче: _Kom je even?_
+**maar** в команде — разрешение: _Kom maar!_ — «да заходи!»
+**eens** — «-ка»: _Kijk eens!_ — «посмотри-ка!»
+**toch** — «ведь, всё-таки»: _Je komt toch?_ — «ты ведь придёшь?»
+**nog** — «ещё»: _Hij is nog thuis._ **weer** — «снова»: _Zij is weer thuis._
+Отказываем вежливо: _Nee, helaas. Vanavond kan ik niet. Misschien zondag?_
+@t
+Частица | Смысл | Пример
+even | на минутку | Wacht even!
+maar | разрешаю | Ga maar!
+eens | -ка | Kom eens!
+toch | ведь | Dat is toch leuk?
+nog | ещё | Ik werk nog.
+weer | снова | Het regent weer.
+@e
+Kom je vanavond ook? – Ja, leuk! = Придёшь сегодня вечером? – Да, здорово!
+Wacht even, ik kom! = Подожди минутку, я иду!
+Kijk eens, een verrassing! = Посмотри-ка, сюрприз!
+Hij blijft toch thuis. = Он всё-таки остаётся дома.
+@f
+Путают _nog_ и _weer_. _Nog een pilsje_ — «ещё одно пиво», _weer een pilsje_ — «опять пиво». Действие продолжается — _nog_, повторяется — _weer_.
+@x
+c| Hij is ___ thuis. (ещё, не ушёл) | *nog / weer / even | Продолжается → nog.
+c| Het regent ___! (опять) | *weer / nog / maar | Повторяется → weer.
+c| Je komt ___? (ведь) | *toch / eens / weer | «ведь, правда?» — toch.
+c| Wacht ___, ik kom! (минутку) | *even / toch / nog | «на минутку» — even.
+c| Mag ik hier staan? – Ja, sta ___! | *maar / nog / niet | Разрешение — maar.
+c| Как вежливо отказаться? | *Nee, helaas, vanavond werk ik. / Nee. / Ik niet. | Добавьте helaas и причину.
+g| Kijk ___, een cadeau! («-ка») | eens | Kijk eens — «посмотри-ка».
+g| ___ vanavond! (до) | Tot | Прощание: tot + время.
+o| Kom je vanavond ook naar de borrel? | Ты придёшь сегодня вечером на посиделки? | Вопрос начинается с глагола.
+t| К сожалению, сегодня вечером я работаю. | Helaas werk ik vanavond. / Vanavond werk ik helaas. / Ik werk vanavond helaas. | После helaas инверсия.
+@z
+c| Nog een pilsje? – Nee, dank je. Что предлагают? | *ещё одно пиво / опять то же пиво / без пива | nog een — «ещё один».
+g| Hij is ___ laat! (опять) | weer | weer — «опять».
+c| ___ mijn hond kijkt televisie! (даже) | *Zelfs / Zonder / Toch | «даже» — zelfs.
+t| Пока, до скорого! | Doei, tot straks! | tot straks — «до скорого».
+@d Кино или посиделки? | Лотте приглашает Даана в кино.
+*Lotte: Hé Daan, ga je vanavond mee naar de film? = Эй, Даан, пойдёшь сегодня вечером в кино?
+Daan: Leuk, maar vanavond is de borrel van Karim. = Здорово, но сегодня посиделки у Карима.
+Lotte: O ja, dat is waar. Jij komt toch? = Ах да, точно. Ты ведь придёшь?
+*Daan: Ja, en jij komt toch ook? = Да, и ты ведь тоже придёшь?
+Lotte: Helaas, ik werk nog. Misschien daarna. = Увы, я ещё работаю. Может быть, потом.
+Daan: Kom maar even! Het is een verrassing. = Да заходи на минутку! Это сюрприз.
+Lotte: Een verrassing? Vertel eens! = Сюрприз? Расскажи-ка!
+Daan: Nee, dan is het geen verrassing. = Нет, тогда это не сюрприз.
+*Lotte: Nou, prima. Tot vanavond! = Ну ладно, отлично. До вечера!
+Daan: Doei! En zondag gaan we naar de film. = Пока! А в воскресенье пойдём в кино.
+@v
+c| Waarom gaat Daan vanavond niet naar de film? | *Karim heeft een borrel. / Hij werkt nog. / Hij is ziek. | Vanavond is de borrel van Karim.
+c| Wat doet Lotte nog? | *Ze werkt. / Ze kookt. / Ze slaapt. | Ik werk nog.
+c| Wanneer gaan ze naar de film? | *zondag / vanavond / vandaag | Zondag gaan we naar de film.
+@p
+Ga je vanavond mee naar de film? = Пойдёшь сегодня в кино? | Ja, leuk! Tot vanavond! = Да, здорово! До вечера!
+Kom je zondag bij ons eten? = Придёшь к нам в воскресенье поесть? | Helaas, zondag werk ik. = К сожалению, в воскресенье я работаю.
+Drink je nog iets? = Выпьешь ещё что-нибудь? | Nee, dank je. Ik ga naar huis. = Нет, спасибо. Я иду домой.
+Je komt toch ook? = Ты ведь тоже придёшь? | Ja, natuurlijk kom ik! = Да, конечно, приду!
+@s Напишите короткое сообщение другу: пригласите в кино или на ужин. Потом напишите вежливый отказ. | Hoi Daan! Ga je zondag mee naar de film? Daarna eten we iets. Je komt toch? – Hoi Lotte! Leuk, maar zondag werk ik helaas. Misschien vanavond? Doei! | Привет, Даан! Пойдёшь в воскресенье в кино? Потом что-нибудь поедим. Ты ведь придёшь? – Привет, Лотте! Здорово, но в воскресенье я, к сожалению, работаю. Может, сегодня вечером? Пока!

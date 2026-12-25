@@ -34,7 +34,7 @@ for(const L of all){ if(only.length&&!only.includes(L.n))continue;
    if(t.k==='g'&&!/___/.test(t.q))E('gap? '+t.q);if(!'gctonqm'.includes(t.k))E('kind '+t.k);}
  }}
 P('UNKNOWN:',Object.entries(unk).map(([k,v])=>k+(sp.correct(k)?'':'(!spell)')+'@'+v[0]).join(', '));
-const env={...process.env};delete env.JAVA_TOOL_OPTIONS;const J=(m,f)=>execFileSync('java',['-cp',`${S}/lt/lib/*:${S}/lt`,'LT',m,f],{env,maxBuffer:1e8,stdio:['ignore','pipe','ignore']}).toString();
+const env={...process.env};delete env.JAVA_TOOL_OPTIONS;const J=(m,f)=>execFileSync('java',['-Dfile.encoding=UTF-8','-Dsun.stdout.encoding=UTF-8','-Dstdout.encoding=UTF-8','-cp',`${S}/lt/lib/*:${S}/lt`,'LT',m,f],{env,maxBuffer:1e8,stdio:['ignore','pipe','ignore']}).toString();
 fs.writeFileSync(S+'/s.txt',sent.map(x=>x[1]).join('\n')+'\n');
 const tg=[...nouns.flatMap(n=>[n.nl,n.pl||n.nl]),...verbs.flatMap(v=>[v.past[0],v.past[1],v.part,v.pres[0],v.pres[1]].map((x,i)=>v.sep&&i!==2?x:x))];fs.writeFileSync(S+'/w.txt',tg.join('\n')+'\n');
 const tag={};J('tag',S+'/w.txt').split('\n').forEach(l=>{const[a,b]=l.split('\t');if(a)tag[a]=b||''});

@@ -1,0 +1,370 @@
+@les 5 | События в прошлом | Over vroeger | 73
+@dag 1 | Вчера на море | Gisteren aan zee
+@w
+gisteren | adv | вчера | | morgen | Gisteren werkte ik thuis. | Вчера я работал дома.
+vroeger | adv | раньше, в прошлом | | nu | Vroeger woonde ik in Kyiv. | Раньше я жил в Киеве.
+vroeg | adj | ранний; рано | | laat | Wij gaan vroeg naar bed. | Мы рано ложимся спать.
+altijd | adv | всегда | | nooit | Hij fietste altijd naar school. | Он всегда ездил в школу на велосипеде.
+wachten | v wachtte wachtten gewacht h | ждать | op | | Ik wachtte op de tram. | Я ждал трамвай.
+huren | v huurde huurden gehuurd h | снимать, брать напрокат | | verhuren | Wij huurden twee fietsen. | Мы взяли напрокат два велосипеда.
+leggen | v legde legden gelegd h | класть | op | | Zij legde het boek op tafel. | Она положила книгу на стол.
+waaien | v waaide waaiden gewaaid h | дуть (о ветре) | | | Het waaide hard. | Дул сильный ветер.
+station | het stations | вокзал, станция | op | | Het station is vlakbij. | Вокзал совсем рядом.
+trein | de treinen | поезд | met | | De trein is laat. | Поезд опаздывает.
+strand | het stranden | пляж | op, naar | | Wij wandelden op het strand. | Мы гуляли по пляжу.
+zee | de zeeën | море | aan, naar | | Zij woonde aan zee. | Она жила у моря.
+duinen | de mv | дюны | in | | Wij fietsten door de duinen. | Мы ехали на велосипедах через дюны.
+@g Имперфект правильных глаголов: -te(n), -de(n) | Onvoltooid verleden tijd (imperfectum), regelmatig
+Имперфект — прошедшее время для **рассказа** и для того, что было **обычно**: _Vroeger woonde ik in Kyiv._
+Берём основу и добавляем _-te_ или _-de_, во множественном _-ten_ или _-den_. Правило то же, **SoFT KeTCHuP**: после _s, f, t, k, ch, p_ в инфинитиве — _-te_, иначе _-de_.
+Форма одна для всех лиц единственного числа: _ik werkte, jij werkte, hij werkte_.
+Основа на _-t_ или _-d_ даёт двойную букву: _wachten → wachtte, antwoorden → antwoordde_.
+**Перфект или имперфект?** Отдельный факт — перфект: _Ik heb gisteren gewerkt._ Рассказ, фон, привычка — имперфект: _Het regende en ik wachtte op de tram._
+@t
+Инфинитив | ед. число | мн. число
+werken | werkte | werkten
+fietsen | fietste | fietsten
+wonen | woonde | woonden
+reizen | reisde | reisden
+wachten | wachtte | wachtten
+@e
+Vroeger fietste ik naar school. = Раньше я ездил в школу на велосипеде.
+Het regende en waaide. = Шёл дождь и дул ветер.
+Wij wachtten op het station. = Мы ждали на вокзале.
+Zij kookte altijd voor ons. = Она всегда нам готовила.
+@f
+Для _reizen_ и _leven_ смотрите на инфинитив, а не на основу: там _z_ и _v_, поэтому _reisde, leefde_, а не «reiste, leefte».
+@x
+g| Vroeger ___ ik in Kyiv. (wonen) | woonde | n → -de.
+g| Zij ___ altijd lekker. (koken, она) | kookte | k → -te.
+g| Wij ___ op de trein. (wachten) | wachtten | Основа wacht + ten.
+g| Het ___ hard. (waaien) | waaide | i → -de.
+g| Hij ___ veel. (reizen) | reisde | z в инфинитиве → -de.
+g| Wij ___ een huisje aan zee. (huren) | huurden | r → -den, множественное число.
+c| Jij ___ altijd naar school. | *fietste / fietstet / fietsde | Одна форма для ик, jij, hij: fietste.
+c| Ik ___ op zijn vraag. | *antwoordde / antwoorde / antwoordte | Основа на d: antwoord + de.
+o| Vroeger werkte mijn vader op zee. | Раньше мой отец работал в море. | Время — глагол — подлежащее.
+t| Вчера шёл дождь. | Gisteren regende het. / Het regende gisteren. / Gisteren heeft het geregend. / Het heeft gisteren geregend. | regenen → regende, инверсия после gisteren.
+@z
+g| Zij ___ de boeken op tafel. (leggen, они) | legden | g → -den.
+g| Ik ___ de hele dag. (studeren) | studeerde | r → -de.
+c| Hij ___ in de duinen. | *wandelde / wandelte / wandeldde | l → -de.
+t| Раньше мы жили у моря. | Vroeger woonden we aan zee. / We woonden vroeger aan zee. | wonen → woonden, инверсия после vroeger.
+@d День у моря | Лотте рассказывает о вчерашнем дне.
+*Tekst: Gisteren waren we vrij. We reisden met de trein naar zee. = Вчера мы были свободны. Мы поехали на поезде к морю.
+Tekst: Op het station wachtten we een half uur, want de trein was laat. = На вокзале мы ждали полчаса, потому что поезд опоздал.
+Tekst: Aan zee huurden we twee fietsen. = У моря мы взяли напрокат два велосипеда.
+*Tekst: We fietsten door de duinen. = Мы ехали через дюны.
+Tekst: Het waaide hard, maar de zon scheen. = Дул сильный ветер, но светило солнце.
+Tekst: Op het strand speelden kinderen met een hond. = На пляже дети играли с собакой.
+*Tekst: We wandelden lang en praatten veel. = Мы долго гуляли и много разговаривали.
+Tekst: Daarna regende het. We wachtten in een café. = Потом пошёл дождь. Мы переждали в кафе.
+Tekst: Vroeger woonde mijn oma hier. = Раньше здесь жила моя бабушка.
+@v
+c| Hoe reisden ze naar zee? | *met de trein / met de auto / met de fiets | We reisden met de trein naar zee.
+c| Hoe lang wachtten ze op het station? | *een half uur / een uur / vijf minuten | Op het station wachtten we een half uur.
+c| Wie woonde vroeger aan zee? | *de oma van Lotte / Lotte / de kinderen | Vroeger woonde mijn oma hier.
+@p
+Waar woonde je vroeger? = Где ты раньше жил? | Vroeger woonde ik in Kyiv. = Раньше я жил в Киеве.
+Wat deed je gisteren? = Что ты делал вчера? | Gisteren werkte ik en 's avonds kookte ik. = Вчера я работал, а вечером готовил.
+Fietste je vroeger naar school? = Ты раньше ездил в школу на велосипеде? | Nee, ik ging met de tram. = Нет, я ездил на трамвае.
+Ga je graag naar zee? = Ты любишь ездить на море? | Ja, ik wandel graag op het strand. = Да, я люблю гулять по пляжу.
+@s Расскажите об одном дне в прошлом: 5–6 предложений в имперфекте. | Gisteren reisde ik naar zee. Het waaide, maar het regende niet. Ik wandelde op het strand. Daarna huurde ik een fiets. Ik fietste door de duinen en wachtte op de trein naar huis. | Вчера я поехал к морю. Дул ветер, но дождя не было. Я гулял по пляжу. Потом взял напрокат велосипед. Я ехал через дюны и ждал поезд домой.
+
+@dag 2 | Когда я был маленьким | Toen ik klein was
+@w
+moeder | de moeders | мать, мама | | vader | Mijn moeder zong vaak. | Моя мама часто пела.
+vader | de vaders | отец, папа | | moeder | Zijn vader was boer. | Его отец был фермером.
+ouder | de ouders | родитель; ouders — родители | | kind | Mijn ouders wonen in Kyiv. | Мои родители живут в Киеве.
+kind | het kinderen | ребёнок | | ouder | Het kind slaapt. | Ребёнок спит.
+jongen | de jongens | мальчик, парень | | meisje | De jongen las een boek. | Мальчик читал книгу.
+groot | adj grote | большой | | klein | Zij hadden een groot huis. | У них был большой дом.
+slapen | v sliep sliepen geslapen h | спать | | | De kinderen sliepen al. | Дети уже спали.
+slaap | de - | сон; slaap hebben — хотеть спать | | | Ik had slaap. | Мне хотелось спать.
+kussen | het kussens | подушка | | | Het kussen lag op bed. | Подушка лежала на кровати.
+oog | het ogen | глаз | | | Zij heeft mooie ogen. | У неё красивые глаза.
+lachen | v lachte lachten gelachen h | смеяться | om | huilen | Wij lachten veel. | Мы много смеялись.
+onder | prep | под | | op, boven | De hond slaapt onder de tafel. | Собака спит под столом.
+warm | adj | тёплый, жаркий | | koud | Het water was warm. | Вода была тёплая.
+@g Имперфект zijn, hebben и частых неправильных глаголов | Onregelmatig imperfectum
+Самые частые глаголы неправильные, их формы учим наизусть. В единственном числе одна форма, во множественном другая: _ik was, wij waren_.
+_zijn_ и _hebben_ в прошлом почти всегда стоят в имперфекте: _Ik was ziek. Wij hadden geen tijd._
+Обратите внимание на гласный: в единственном он краткий, во множественном долгий: _ik zat — wij zaten, ik kwam — wij kwamen, ik las — wij lazen_.
+«Когда» о прошлом один раз — _toen_: _Toen ik klein was, woonde ik in Kyiv._
+@t
+Инфинитив | ед. число | мн. число
+zijn | was | waren
+hebben | had | hadden
+gaan | ging | gingen
+komen | kwam | kwamen
+doen | deed | deden
+zien | zag | zagen
+eten | at | aten
+slapen | sliep | sliepen
+@e
+Mijn vader was altijd thuis. = Мой отец всегда был дома.
+Wij hadden een grote hond. = У нас была большая собака.
+Zij kwamen laat. = Они пришли поздно.
+Ik zag hem gisteren. = Я видел его вчера.
+@f
+Говорят «Wij was» или «zij had» о многих. Во множественном числе нужны _waren_ и _hadden_: _Mijn ouders waren jong._
+@x
+g| Ik ___ gisteren ziek. (zijn) | was | Единственное число: was.
+g| Mijn ouders ___ jong. (zijn) | waren | Множественное: waren.
+g| Wij ___ een poes. (hebben) | hadden | Множественное: hadden.
+g| Hij ___ naar huis. (gaan) | ging | gaan → ging.
+g| Zij ___ om acht uur. (komen, они) | kwamen | Множественное: kwamen.
+g| Het kind ___ goed. (slapen) | sliep | slapen → sliep.
+c| Wat ___ je gisteren? | *deed / deden / doed | je → единственное: deed.
+c| Wij ___ samen op zondag. | *aten / at / eetten | eten: at — aten.
+o| Toen ik klein was, had ik een hond. | Когда я был маленьким, у меня была собака. | После первой части сразу глагол had.
+t| Мой отец был фермером. | Mijn vader was boer. | was, профессия без артикля.
+@z
+g| Ik ___ hem gisteren in de tram. (zien) | zag | zien → zag.
+g| Wij ___ een boek. (lezen) | lazen | Множественное: lazen.
+c| Zij (они) ___ geen auto. | *hadden / had / hebte | Множественное: hadden.
+t| Вчера они были дома. | Gisteren waren ze thuis. / Ze waren gisteren thuis. | waren, инверсия после gisteren.
+@d Старая фотография | Карим показывает Элс детскую фотографию.
+Els: Ben jij dat, die kleine jongen? = Это ты, вон тот маленький мальчик?
+*Karim: Ja, toen was ik vijf. Ik had grote ogen! = Да, тогда мне было пять. У меня были большие глаза!
+Els: En wie is dat kind met het kussen? = А кто этот ребёнок с подушкой?
+Karim: Dat was mijn broer. Hij had altijd slaap. = Это мой брат. Он всегда хотел спать.
+Els: Waar waren jullie? = Где вы были?
+*Karim: Bij mijn oma. Wij gingen elke zomer naar haar. = У бабушки. Мы ездили к ней каждое лето.
+Els: Was het daar warm? = Там было жарко?
+Karim: Heel warm. We sliepen buiten en aten laat. = Очень жарко. Мы спали на улице и ели поздно.
+*Karim: Mijn vader las verhalen en wij lachten. = Мой отец читал истории, а мы смеялись.
+Els: Wat een mooie tijd! = Какое прекрасное время!
+@v
+c| Hoe oud was Karim op de foto? | *vijf / drie / tien | Toen was ik vijf.
+c| Waar gingen ze elke zomer naartoe? | *naar oma / naar zee / naar school | Wij gingen elke zomer naar haar.
+c| Wat deed de vader? | *Hij las verhalen. / Hij kookte. / Hij sliep. | Mijn vader las verhalen.
+@p
+Waar woonde je toen je klein was? = Где ты жил, когда был маленьким? | Ik woonde in een klein dorp. = Я жил в маленькой деревне.
+Had je een hond of een poes? = У тебя была собака или кошка? | Ja, we hadden een zwarte poes. = Да, у нас была чёрная кошка.
+Wat deden je ouders? = Кем работали твои родители? | Mijn vader was boer en mijn moeder werkte op school. = Отец был фермером, а мама работала в школе.
+Hoe was je school? = Какой была твоя школа? | Mijn school was groot en gezellig. = Моя школа была большой и уютной.
+@s Расскажите о детстве: 5–6 предложений. Используйте was, had, ging, waren. | Toen ik klein was, woonde ik bij mijn ouders. We hadden een groot huis. Mijn moeder kookte heerlijk. Ik ging te voet naar school. In de zomer waren we bij oma. Dat was een mooie tijd. | Когда я был маленьким, я жил с родителями. У нас был большой дом. Мама чудесно готовила. В школу я ходил пешком. Летом мы были у бабушки. Это было прекрасное время.
+
+@dag 3 | Как ты себя чувствуешь? | Hoe voel je je?
+@w
+voelen | v voelde voelden gevoeld h | чувствовать; zich voelen — чувствовать себя | | | Ik voel me goed. | Я чувствую себя хорошо.
+zich | pron | себя, -ся (он, она, они, вы) | | | Zij voelt zich alleen. | Она чувствует себя одинокой.
+herinneren | v herinnerde herinnerden herinnerd h | напоминать; zich herinneren — помнить | aan | vergeten | Ik herinner me die dag. | Я помню тот день.
+meneer | de meneren | господин; мужчина | | mevrouw | Dag meneer De Wit. | Здравствуйте, господин Де Вит.
+mevrouw | de mevrouwen | госпожа; женщина | | meneer | Mevrouw, is dit uw pen? | Простите, это ваша ручка?
+mijnheer | de mijnheren | господин (старомодно) | | mevrouw | Mijnheer Jansen is thuis. | Господин Янсен дома.
+dame | de dames | дама | | heer | De oude dame wacht op de tram. | Пожилая дама ждёт трамвай.
+zin | de zinnen | желание; предложение (фраза) | in | | Ik heb zin in koffie. | Мне хочется кофе.
+terug | adv | назад, обратно | | | Zij is weer terug. | Она вернулась.
+ver | adj verre | далёкий; далеко | van | vlakbij | Het is niet ver. | Это недалеко.
+hard | adj | твёрдый; сильно, громко, быстро | | zacht | Zij werkt hard. | Она усердно работает.
+vrij | adj | свободный; довольно | | bezet | Morgen ben ik vrij. | Завтра я свободен.
+@g Возвратные глаголы: zich voelen, zich herinneren | Wederkerende werkwoorden
+У некоторых глаголов есть «себя». Русское _-ся_ одинаково для всех, а в нидерландском слово меняется по лицам: _ik voel me, jij voelt je, hij voelt zich_.
+Частые: _zich voelen_ (чувствовать себя), _zich herinneren_ (помнить), _zich wassen_ (мыться), _zich vergissen_ (ошибаться), _zich vervelen_ (скучать).
+**Место:** _me, je, zich_ стоят сразу после глагола: _Ik voel me goed._ При инверсии — после подлежащего: _Vandaag voel ik me goed. Voel je je goed?_
+Перфект с _hebben_: _Ik heb me vergist._
+@t
+Лицо | zich voelen
+ik | voel me
+jij / je | voelt je
+u | voelt u / zich
+hij, zij | voelt zich
+wij / we | voelen ons
+jullie | voelen je
+zij / ze (они) | voelen zich
+@e
+Ik voel me vandaag niet goed. = Сегодня я чувствую себя неважно.
+Herinner je je die film? = Ты помнишь тот фильм?
+Hij heeft zich vergist. = Он ошибся.
+Wij voelen ons hier thuis. = Мы чувствуем себя здесь как дома.
+@f
+Не каждое русское _-ся_ — это _zich_. _Lachen_ — «смеяться», _leren_ — «учиться», _beginnen_ — «начинаться»: без _zich_. И наоборот: «помнить» — это _zich herinneren_, с _zich_.
+@x
+g| Ik voel ___ goed. | me | ik → me.
+g| Hij voelt ___ niet goed. | zich | hij → zich.
+g| Wij voelen ___ hier thuis. | ons | wij → ons.
+g| Herinner je ___ die man? | je | je (ты) → je: herinner je je.
+c| Zij (они) herinneren ___ die dag. | *zich / hun / ze | zij → zich.
+c| Vandaag ___ slecht. | *voel ik me / voel me ik / ik voel me | Инверсия: глагол — ik — me.
+c| Почему здесь нет zich? Wij ___ veel. (смеёмся) | *lachen / lachen ons / lachen zich | lachen — невозвратный глагол.
+o| Ik herinner me die dag goed. | Я хорошо помню тот день. | me сразу после глагола.
+o| Hoe voel je je vandaag? | Как ты себя сегодня чувствуешь? | Глагол — je (ты) — je (себя).
+t| Она чувствует себя хорошо. | Ze voelt zich goed. | zij → zich.
+@z
+g| Jullie voelen ___ goed. | je / jullie | jullie → je.
+g| Ik heb ___ vergist. | me / mij | Перфект: ik heb me vergist.
+o| Mijn oma voelt zich vandaag beter. | Моя бабушка сегодня чувствует себя лучше. | zich сразу после глагола.
+t| Ты меня помнишь? | Herinner je je mij? / Herinner je je me? / Herinner je me nog? / Herinner je mij nog? | zich herinneren: herinner je je…
+@d Встреча в трамвае | Пожилая дама узнаёт Даана.
+*Dame: Dag! Herinner je je mij nog? = Здравствуй! Ты меня ещё помнишь?
+Daan: Eh… ik herinner me uw naam niet, sorry. = Э… я не помню вашего имени, простите.
+Dame: Mevrouw Bakker, van de school! = Госпожа Баккер, из школы!
+*Daan: O ja, natuurlijk! Hoe voelt u zich? = Ах да, конечно! Как вы себя чувствуете?
+Dame: Ik voel me goed, dank je. Ik werk niet meer. = Хорошо, спасибо. Я больше не работаю.
+Daan: Verveelt u zich niet? = Вам не скучно?
+Dame: Nee hoor! Ik wandel, ik lees en ik reis. = Да нет! Я гуляю, читаю и путешествую.
+Daan: Heeft u zin in koffie? Ik ben vandaag vrij. = Хотите кофе? Я сегодня свободен.
+*Dame: Wat lief! Ja, daar heb ik zin in. = Как мило! Да, с удовольствием.
+@v
+c| Wie is mevrouw Bakker? | *een vrouw van de oude school van Daan / de buurvrouw / de oma van Daan | Mevrouw Bakker, van de school!
+c| Hoe voelt ze zich? | *goed / slecht / alleen | Ik voel me goed, dank je.
+c| Wat gaan ze doen? | *koffie drinken / wandelen / lezen | Heeft u zin in koffie? – Ja.
+@p
+Hoe voel je je vandaag? = Как ты себя чувствуешь сегодня? | Ik voel me prima, dank je. = Отлично, спасибо.
+Herinner je je de eerste dag in Nederland? = Ты помнишь первый день в Нидерландах? | Ja, ik herinner me die dag goed. = Да, я хорошо помню тот день.
+Verveel je je vaak? = Ты часто скучаешь? | Nee, ik verveel me nooit. = Нет, мне никогда не скучно.
+Heb je zin in een wandeling? = Хочешь прогуляться? | Ja, daar heb ik zin in! = Да, с удовольствием!
+@s Напишите другу, как вы себя чувствуете на этой неделе и почему. 4–5 предложений, минимум 3 возвратных глагола. | Hoi Els! Ik voel me vandaag goed. Gisteren voelde ik me niet zo goed, want ik had het koud. Herinner je je de film van zondag? Ik verveelde me toen een beetje. Morgen ben ik vrij. Heb je zin in koffie? | Привет, Элс! Сегодня я чувствую себя хорошо. Вчера мне было не очень, потому что я замёрз. Помнишь воскресный фильм? Мне тогда было скучновато. Завтра я свободен. Хочешь кофе?
+
+@dag 4 | Еда в Нидерландах | Eten in Nederland
+@w
+brood | het broden | хлеб | | | Wij eten brood met kaas. | Мы едим хлеб с сыром.
+boter | de - | масло | | | Ik wil brood met boter. | Я хочу хлеб с маслом.
+kaas | de kazen | сыр | | | De kaas is oud en lekker. | Сыр выдержанный и вкусный.
+ei | het eieren | яйцо | | | Zij bakt een ei. | Она жарит яйцо.
+worst | de worsten | колбаса | | | De hond eet de worst. | Собака ест колбасу.
+patat | de - | картофель фри | | | Een patat met, alstublieft. | Картошку с майонезом, пожалуйста.
+koekje | het koekjes | печенье | | | Bij de koffie krijg je een koekje. | К кофе дают печенье.
+bakken | v bakte bakten gebakken h | жарить; печь | | | Oma bakte een taart. | Бабушка испекла торт.
+ontbijt | het ontbijten | завтрак | bij | | Het ontbijt is klaar. | Завтрак готов.
+ontbijten | v ontbeet ontbeten ontbeten h | завтракать | | | Wij ontbijten om acht uur. | Мы завтракаем в восемь.
+lunch | de lunches | обед (днём) | bij | | De lunch is om twaalf uur. | Обед в двенадцать.
+lunchen | v lunchte lunchten geluncht h | обедать (днём) | | | Hij luncht met zijn collega. | Он обедает с коллегой.
+avondeten | het - | ужин | | | Het avondeten is om zes uur. | Ужин в шесть.
+diner | het diners | ужин (торжественный) | | | Het diner was heerlijk. | Ужин был чудесный.
+dineren | v dineerde dineerden gedineerd h | ужинать (торжественно) | | | Zij dineren in een restaurant. | Они ужинают в ресторане.
+maaltijd | de maaltijden | еда, приём пищи | | | Het was een lekkere maaltijd. | Это была вкусная еда.
+flauw | adj | пресный; несмешной | | zout | De vis smaakt flauw. | Рыба пресная.
++middageten | het - | обед (днём) | | | Het middageten is brood met kaas. | На обед хлеб с сыром.
++rund | het runderen | корова или бык; говядина | | | Rund is duurder dan kip. | Говядина дороже курицы.
++kalf | het kalveren | телёнок | | | Het kalf staat bij de koe. | Телёнок стоит у коровы.
+@g Чей это: van и -s; множественное число, продолжение | Bezit en meervoud
+**van** работает всегда: _de fiets van mijn broer, het boek van Els_.
+**-s** — у имён и родственников: _Karims fiets, mijn vaders huis_. После _a, o, i, u, y_ — _'s_: _Anna's brood, oma's koekjes_. После _s_ — только апостроф: _Els' fiets_.
+Предметы — только с _van_: _de deur van het huis_.
+**Множественное на -eren:** _ei → eieren, kind → kinderen, kalf → kalveren, rund → runderen, blad → bladeren_.
+**Без множественного:** _boter, melk, rijst_. Считаем порции: _twee broodjes, drie glazen melk, een stuk kaas_ («кусок сыра» — без _van_).
+@t
+Русский | С van | С -s
+велосипед Карима | de fiets van Karim | Karims fiets
+печенье бабушки | de koekjes van oma | oma's koekjes
+дом отца | het huis van mijn vader | mijn vaders huis
+дверь дома | de deur van het huis | —
+@e
+Oma's koekjes zijn de lekkerste. = Бабушкино печенье самое вкусное.
+Is dit het brood van Daan? = Это хлеб Даана?
+Ik wil twee eieren bij het ontbijt. = Я хочу два яйца на завтрак.
+Een stuk kaas, alstublieft. = Кусок сыра, пожалуйста.
+@f
+Русское «чашка чая, кусок сыра» тянет за собой _van_: «een stuk van kaas». Не нужно: _een stuk kaas, een kopje thee, een glas wijn_.
+@x
+c| Чашка чая — это | *een kopje thee / een kopje van thee / een theekopje van | Количество без van.
+c| ___ koekjes zijn heerlijk. (бабушкино) | *Oma's / Omas / Oma | После a — апостроф и s.
+c| ___ auto is rood. (Карима) | *Karims / Karim's / Karim | После согласной -s без апострофа.
+g| Het is de fiets ___ mijn zus. | van | Чей — van.
+g| het ei → twee ___ | eieren | Особая форма: eieren.
+g| het kind → drie ___ | kinderen | Особая форма: kinderen.
+g| de kaas → twee ___ | kazen | aa → a, s → z.
+c| De deur ___ is wit. | *van het huis / huis' / huizes | Предметы — с van.
+o| Wij ontbijten met brood en kaas. | Мы завтракаем хлебом с сыром. | met + продукты.
+t| Это книга Анны. | Dit is Anna's boek. / Dit is het boek van Anna. / Dat is Anna's boek. / Dat is het boek van Anna. / Het is het boek van Anna. | van Anna или Anna's.
+@z
+c| Een glas ___, alstublieft. | *wijn / van wijn / de wijn | Количество + вещество без van.
+g| Het is ___ hond. (Daan) | Daans | После согласной просто -s.
+g| de worst → twee ___ | worsten | Обычное -en.
+t| Я хочу хлеб с маслом. | Ik wil brood met boter. | brood без артикля.
+@d В ресторане | Лотте и Карим празднуют и ужинают в ресторане.
+*Ober: Goedenavond. Heeft u gereserveerd? = Добрый вечер. Вы бронировали?
+Karim: Ja, een tafel voor twee, op de naam Karim. = Да, столик на двоих, на имя Карим.
+*Ober: Hier is de kaart. Wat wilt u drinken? = Вот меню. Что будете пить?
+Lotte: Twee glazen water en een witte wijn, graag. = Два стакана воды и белое вино, пожалуйста.
+Karim: Is de soep met vlees? = Суп с мясом?
+Ober: Nee, zonder vlees, met kaas en brood. = Нет, без мяса, с сыром и хлебом.
+*Karim: Dan neem ik de soep en daarna de vis. = Тогда мне суп, а потом рыбу.
+Lotte: Voor mij de omelet met patat. = Мне омлет с картошкой фри.
+Ober: Eet smakelijk! = Приятного аппетита!
+Karim: Mmm! Maar oma's soep was lekkerder. = Ммм! Но бабушкин суп был вкуснее.
+@v
+c| Voor hoeveel mensen is de tafel? | *voor twee / voor vier / voor drie | Een tafel voor twee.
+c| Wat zit er in de soep? | *kaas / vlees / vis | Zonder vlees, met kaas en brood.
+c| Wat neemt Lotte? | *een omelet met patat / vis / soep en vis | Voor mij de omelet met patat.
+@p
+Wat eet je bij het ontbijt? = Что ты ешь на завтрак? | Ik eet brood met kaas en een ei. = Я ем хлеб с сыром и яйцо.
+Hoe laat eten jullie 's avonds? = Во сколько вы ужинаете? | Wij eten om half zeven. = Мы едим в половине седьмого.
+Wat wilt u drinken? = Что будете пить? | Een glas water, alstublieft. = Стакан воды, пожалуйста.
+Wat eten mensen in jouw land graag? = Что любят есть в твоей стране? | Wij eten graag soep en brood. = Мы любим суп и хлеб.
+@s Опишите, что вы обычно едите на завтрак, обед и ужин. 5 предложений. | 's Ochtends eet ik brood met boter en kaas. Ik drink een kopje koffie. Om twaalf uur lunch ik met mijn collega's. 's Avonds kook ik zelf, vaak rijst met vis. Op zondag eten we oma's soep. | Утром я ем хлеб с маслом и сыром. Пью чашку кофе. В двенадцать обедаю с коллегами. Вечером готовлю сам, часто рис с рыбой. В воскресенье мы едим бабушкин суп.
+
+@dag 5 | Говорить и знать | Praten en weten
+@w
+praten | v praatte praatten gepraat h | разговаривать | met, over | zwijgen | Wij praten over het weer. | Мы говорим о погоде.
+weten | v wist wisten geweten h | знать (факт) | van | | Ik weet het niet. | Я не знаю.
+noemen | v noemde noemden genoemd h | называть | | | Wij noemen hem Max. | Мы зовём его Макс.
+bekend | adj | известный, знакомый | | onbekend | Het is een bekend verhaal. | Это известная история.
+verhaal | het verhalen | рассказ, история | over | | Hij vertelt een mooi verhaal. | Он рассказывает красивую историю.
+gedicht | het gedichten | стихотворение | over | | Ken je dit gedicht? | Ты знаешь это стихотворение?
+blad | het bladeren | лист (дерева); журнал | | | Er ligt een blad op de fiets. | На велосипеде лежит лист.
+papegaai | de papegaaien | попугай | | | De papegaai praat veel. | Попугай много говорит.
+kantoor | het kantoren | офис | op | | Zij werkt op kantoor. | Она работает в офисе.
+plan | het plannen | план | van | | Wat is jullie plan? | Какой у вас план?
+joh | int | дружище, слушай (разг.) | | | Nee joh, dat geeft niet! | Да ладно, ничего страшного!
+hè | int | правда? не так ли? | | | Lekker, hè? | Вкусно, правда?
+@g praten, spreken, zeggen, vertellen; kennen и weten | Woorden voor praten en weten
+**praten** — разговаривать, болтать: _Wij praten met de buurman._ **spreken** — говорить на языке или более официально: _Spreekt u Nederlands?_
+**zeggen** — сказать (что именно): _Hij zegt: „Ik kom.”_ Кому — _tegen_: _Ik zei het tegen haar._ **vertellen** — рассказать историю, новость: _Vertel eens!_
+**kennen** — знать, быть знакомым (человек, город, слово): _Ik ken hem. Ken je Utrecht?_ **weten** — знать факт: _Ik weet het. Ik weet waar hij woont._
+Подсказка: после _kennen_ стоит кто-то или что-то, после _weten_ — «где, когда, что» или _het_.
+@t
+Глагол | Когда | Пример
+praten | разговор | praten met, praten over
+spreken | язык, официально | Frans spreken
+zeggen | одна фраза | iets zeggen tegen iemand
+vertellen | история | een verhaal vertellen
+kennen | человек, место, слово | Ik ken hem.
+weten | факт | Ik weet het niet.
+@e
+Ik ken haar, maar ik weet haar naam niet. = Я её знаю, но не знаю её имени.
+Zij praat graag over haar werk. = Она любит говорить о работе.
+Wat zei hij tegen jou? = Что он тебе сказал?
+Oma vertelde een oud verhaal. = Бабушка рассказала старую историю.
+@f
+Русское «знать» одно, а здесь два глагола. «Я знаю Карима» — _Ik ken Karim_, никогда не «Ik weet Karim». «Я знаю, что…» — _Ik weet dat…_
+@x
+c| ___ je de buurman? | *Ken / Weet | Человек → kennen.
+c| Ik ___ niet waar hij woont. | *weet / ken | Факт («где») → weten.
+c| Zij ___ drie talen. | *spreekt / praat / zegt | Языки → spreken.
+c| Oma ___ een mooi verhaal. | *vertelt / zegt / spreekt | История → vertellen.
+c| Hij ___: ik kom straks. | *zegt / vertelt / praat | Точные слова → zeggen.
+g| Wij praten ___ het weer. (о) | over | praten over — «говорить о».
+g| Wat zei hij ___ jou? (тебе) | tegen | zeggen tegen iemand.
+g| Ik ___ het niet. (weten) | weet | ik weet.
+o| Ik ken hem, maar ik weet zijn naam niet. | Я его знаю, но не знаю его имени. | kennen — человек, weten — факт.
+t| Ты знаешь Утрехт? | Ken je Utrecht? | Место → kennen, перед je без -t.
+@z
+c| Wij ___ hem Max. | *noemen / heten / zeggen | Давать имя: noemen.
+c| ___ u dat gedicht? | *Kent / Weet | Стихотворение (знаком ли) → kennen.
+g| Ik praat ___ mijn collega. (с) | met | praten met.
+t| Я не знаю. | Ik weet het niet. | Не забудьте het: ik weet het niet.
+@d Попугай из офиса | Карим рассказывает смешную историю.
+Karim: Joh, weet je wat? We hebben een papegaai op kantoor! = Слушай, знаешь что? У нас в офисе попугай!
+*Lotte: Een papegaai? Kan hij praten? = Попугай? Он умеет говорить?
+Karim: Ja! Hij zegt de hele dag: „Koffie, koffie!” = Да! Он весь день говорит: «Кофе, кофе!»
+Lotte: Hoe noemen jullie hem? = Как вы его зовёте?
+Karim: We noemen hem Baas, want hij praat altijd. = Мы зовём его Босс, потому что он всегда говорит.
+*Lotte: Ken je het verhaal van de papegaai van mijn oma? = Знаешь историю про попугая моей бабушки?
+Karim: Nee, vertel eens! = Нет, расскажи!
+Lotte: Hij sprak Frans. Niemand wist waarom. = Он говорил по-французски. Никто не знал почему.
+*Karim: Wat zei hij dan? = И что он говорил?
+Lotte: „Bonjour madame.” Mooi, hè? = «Бонжур, мадам». Здорово, правда?
+@v
+c| Waar is de papegaai van Karim? | *op kantoor / thuis / bij oma | We hebben een papegaai op kantoor!
+c| Hoe heet hij? | *Baas / Koffie / Max | We noemen hem Baas.
+c| Wat was bijzonder aan oma's papegaai? | *Hij sprak Frans. / Hij dronk koffie. / Hij praatte nooit. | Hij sprak Frans.
+@p
+Met wie praat je graag? = С кем ты любишь разговаривать? | Ik praat graag met mijn zus. = Я люблю разговаривать с сестрой.
+Ken je je buren goed? = Ты хорошо знаешь соседей? | Ja, ik ken ze goed. = Да, я хорошо их знаю.
+Weet je hoe laat het is? = Ты знаешь, который час? | Ja, het is half tien. = Да, половина десятого.
+Kun je een leuk verhaal vertellen? = Можешь рассказать интересную историю? | Ja, ik weet een leuk verhaal over mijn hond. = Да, я знаю смешную историю о моей собаке.
+@s Напишите маленькую историю из жизни: 5–6 предложений в прошедшем времени. Используйте zeggen, vertellen, weten или kennen. | Gisteren was ik in de tram. Een oude dame praatte met mij. Ze vertelde een verhaal over haar papegaai. Ik kende haar niet, maar het was heel gezellig. „Tot morgen!” zei ze. Ik wist niet wat ik moest zeggen. | Вчера я ехал в трамвае. Со мной разговорилась пожилая дама. Она рассказала историю о своём попугае. Я её не знал, но было очень приятно. «До завтра!» — сказала она. Я не знал, что сказать.

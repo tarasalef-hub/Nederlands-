@@ -1,0 +1,405 @@
+@les 4 | Время, страны, поездки | Tijd, landen, reizen | 58
+@dag 1 | Что ты сделал? | Wat heb je gedaan?
+@w
+lopen | v liep liepen gelopen hz | идти пешком, ходить | naar | | Ik loop naar school. | Я иду в школу пешком.
+reizen | v reisde reisden gereisd h | путешествовать, ездить | naar | | Hij heeft veel gereisd. | Он много путешествовал.
+spreken | v sprak spraken gesproken h | говорить; разговаривать | met, over | | Zij spreekt drie talen. | Она говорит на трёх языках.
+vragen | v vroeg vroegen gevraagd h | спрашивать; просить | aan, om | antwoorden | Hij vraagt mijn naam. | Он спрашивает моё имя.
+antwoorden | v antwoordde antwoordden geantwoord h | отвечать | op | vragen | Zij heeft niet geantwoord. | Она не ответила.
+betalen | v betaalde betaalden betaald h | платить | voor, met | | Heb je al betaald? | Ты уже заплатил?
+maken | v maakte maakten gemaakt h | делать, изготавливать | | | Ik heb een cadeau gemaakt. | Я сделал подарок.
+nooit | adv | никогда | | altijd | Ik heb nooit jenever gedronken. | Я никогда не пил женевер.
+zelf | pron | сам, сама, сами | | | Ik heb het zelf gemaakt. | Я сделал это сам.
+helemaal | adv | совсем, полностью | | | Ik ben helemaal alleen. | Я совсем один.
+eigenlijk | adv | вообще-то, собственно | | | Eigenlijk wil ik thuis blijven. | Вообще-то я хочу остаться дома.
+langzaam | adj langzame | медленный | | snel | Kunt u langzaam spreken? | Вы можете говорить медленно?
+huiswerk | het - | домашнее задание | | | Ik maak mijn huiswerk. | Я делаю домашнее задание.
+geheim | het geheimen | тайна, секрет | | | Het is een geheim. | Это секрет.
+sprookje | het sprookjes | сказка | | | Oma heeft een sprookje verteld. | Бабушка рассказала сказку.
+trots | adj | гордый | op | | Hij is trots op zijn zus. | Он гордится сестрой.
++Latijn | het - | латынь | | | Op school leerden we Latijn. | В школе мы учили латынь.
+@g Перфект: hebben или zijn + причастие; SoFT KeTCHuP | Voltooid tegenwoordige tijd (perfectum)
+О прошлом в разговоре чаще всего говорят перфектом: _Ik heb gewerkt._ _Hebben_ или _zijn_ — на втором месте, причастие — **в конце**.
+**Правильные глаголы:** _ge-_ + основа + _-t_ или _-d_. Посмотрите на последний звук перед _-en_ в инфинитиве. Если это согласная из слова **SoFT KeTCHuP** (_s, f, t, k, ch, p_), пишем _-t_: _werken → gewerkt_. Иначе _-d_: _horen → gehoord, reizen → gereisd_.
+**Неправильные** запоминаем: _gelezen, gegeten, gedaan, gesproken_.
+**Без ge-**: глаголы на _be-, ver-, ge-, ont-, her-_: _betaald, verteld, gebruikt_.
+**zijn** — когда меняется место или состояние: _gegaan, gekomen, gebleven, begonnen_. С _lopen, fietsen, wandelen_: _Ik heb gefietst_, но с целью _Ik ben naar huis gefietst_.
+@t
+Инфинитив | Перфект | Почему
+maken | heeft gemaakt | k → t
+wonen | heeft gewoond | n → d
+leven | heeft geleefd | v → d
+betalen | heeft betaald | be- → без ge-
+gaan | is gegaan | движение → zijn
+@e
+Ik heb gisteren gewerkt. = Вчера я работал.
+Zij is naar huis gegaan. = Она ушла домой.
+Heb je je huiswerk gemaakt? = Ты сделал домашнее задание?
+Wij hebben met hem gesproken. = Мы с ним поговорили.
+@f
+Причастие ставят сразу после _hebben_: «Ik heb gemaakt mijn huiswerk». Правильно, в конце: _Ik heb mijn huiswerk gemaakt._ И «я пошёл» — _ik ben gegaan_, не «ik heb gegaan».
+@x
+g| Ik heb gisteren ___. (werken) | gewerkt | k из SoFT KeTCHuP → -t.
+g| Hij heeft in Utrecht ___. (wonen) | gewoond | n → -d.
+g| Heb je al ___? (betalen) | betaald | be- → без ge-.
+g| Wij hebben samen ___. (eten) | gegeten | Неправильный глагол: gegeten.
+c| Zij ___ naar huis gegaan. | *is / heeft | Движение к цели → zijn.
+c| Ik ___ een boek gelezen. | *heb / ben | Обычное действие → hebben.
+c| Hij ___ thuis gebleven. | *is / heeft | blijven всегда с zijn.
+o| Ik heb mijn huiswerk gemaakt. | Я сделал домашнее задание. | Причастие в самом конце.
+o| Heb je met haar gesproken? | Ты с ней поговорил? | Вопрос: hebben впереди, причастие в конце.
+t| Я никогда не пил пиво. | Ik heb nooit bier gedronken. | nooit + bier + причастие в конце.
+@z
+g| Oma heeft een sprookje ___. (vertellen) | verteld | ver- → без ge-, l → -d.
+c| Reizen → Hij heeft veel ___. | *gereisd / gereist / gereizen | Смотрим на z в инфинитиве: её нет в SoFT KeTCHuP → -d.
+g| Ik ___ naar school gelopen. (hebben/zijn) | ben | Есть цель: naar school → zijn.
+t| Она пришла домой. | Ze is thuisgekomen. / Ze is naar huis gekomen. / Ze is thuis gekomen. | komen → is gekomen.
+@d Как прошли выходные | Коллеги говорят в понедельник утром в столовой.
+*Lotte: Wat heb je dit weekend gedaan, Karim? = Что ты делал в выходные, Карим?
+Karim: Ik heb zaterdag gewerkt. En jij? = В субботу я работал. А ты?
+Lotte: Ik ben naar Gent gereisd, naar mijn oma. = Я ездила в Гент, к бабушке.
+*Karim: Leuk! Wat hebben jullie gedaan? = Здорово! Что вы делали?
+Lotte: We hebben veel gewandeld en lekker gegeten. = Мы много гуляли и вкусно ели.
+Karim: Heeft oma gekookt? = Бабушка готовила?
+Lotte: Nee, ik heb zelf gekookt. Oma was trots op me! = Нет, я сама готовила. Бабушка мной гордилась!
+*Karim: Ik heb nooit voor mijn oma gekookt. = Я никогда не готовил для бабушки.
+Lotte: Dan weet je wat je moet doen. = Тогда ты знаешь, что надо сделать.
+@v
+c| Wat heeft Karim zaterdag gedaan? | *Hij heeft gewerkt. / Hij heeft gereisd. / Hij heeft gekookt. | Ik heb zaterdag gewerkt.
+c| Waar is Lotte geweest? | *bij haar oma / op haar werk / thuis | Naar Gent, naar mijn oma.
+c| Wie heeft gekookt? | *Lotte / oma / Karim | Ik heb zelf gekookt.
+@p
+Wat heb je gisteren gedaan? = Что ты делал вчера? | Ik heb gewerkt en daarna heb ik gekookt. = Я работал, а потом готовил.
+Heb je je huiswerk gemaakt? = Ты сделал домашнее задание? | Ja, ik heb alles gemaakt. = Да, я всё сделал.
+Waar ben je zondag geweest? = Где ты был в воскресенье? | Ik ben thuis gebleven. = Я остался дома.
+Heb je veel gereisd? = Ты много путешествовал? | Ja, ik ben vaak naar Italië gegaan. = Да, я часто ездил в Италию.
+@s Напишите, что вы делали вчера: 5 предложений в перфекте. | Gisteren heb ik gewerkt. Daarna ben ik naar de winkel gegaan. Ik heb brood gekocht. Thuis heb ik gekookt. We hebben samen gegeten en een film gekeken. | Вчера я работал. Потом пошёл в магазин. Я купил хлеб. Дома приготовил еду. Мы вместе поели и посмотрели фильм.
+
+@dag 2 | На улице | Op straat
+@w
+straat | de straten | улица | in, op | | Ik woon in een stille straat. | Я живу на тихой улице.
+deur | de deuren | дверь | | | De deur is rood. | Дверь красная.
+trap | de trappen | лестница | op, af | | De trap is steil en lang. | Лестница крутая и длинная.
+gevel | de gevels | фасад | | | Wat een mooie gevel! | Какой красивый фасад!
+beest | het beesten | зверь, животное | | | Het is een lief beest. | Это ласковый зверь.
+zoon | de zonen | сын | | dochter | Zijn zoon is student. | Его сын студент.
+bloemenwinkel | de bloemenwinkels | цветочный магазин | | | De bloemenwinkel is op de hoek. | Цветочный магазин на углу.
+lang | adj | длинный; высокий (о человеке); долго | | kort | Het is een lange straat. | Это длинная улица.
+kort | adj | короткий | | lang | Het is maar een korte wandeling. | Это всего лишь короткая прогулка.
+lelijk | adj | некрасивый | | mooi | Dat zijn lelijke gevels. | Это некрасивые фасады.
+wit | adj | белый | | zwart | De huizen zijn wit. | Дома белые.
+zwart | adj | чёрный | | wit | De poes is zwart. | Кошка чёрная.
+goedkoop | adj | дешёвый | | duur | De bloemen zijn goedkoop. | Цветы дешёвые.
++geheimzinnig | adj | таинственный | | | Het is een geheimzinnig huis. | Это таинственный дом.
+@g Множественное число: -en, -s, 's | Meervoud
+Артикль во множественном всегда _de_.
+**-en** — у большинства слов: _boek → boeken, deur → deuren_.
+Правописание: долгий гласный теряет букву (_straat → straten, naam → namen_), после краткого согласная удваивается (_trap → trappen, bed → bedden_), _s → z_, _f → v_ (_huis → huizen, brief → brieven_).
+**-s** — после безударных _-el, -em, -en, -er, -je_: _tafels, winkels, huisjes_, и у многих заимствованных: _trams, cadeaus_.
+**'s** — после _a, i, o, u, y_: _auto's, foto's, oma's, baby's_.
+**Особые:** _kind → kinderen, ei → eieren, stad → steden, dag → dagen, weg → wegen_.
+@t
+Один | Много | Почему
+de straat | de straten | aa → a
+de trap | de trappen | p → pp
+het huis | de huizen | s → z
+de winkel | de winkels | -el
+de auto | de auto's | после o
+het kind | de kinderen | особое
+@e
+De huizen hebben mooie gevels. = У домов красивые фасады.
+In deze straat staan veel auto's. = На этой улице стоит много машин.
+Zij heeft twee kinderen. = У неё двое детей.
+Er zijn drie bloemenwinkels. = Есть три цветочных магазина.
+@f
+После чисел с _jaar, uur, euro, kilo_ множественное не ставят: _drie jaar, vijf uur, tien euro_. А с остальными словами ставят: _vijf minuten, twee dagen_.
+@x
+g| de straat → de ___ | straten | Долгий гласный теряет букву: straten.
+g| de trap → de ___ | trappen | Краткий гласный: удваиваем p.
+g| de auto → de ___ | auto's | После o — 's.
+g| de winkel → de ___ | winkels | После -el — s.
+g| het huis → de ___ | huizen | s → z.
+g| het kind → de ___ | kinderen | Особая форма.
+c| Het kost tien ___. | *euro / euro's | После числа euro без окончания.
+c| ___ deuren zijn rood. | *De / Het | Множественное число → de.
+o| In deze straat staan veel oude huizen. | На этой улице стоит много старых домов. | Место — глагол — подлежащее.
+t| Фасады красивые. | De gevels zijn mooi. | gevel → gevels, после zijn без -e.
+@z
+g| de zoon → de ___ | zonen / zoons | oo → o: zonen.
+g| het sprookje → de ___ | sprookjes | После -je всегда -s.
+g| de taal → de ___ | talen | aa → a.
+t| У неё две кошки. | Ze heeft twee poezen. / Ze heeft twee katten. | poes → poezen.
+@d Как пройти? | София ищет цветочный магазин.
+*Sofia: Pardon meneer, mag ik iets vragen? = Простите, можно спросить?
+Man: Natuurlijk. Zoekt u iets? = Конечно. Вы что-то ищете?
+Sofia: Ja, ik zoek een bloemenwinkel. = Да, я ищу цветочный магазин.
+Man: Er zijn hier twee bloemenwinkels. = Здесь два цветочных магазина.
+*Man: U loopt deze straat uit en dan gaat u links. = Пройдите до конца улицы, потом налево.
+Sofia: Links bij de witte huizen? = Налево у белых домов?
+Man: Ja, naast het huis met de rode deur. = Да, рядом с домом с красной дверью.
+*Sofia: Is het ver lopen? = Далеко идти?
+Man: Nee hoor, vijf minuten. En de bloemen zijn er goedkoop! = Да нет, пять минут. И цветы там дешёвые!
+Sofia: Dank u wel. Dag! = Большое спасибо. До свидания!
+@v
+c| Wat zoekt Sofia? | *een bloemenwinkel / een boekwinkel / een rode deur | Ik zoek een bloemenwinkel.
+c| Waar is de winkel? | *naast een huis met een rode deur / naast een wit café / bij de gracht | Naast het huis met de rode deur.
+c| Hoe lang is het lopen? | *vijf minuten / een uur / twee minuten | Nee hoor, vijf minuten.
+@p
+Is er een bloemenwinkel in uw straat? = На вашей улице есть цветочный? | Nee, maar er zijn twee cafés. = Нет, но есть два кафе.
+Pardon, waar is het station? = Простите, где вокзал? | U gaat hier links en dan loopt u rechtdoor. = Здесь налево, потом идите прямо.
+Hoe is jouw straat? = Какая у тебя улица? | Het is een korte, stille straat. = Это короткая тихая улица.
+Hoeveel kinderen heb je? = Сколько у тебя детей? | Ik heb twee zonen. = У меня два сына.
+@s Объясните гостю, как дойти до вашего дома от остановки. 4–5 предложений. | Je loopt de straat uit. Dan ga je links. Je ziet drie witte huizen. Ons huis heeft een zwarte deur. Het is maar vijf minuten lopen. | Пройди улицу до конца. Потом налево. Увидишь три белых дома. У нашего дома чёрная дверь. Идти всего пять минут.
+
+@dag 3 | Который час? | Hoe laat is het?
+@w
+uur | het uren | час | om | | De les duurt een uur. | Урок длится час.
+klok | de klokken | часы (настенные); колокол | | | De klok staat stil. | Часы стоят.
+horloge | het horloges | наручные часы | op | | Ik heb een nieuw horloge. | У меня новые часы.
+kwart | het kwarten | четверть | over, voor | | Het is kwart over drie. | Четверть четвёртого.
+half | adj halve | половина; полчаса до | | heel | Het is half vier. | Половина четвёртого (3:30).
+over | prep | через; после (о времени); о | | voor | De tram komt over tien minuten. | Трамвай будет через десять минут.
+om | prep | в (о часах); вокруг | | | Ik kom om acht uur. | Я приду в восемь часов.
+laat | adj | поздний; поздно | | vroeg | Hoe laat is het? | Который час?
+nacht | de nachten | ночь | in | dag | Hij werkt in de nacht. | Он работает ночью.
+morgen | adv | завтра; утро | | gisteren | Morgen ga ik naar school. | Завтра я иду в школу.
+maan | de manen | луна | | zon | De maan schijnt. | Светит луна.
+drie | num | три | | | Het is drie uur. | Три часа.
+vier | num | четыре | | | Wij eten om vier uur. | Мы едим в четыре часа.
+vijf | num | пять | | | Ik blijf vijf dagen. | Я останусь на пять дней.
+zeven | num | семь | | | Hij komt om zeven uur. | Он придёт в семь.
+acht | num | восемь | | | De film begint om acht uur. | Фильм начинается в восемь.
+negen | num | девять | | | De winkel gaat om negen uur open. | Магазин открывается в девять.
+tien | num | десять | | | Over tien minuten eten we. | Через десять минут мы едим.
+elf | num | одиннадцать | | | Om elf uur ga ik naar bed. | В одиннадцать я иду спать.
+twaalf | num | двенадцать | | | Het is bijna twaalf uur. | Почти двенадцать.
+@g Который час: over, voor, half, kwart | Klokkijken
+_Hoe laat is het?_ — «Который час?» _Hoe laat begint de les?_ — «Во сколько?» Ответ с _om_: _om acht uur_.
+**half** считает к следующему часу, как по-русски: _half vier_ — «половина четвёртого», 3:30.
+Первая четверть — _over_: _vijf over drie_ (3:05), _kwart over drie_ (3:15). Последняя — _voor_: _kwart voor vier_ (3:45), _tien voor vier_ (3:50).
+**Вокруг половины** считаем от _half_: _tien voor half vier_ — 3:20, _vijf over half vier_ — 3:35.
+Утро, день и вечер уточняют так: _'s ochtends, 's middags, 's avonds, 's nachts_. _Uur_ говорят только с целым часом.
+@t
+Время | Говорим | По-русски
+3:00 | drie uur | три часа
+3:10 | tien over drie | десять минут четвёртого
+3:15 | kwart over drie | четверть четвёртого
+3:20 | tien voor half vier | двадцать минут четвёртого
+3:30 | half vier | половина четвёртого
+3:35 | vijf over half vier | без двадцати пяти четыре
+3:45 | kwart voor vier | без четверти четыре
+@e
+De les begint om half acht. = Урок начинается в половине восьмого.
+Het is kwart voor negen. = Без четверти девять.
+De tram komt om vijf over tien. = Трамвай придёт в пять минут одиннадцатого.
+Om hoe laat kom je? = Во сколько ты придёшь?
+@f
+Русскоязычным легко с _half_, но трудно с _over_: 3:10 — это _tien over drie_ («десять после трёх»), а не «tien vier». И не говорите «drie uur dertig» в разговоре.
+@x
+c| 4:30 — это | *half vijf / half vier / vier half | half + следующий час.
+c| 7:15 — это | *kwart over zeven / kwart voor zeven / kwart over acht | После семи: over zeven.
+c| 8:45 — это | *kwart voor negen / kwart over acht / kwart voor acht | До девяти: voor negen.
+c| 2:20 — это | *tien voor half drie / tien over half drie / twintig voor drie | Десять минут до 2:30.
+c| kwart over elf — это | *11:15 / 10:45 / 11:45 | over — после одиннадцати.
+c| vijf over half twee — это | *1:35 / 2:35 / 1:25 | half twee = 1:30, плюс пять минут.
+g| De les begint ___ negen uur. (в) | om | Время по часам: om.
+g| De tram komt ___ tien minuten. (через) | over | «Через» — over.
+o| Hoe laat begint de film? | Во сколько начинается фильм? | Hoe laat + глагол + подлежащее.
+t| Половина девятого. | Het is half negen. / half negen | half + следующий час.
+@z
+c| 10:50 — это | *tien voor elf / tien over elf / tien voor tien | До одиннадцати десять минут.
+c| 6:05 — это | *vijf over zes / vijf voor zes / vijf over zeven | После шести: over zes.
+g| Het is kwart ___ vier. (3:45) | voor | До четырёх: voor.
+t| Я приду в восемь часов. | Ik kom om acht uur. | om + время.
+@d На вокзале | Даан и Элс едут к друзьям на поезде.
+*Els: Hoe laat is het? = Который час?
+Daan: Tien voor half negen. Hoe laat gaat de trein? = Двадцать минут девятого. Во сколько поезд?
+*Els: Om half negen. We hebben tien minuten. = В половине девятого. У нас десять минут.
+Daan: Mooi. En hoe laat zijn we in Leiden? = Отлично. А во сколько мы будем в Лейдене?
+Els: Om kwart over negen. = В четверть десятого.
+Daan: Dan heb ik tijd voor koffie. = Тогда я успею выпить кофе.
+Els: Nou, de klok hier staat stil. Kijk op je horloge! = Ну, часы здесь стоят. Посмотри на свои!
+*Daan: O nee! Het is al vijf voor half negen. = О нет! Уже двадцать пять минут девятого.
+Els: Dan drinken we koffie in de trein. Kom! = Тогда выпьем кофе в поезде. Пошли!
+@v
+c| Hoe laat gaat de trein? | *om 8:30 / om 9:30 / om 8:20 | Om half negen = 8:30.
+c| Hoe laat zijn ze in Leiden? | *om 9:15 / om 8:45 / om 10:15 | Kwart over negen.
+c| Waar drinken ze koffie? | *in de trein / op het station / in Leiden | Dan drinken we koffie in de trein.
+@p
+Hoe laat is het nu? = Который сейчас час? | Het is kwart over zeven. = Четверть восьмого.
+Hoe laat begin je met werken? = Во сколько ты начинаешь работать? | Ik begin om half negen. = Я начинаю в половине девятого.
+Hoe laat ga je naar bed? = Во сколько ты ложишься? | Om elf uur ga ik naar bed. = Я ложусь в одиннадцать.
+Hoe laat eten jullie? = Во сколько вы едите? | Wij eten om zes uur. = Мы едим в шесть.
+@s Напишите расписание своего дня с пятью временами. Время пишите словами. | Om zeven uur drink ik koffie. Om half negen ga ik naar mijn werk. Om kwart over twaalf eet ik. Om vijf uur ben ik thuis. Om elf uur ga ik naar bed. | В семь я пью кофе. В половине девятого иду на работу. В четверть первого ем. В пять я дома. В одиннадцать ложусь.
+
+@dag 4 | Страны и языки | Landen en talen
+@w
+Nederlander | de Nederlanders | нидерландец | | | Hij is Nederlander. | Он нидерландец.
+Nederlands | adj Nederlandse | нидерландский; нидерландский язык | in | | Ik leer Nederlands. | Я учу нидерландский.
+België | name | Бельгия | | | Zij woont in België. | Она живёт в Бельгии.
+Belg | de Belgen | бельгиец | | | Mijn buurman is Belg. | Мой сосед бельгиец.
+Belgisch | adj Belgische | бельгийский | | | Belgisch bier is lekker. | Бельгийское пиво вкусное.
+Duitsland | name | Германия | | | Wij reizen naar Duitsland. | Мы едем в Германию.
+Duitser | de Duitsers | немец | | | De Duitser spreekt goed Nederlands. | Немец хорошо говорит по-нидерландски.
+Duits | adj Duitse | немецкий; немецкий язык | in | | Ik spreek geen Duits. | Я не говорю по-немецки.
+Engeland | name | Англия | | | Haar man komt uit Engeland. | Её муж из Англии.
+Engelsman | de Engelsen | англичанин | | | De Engelsman drinkt thee. | Англичанин пьёт чай.
+Engels | adj Engelse | английский; английский язык | in | | Spreekt u Engels? | Вы говорите по-английски?
+Frankrijk | name | Франция | | | In Frankrijk is de kaas heerlijk. | Во Франции чудесный сыр.
+Fransman | de Fransen | француз | | | De Fransman kookt goed. | Француз хорошо готовит.
+Frans | adj Franse | французский; французский язык | in | | Zij leest een Frans boek. | Она читает французскую книгу.
+Amerika | name | Америка | | | Mijn broer woont in Amerika. | Мой брат живёт в Америке.
+Amerikaan | de Amerikanen | американец | | | De Amerikaan zoekt het station. | Американец ищет вокзал.
+Amerikaans | adj Amerikaanse | американский | | | Het is een Amerikaanse film. | Это американский фильм.
+deze | pron | этот, эта, эти (с de) | | die | Deze straat is mooi. | Эта улица красивая.
+die | pron | тот, та, те (с de) | | deze | Die huizen zijn oud. | Те дома старые.
+welk | pron | какой, который (с het); welke — с de | | | Welk boek lees je? | Какую книгу ты читаешь?
++Nederlandse | de - | нидерландка | | | Zijn vrouw is Nederlandse. | Его жена нидерландка.
++Belgische | de - | бельгийка | | | Mijn collega is Belgische. | Моя коллега бельгийка.
++Duitse | de - | немка | | | Zij is Duitse. | Она немка.
++Engelse | de - | англичанка | | | De Engelse woont hier. | Англичанка живёт здесь.
++Française | de - | француженка | | | De Française drinkt wijn. | Француженка пьёт вино.
++Amerikaanse | de - | американка | | | Zij is Amerikaanse. | Она американка.
++China | name | Китай | | | Hij reist naar China. | Он едет в Китай.
++Chinees | adj Chinese | китайский; китайский язык; китаец | in | | Chinees is een moeilijke taal. | Китайский — трудный язык.
++Chinese | de - | китаянка | | | De Chinese leert Nederlands. | Китаянка учит нидерландский.
++Griekenland | name | Греция | | | In Griekenland schijnt de zon vaak. | В Греции часто светит солнце.
++Griek | de Grieken | грек | | | De Griek heeft een café. | У грека кафе.
++Grieks | adj Griekse | греческий; греческий язык | in | | Wij eten vaak Grieks. | Мы часто едим греческую еду.
++Griekse | de - | гречанка | | | Zijn oma is Griekse. | Его бабушка гречанка.
++Italië | name | Италия | | | Zij komt uit Italië. | Она из Италии.
++Italiaan | de Italianen | итальянец | | | De Italiaan maakt goede koffie. | Итальянец делает хороший кофе.
++Italiaans | adj Italiaanse | итальянский; итальянский язык | in | | Italiaans is een mooie taal. | Итальянский — красивый язык.
++Italiaanse | de - | итальянка | | | De Italiaanse kookt heerlijk. | Итальянка чудесно готовит.
++Rusland | name | Россия | | | Rusland is een groot land. | Россия — большая страна.
++Rus | de Russen | русский (мужчина) | | | Deze schrijver is een Rus. | Этот писатель русский.
++Russin | de - | русская (женщина) | | | De Russin schrijft een boek. | Русская пишет книгу.
++Spanje | name | Испания | | | In Spanje eet men laat. | В Испании едят поздно.
++Spanjaard | de Spanjaarden | испанец | | | De Spanjaard woont in Leiden. | Испанец живёт в Лейдене.
++Spaans | adj Spaanse | испанский; испанский язык | in | | Ik wil Spaans leren. | Я хочу учить испанский.
++Spaanse | de - | испанка | | | De Spaanse werkt bij ons. | Испанка работает у нас.
+@g Страны и национальности; deze, die, dit, dat, welk(e) | Aanwijzende voornaamwoorden
+Страны, языки и национальности пишем с большой буквы. Язык обычно совпадает с прилагательным: _Frans, Duits, Nederlands_. «По-французски» — _in het Frans_.
+Женщину называют формой на _-e_: _Zij is Duitse._ Часто проще: _Zij komt uit Duitsland._
+**Этот и тот** зависят от артикля. Близко: _deze_ (de-слова) и _dit_ (het-слова). Далеко: _die_ (de-слова) и _dat_ (het-слова). Во множественном — _deze_ и _die_.
+**Какой:** _welke_ с de-словами и во множественном, _welk_ с het-словами: _Welke taal? Welk land?_
+Когда представляем: всегда _dit_ или _dat_: _Dit is mijn vrouw. Dat zijn mijn kinderen._
+@t
+ | здесь | там | какой
+de taal | deze taal | die taal | welke taal
+het land | dit land | dat land | welk land
+de talen (мн.) | deze talen | die talen | welke talen
+@e
+Welke talen spreek je? = На каких языках ты говоришь?
+Dit boek is in het Frans. = Эта книга на французском.
+Die man komt uit België. = Тот мужчина из Бельгии.
+Dat zijn mijn Duitse vrienden. = Это мои немецкие друзья.
+@f
+По-русски «это мои друзья» — и ставят _deze zijn_. Правильно: _Dit zijn mijn vrienden_ или _Dat zijn mijn vrienden_.
+@x
+c| ___ straat is lang. (эта) | *Deze / Dit | de straat → deze.
+c| ___ huis is van Jan. (этот) | *Dit / Deze | het huis → dit.
+c| ___ boeken zijn duur. (те) | *Die / Dat | Множественное число → die.
+c| ___ taal spreek je? | *Welke / Welk | de taal → welke.
+c| ___ zijn mijn kinderen. (это) | *Dit / Deze | Представляем: всегда dit или dat.
+g| Hij komt uit Frankrijk, hij spreekt ___. | Frans | Язык: Frans, с большой буквы.
+g| Zij komt uit Duitsland, zij spreekt ___. | Duits | Язык: Duits.
+c| ___ woordenboek gebruik je? | *Welk / Welke | het woordenboek → welk.
+o| Welke talen spreek je goed? | На каких языках ты хорошо говоришь? | Вопросительная часть — глагол — подлежащее.
+t| Эта машина старая. | Deze auto is oud. | de auto → deze.
+@z
+c| ___ horloge is mooi! (те, вон там) | *Dat / Die | het horloge → dat.
+c| Een ___ film. (американский) | *Amerikaanse / Amerikaans | de film → с -e.
+g| Zij woont in Spanje. Zij spreekt ___. | Spaans | Язык Испании — Spaans.
+t| Я говорю по-нидерландски и по-английски. | Ik spreek Nederlands en Engels. / Ik spreek Engels en Nederlands. | Языки без артикля, с большой буквы.
+@d Международный стол | В столовой на курсе знакомятся новые ученики.
+*Karim: Waar kom jij vandaan? = Ты откуда?
+Paola: Ik kom uit Italië. En jij? = Я из Италии. А ты?
+Karim: Uit Marokko. Welke talen spreek je? = Из Марокко. На каких языках ты говоришь?
+*Paola: Italiaans, Engels en een beetje Frans. = На итальянском, английском и немного на французском.
+Karim: Ik spreek ook Frans! En die man daar? = Я тоже говорю по-французски! А тот мужчина?
+Paola: Dat is Peter. Hij is Duitser. = Это Петер. Он немец.
+Karim: En deze vrouw naast je? = А эта женщина рядом с тобой?
+*Paola: Dit is Yuki. Zij komt uit Japan. = Это Юки. Она из Японии.
+Karim: Dan spreken we samen maar Nederlands! = Тогда давайте вместе говорить по-нидерландски!
+@v
+c| Waar komt Paola vandaan? | *uit Italië / uit Frankrijk / uit Marokko | Ik kom uit Italië.
+c| Wie is Peter? | *een Duitser / een Belg / een Engelsman | Hij is Duitser.
+c| Welke taal spreken ze samen? | *Nederlands / Frans / Engels | Dan spreken we samen maar Nederlands!
+@p
+Waar kom je vandaan? = Откуда ты? | Ik kom uit Oekraïne. = Я из Украины.
+Welke talen spreek je? = На каких языках ты говоришь? | Ik spreek Oekraïens, Russisch en een beetje Nederlands. = Я говорю по-украински, по-русски и немного по-нидерландски.
+In welk land ben je geweest? = В какой стране ты бывал? | Ik ben in Duitsland en België geweest. = Я был в Германии и Бельгии.
+Welke taal vind je mooi? = Какой язык ты считаешь красивым? | Ik vind Italiaans heel mooi. = Мне итальянский кажется очень красивым.
+@s Напишите 5 предложений: откуда вы, на каких языках говорите, где бывали, какой язык учите и почему. | Ik kom uit Oekraïne. Ik spreek Oekraïens en Russisch. Ik ben in Duitsland en Frankrijk geweest. Nu leer ik Nederlands, want ik woon hier. Deze taal is mooi, maar moeilijk. | Я из Украины. Я говорю по-украински и по-русски. Я был в Германии и Франции. Сейчас я учу нидерландский, потому что живу здесь. Этот язык красивый, но трудный.
+
+@dag 5 | На прогулке | Een wandeling
+@w
+buiten | adv | снаружи, на улице | | binnen | De kinderen zijn buiten. | Дети на улице.
+lucht | de luchten | воздух; небо | in | | De lucht is blauw. | Небо голубое.
+droog | adj | сухой | | nat | Vandaag blijft het droog. | Сегодня будет сухо.
+nat | adj | мокрый | | droog | Mijn jas is nat. | Моя куртка мокрая.
+fris | adj | свежий, прохладный | | warm | Het is buiten fris. | На улице прохладно.
+stil | adj | тихий; неподвижный | | druk | Het is een stille avond. | Тихий вечер.
+gezellig | adj | уютный, приятный (о компании) | | ongezellig | Het café is heel gezellig. | Кафе очень уютное.
+wandeling | de wandelingen | прогулка | | | Wij maken een wandeling. | Мы совершаем прогулку.
+beetje | het beetjes | немного | van | | Ik ben een beetje moe. | Я немного устал.
+raam | het ramen | окно | uit, voor | | De poes zit voor het raam. | Кошка сидит у окна.
+afscheid | het - | прощание | van | | Wij nemen afscheid van oma. | Мы прощаемся с бабушкой.
+welterusten | int | спокойной ночи | | | Welterusten, tot morgen! | Спокойной ночи, до завтра!
++gulden | de guldens | гульден (деньги до евро) | | | Vroeger betaalde je met guldens. | Раньше платили гульденами.
+@g Er is, er zijn, er staat; om … te; doen и maken | Er is, om te, doen en maken
+**Er is / er zijn** — «есть, имеется», когда говорим о чём-то новом: _Er is een café op de hoek. Er zijn veel winkels._ Часто вместо _is_ точнее: _Er staat een auto voor de deur. Er ligt een boek op tafel._
+Если первым идёт место, _er_ можно убрать: _Op de hoek is een café._
+**om … te** — «чтобы»: _Ik ga naar buiten om te wandelen._ Между _om_ и _te_ помещаем всё остальное: _om een boek te lezen_.
+**doen** — «делать» вообще и домашние дела: _Wat doe je? de was doen, boodschappen doen_. **maken** — создавать или исправлять: _een taart maken, huiswerk maken, een wandeling maken, een foto maken_.
+@t
+doen | maken
+Wat doe je? | Ik maak koffie.
+de afwas doen | huiswerk maken
+boodschappen doen | een foto maken
+een cursus doen | een wandeling maken
+@e
+Er is geen melk. = Молока нет.
+Er staan drie fietsen voor het raam. = Перед окном стоят три велосипеда.
+Ik leer Nederlands om hier te werken. = Я учу нидерландский, чтобы работать здесь.
+Zij maakt een foto van de gracht. = Она фотографирует канал.
+@f
+Русское «На углу кафе» без глагола. По-нидерландски глагол нужен: _Op de hoek is een café._ А «чтобы» с тем же лицом — не «dat», а _om … te_.
+@x
+c| ___ een café op de hoek. | *Er is / Er zijn / Het is | Одно кафе, новое в разговоре: er is.
+c| ___ veel winkels in het centrum. | *Er zijn / Er is / Zij zijn | Много → er zijn.
+c| Er ___ een fiets voor de deur. | *staat / ligt / maakt | Велосипед стоит: staat.
+c| Ik moet mijn huiswerk ___. | *maken / doen | huiswerk maken.
+c| Wie ___ de afwas? | *doet / maakt | de afwas doen.
+g| Ik ga naar buiten ___ te wandelen. | om | Цель: om … te.
+g| Hij komt om een boek ___ lezen. | te | om … te + инфинитив.
+o| Er staan twee fietsen voor de deur. | Перед дверью стоят два велосипеда. | Er + глагол + что + где.
+o| Ik ga naar huis om te slapen. | Я иду домой, чтобы поспать. | om te + инфинитив в конце.
+t| На углу есть магазин. | Er is een winkel op de hoek. / Op de hoek is een winkel. / Op de hoek is er een winkel. | Er is … или место на первом месте.
+@z
+c| Wij ___ een wandeling. | *maken / doen | een wandeling maken.
+c| ___ geen vis vandaag. | *Er is / Er zijn / Het is | Рыбы нет: er is geen vis.
+o| Zij komt om afscheid te nemen. | Она приходит, чтобы попрощаться. | om + дополнение + te + инфинитив.
+t| Здесь много велосипедов. | Er zijn hier veel fietsen. / Hier zijn veel fietsen. / Er staan hier veel fietsen. | Er zijn + много предметов.
+@d Вечерняя прогулка | Элс и Даан гуляют после дождя.
+Els: Kom, we gaan een wandeling maken. = Пойдём прогуляемся.
+*Daan: Nu? Het is koud en alles is nat. = Сейчас? Холодно, и всё мокрое.
+Els: Nee hoor, het is droog. De lucht is lekker fris. = Да нет, сухо. Воздух приятно свежий.
+Daan: Goed dan, maar een korte wandeling. = Ну хорошо, но короткую.
+*Els: Kijk, er is een nieuw café in onze straat. = Смотри, на нашей улице новое кафе.
+Daan: En er zitten veel mensen. Gezellig! = И там много людей. Уютно!
+Els: Zie je de maan? Ik wil een foto maken. = Видишь луну? Я хочу сфотографировать.
+*Daan: Mooi! Het is zo stil buiten. = Красиво! На улице так тихо.
+Els: Kom, naar huis om te slapen. = Пошли домой спать.
+Daan: Ja. Welterusten, maan! = Да. Спокойной ночи, луна!
+@v
+c| Hoe is het buiten? | *fris en droog / warm en nat / warm en droog | Het is droog. De lucht is lekker fris.
+c| Wat is er nieuw in de straat? | *een café / een winkel / een school | Er is een nieuw café in onze straat.
+c| Waarom gaan ze naar huis? | *om te slapen / om te eten / om te werken | Naar huis om te slapen.
+@p
+Wat is er in jouw straat? = Что есть на твоей улице? | Er zijn twee winkels en een café. = Там два магазина и кафе.
+Waarom leer je Nederlands? = Зачем ты учишь нидерландский? | Ik leer Nederlands om hier te werken. = Я учу нидерландский, чтобы здесь работать.
+Hoe is het weer vandaag? = Какая сегодня погода? | Het is fris, maar droog. = Прохладно, но сухо.
+Maak je graag foto's? = Ты любишь фотографировать? | Ja, ik maak veel foto's van de grachten. = Да, я много фотографирую каналы.
+@s Опишите свой район: что там есть (er is, er zijn, er staat) и зачем вы туда ходите (om … te). | In mijn straat zijn veel bomen. Er is een kleine winkel op de hoek. Er staan altijd fietsen voor de deur. Ik ga vaak naar buiten om te wandelen. Het is hier stil en gezellig. | На моей улице много деревьев. На углу маленький магазин. У двери всегда стоят велосипеды. Я часто выхожу погулять. Здесь тихо и уютно.
