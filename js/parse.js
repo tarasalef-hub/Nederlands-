@@ -5,7 +5,7 @@ const V = 'aeiou';
 /* глаголы с безударным последним слогом: гласную в основе не удваиваем */
 const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen tintelen stapelen fluisteren ergeren vuldigen regelen'.split(' '));
 const PRES = { zijn: ['ben', 'bent', 'is'], hebben: ['heb', 'hebt', 'heeft'], gaan: ['ga', 'gaat', 'gaat'], staan: ['sta', 'staat', 'staat'], doen: ['doe', 'doet', 'doet'], zien: ['zie', 'ziet', 'ziet'],
-  kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'] };
+  kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'], 'skiën': ['ski', 'skiet', 'skiet'] };
 const BASES = ['gaan', 'staan', 'doen', 'zien', 'komen'];
 
 function stem(inf) {

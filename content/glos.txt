@@ -375,3 +375,7 @@ beschrijven = описывать
 daarbij = при этом
 daarvoor = для этого
 aanpassen = изменить, приспособить
+hoger = выше (от hoog)
+verder = дальше
+schoon = чистый
+wens = желаю (от wensen); de wens — желание
