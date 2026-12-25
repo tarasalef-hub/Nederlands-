@@ -38,7 +38,7 @@ Heeft zij een hond? = У неё есть собака?
 c| ___ woon je? – In Utrecht. | *Waar / Wie / Wat | Ответ — место, значит waar.
 c| ___ is dat? – Dat is mijn collega. | *Wie / Waar / Hoe | Спрашиваем о человеке: wie.
 c| ___ heet je zus? – Anna. | *Hoe / Wat / Wie | «Как зовут» — Hoe heet…
-c| ___ blijf je thuis? – Want ik werk. | *Waarom / Waar / Wie | Ответ — причина, значит waarom.
+c| ___ blijf je thuis? – Ik moet werken. | *Waarom / Waar / Wie | Ответ — причина, значит waarom.
 g| ___ jij hier? (wonen) | Woon | Перед jij глагол без -t: woon jij.
 g| ___ hij bier? (drinken) | Drinkt | С hij буква t остаётся: drinkt hij.
 q| Ik woon in het centrum. (спросите «где», на «ты») | Waar woon je? | Вопросительное слово — глагол — подлежащее.
@@ -125,7 +125,7 @@ t| Поэтому я остаюсь дома. | Daarom blijf ik thuis. | Пос�
 @d Дождь и планы | Элс и Даан решают, что делать в воскресенье.
 *Els: Het regent. Wat doen we vandaag? = Идёт дождь. Что будем делать сегодня?
 Daan: Vandaag blijf ik thuis. = Сегодня я остаюсь дома.
-Els: Heel de dag? Dan lees je zeker? = Весь день? Тогда ты, наверное, читаешь?
+Els: De hele dag? Dan lees je zeker? = Весь день? Тогда ты, наверное, читаешь?
 Daan: Ja, nu lees ik en straks kook ik. = Да, сейчас я читаю, а потом готовлю.
 *Els: En vanavond? Misschien komt Karim ook. = А вечером? Может быть, придёт и Карим.
 Daan: Leuk! Dan eten we samen. = Здорово! Тогда поедим вместе.
@@ -305,7 +305,7 @@ doei | int | пока! | | hallo | Doei, tot straks! | Пока, до скоро
 tot | prep | до | | | Tot vanavond! | До вечера!
 film | de films | фильм | | | De film is heel goed. | Фильм очень хороший.
 borrel | de borrels | встреча за напитками; рюмка | | | Vanavond is de borrel. | Сегодня вечером посиделки.
-jenever | de jenevers | женевер, нидерландская можжевеловая водка | | | De jenever is van Jan. | Женевер принёс Ян.
+jenever | de jenevers | женевер, нидерландская можжевеловая водка | | | De jenever is van Jan. | Женевер — Яна.
 verrassing | de verrassingen | сюрприз | voor | | Het is een verrassing. | Это сюрприз.
 zelfs | adv | даже | | | Zelfs mijn broer kookt. | Даже мой брат готовит.
 @g Частицы maar, even, eens, toch, nog, weer | Partikels

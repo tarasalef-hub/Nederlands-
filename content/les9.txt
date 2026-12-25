@@ -1,0 +1,403 @@
+@les 9 | Одежда, покупки, праздник | Kleren, winkelen, feest | 155
+@dag 1 | В музее | Praten over kunst
+@w
+kunst | de kunsten | искусство | van | | Zij houdt van moderne kunst. | Она любит современное искусство.
+schilderij | het schilderijen | картина | van | | Het schilderij hangt boven de bank. | Картина висит над диваном.
+tentoonstelling | de tentoonstellingen | выставка | naar, over | | De tentoonstelling is in het museum. | Выставка в музее.
+concert | het concerten | концерт | naar | | Wij gaan vanavond naar een concert. | Сегодня вечером мы идём на концерт.
+indruk | de indrukken | впечатление | op, van | | Het maakte veel indruk op mij. | Это произвело на меня большое впечатление.
+gratis | adj gratis | бесплатный | | duur | Het concert is gratis. | Концерт бесплатный.
+kaart | de kaarten | карта; открытка; билет | van | | Ik stuur je een kaart uit Parijs. | Я пришлю тебе открытку из Парижа.
+plaats | de plaatsen | место | op | | Is deze plaats vrij? | Это место свободно?
+gebouw | het gebouwen | здание | in | | Wat een mooi gebouw! | Какое красивое здание!
+bouwen | v bouwde bouwden gebouwd h | строить | | | Hier bouwen ze een nieuwe school. | Здесь строят новую школу.
+fantastisch | adj | фантастический, прекрасный | | verschrikkelijk | Het uitzicht was fantastisch. | Вид был потрясающий.
+raar | adj | странный | | gewoon | Dat is een raar verhaal. | Это странная история.
+soort | de/het soorten | вид, сорт | | | Wat voor soort muziek is dat? | Что это за музыка?
+volgens | prep | по мнению, согласно | | | Volgens mij is hij ziek. | По-моему, он болен.
+anders | adv | иначе; а то | dan | hetzelfde | Vroeger was alles anders. | Раньше всё было иначе.
+eigen | adj eigen | собственный | | | Zij heeft een eigen huis. | У неё собственный дом.
+aantal | het aantallen | количество | | | Het aantal toeristen groeit. | Количество туристов растёт.
+snappen | v snapte snapten gesnapt h | понимать (разг.) | van | | Snap je het? | Понимаешь?
++feministe | de feministes | феминистка | | | Mijn oma was een echte feministe. | Моя бабушка была настоящей феминисткой.
+@g Местоименные наречия: daarmee, ermee, waarover | Voornaamwoordelijke bijwoorden
+О вещах не говорят «met het» или «over dat». Вместо этого **er / daar / waar + предлог**, часто одним словом:
+**er-** — без ударения: _Ik denk **eraan**._ **daar-** — с ударением, «именно об этом»: _**Daarover** praat ik niet._ **waar-** — вопрос и «который»: _**Waarover** praat je?_
+**met → mee, tot → toe:** _ermee, daarmee, waarmee; ertoe_.
+Часто слово разрывается: _**Waar** praat je **over**? **Daar** weet ik niets **van**._ В разговоре так даже чаще.
+О людях так нельзя: _met wie, over hem, aan haar_.
+@t
+Предлог | это, оно | именно это | что? который
+met | ermee | daarmee | waarmee
+over | erover | daarover | waarover
+van | ervan | daarvan | waarvan
+aan | eraan | daaraan | waaraan
+op | erop | daarop | waarop
+@e
+Waar denk je aan? = О чём ты думаешь?
+Ik ben er heel blij mee. = Я этому очень рад.
+Daar weet ik niets van. = Об этом я ничего не знаю.
+De pen waarmee ik schrijf, is rood. = Ручка, которой я пишу, красная.
+@f
+Говорят «met wat» и «over wat»: «Over wat praat je?». Правильно: _Waarover praat je?_ или _Waar praat je over?_
+@x
+c| ___ praten jullie? (о чём) | *Waarover / Over wat / Over wie | Вещь → waar + over.
+c| ___ praten jullie? (о ком) | *Over wie / Waarover / Waarvan | Человек → предлог + wie.
+c| ___ schrijf je? – Met een pen. | *Waarmee / Waarmet / Met wat | met → mee.
+c| Dat boek? Ik ben ___ begonnen. | *eraan / aan het / aan hem | Вещь → er + aan.
+c| Waar kijk je ___? – Naar een schilderij. | *naar / op / over | kijken naar → waar … naar.
+g| Hier is een mes. Snij het brood ___. (er + met) | ermee | met → mee: ermee.
+g| ___ heb ik niet gedacht. (daar + aan) | Daaraan | denken aan → daaraan.
+m| Замените выделенное: _Ik praat over het concert._ | Ik praat erover. / Ik praat daarover. | Вещь → erover.
+o| Daar weet ik niets van. | Об этом я ничего не знаю. | daar … van — слово разорвано.
+t| О чём ты думаешь? | Waar denk je aan? / Waaraan denk je? | denken aan → waar … aan.
+@z
+c| Ik ben er heel blij ___. | *mee / met / over | blij met → er … mee.
+c| Els? Ik heb gisteren nog ___ gepraat. | *met haar / ermee / daarmee | О человеке — предлог + местоимение.
+m| Замените выделенное: _Ik kijk naar het gebouw._ | Ik kijk ernaar. / Ik kijk daarnaar. | Вещь → ernaar.
+t| О чём вы говорите? (jullie) | Waar praten jullie over? / Waarover praten jullie? / Waar hebben jullie het over? / Waarover hebben jullie het? | praten over → waar … over.
+@d На выставке | Лотте и Даан смотрят современное искусство.
+Lotte: Wat een raar schilderij! Snap jij het? = Какая странная картина! Ты её понимаешь?
+*Daan: Nee, ik snap er niets van. = Нет, ничего в ней не понимаю.
+Lotte: Waar gaat het over, denk je? = О чём она, как думаешь?
+*Daan: Volgens mij gaat het over de zee. = По-моему, она о море.
+Lotte: De zee? Ik zie alleen maar oranje. = О море? Я вижу только оранжевый.
+Daan: Daar zeg je wat. Misschien is het een brand. = Тут ты права. Может, это пожар.
+Lotte: Kijk, daar staat het: „Mijn moeder, 1968”. = Смотри, вон написано: «Моя мать, 1968».
+*Daan: Zijn moeder? Zou zij daar blij mee zijn? = Его мать? Интересно, она этому рада?
+Lotte: Kom, we gaan koffie drinken. Daar heb ik wel verstand van! = Пойдём пить кофе. Вот в этом я разбираюсь!
+@v
+c| Wat vindt Lotte van het schilderij? | *Het is raar. / Het is te duur. / Het is klein. | Wat een raar schilderij!
+c| Waar gaat het schilderij over volgens Daan? | *over de zee / over koffie / over een brand in de stad | Volgens mij gaat het over de zee.
+c| Hoe heet het schilderij? | *Mijn moeder / De zee / Oranje | Daar staat het: „Mijn moeder, 1968”.
+@p
+Waar houd je van? = Что ты любишь? | Ik houd van muziek en oude gebouwen. = Я люблю музыку и старые здания.
+Waar denk je vaak aan? = О чём ты часто думаешь? | Aan mijn familie. = О своей семье.
+Naar wat voor muziek luister je? = Какую музыку ты слушаешь? | Naar allerlei soorten, maar het liefst naar jazz. = Самую разную, но больше всего джаз.
+Ga je vaak naar een museum? = Ты часто ходишь в музей? | Zelden, maar gisteren was ik op een tentoonstelling. = Редко, но вчера я был на выставке.
+@s Расскажите о картине, фильме или концерте. 4–5 предложений с erover, ermee, waar … over. | Gisteren was ik in het museum. Ik zag een schilderij van een oude boot. Ik denk er nog steeds aan. Mijn vriendin houdt niet van kunst, dus zij snapt er niets van. Maar we hebben er lang over gepraat. | Вчера я был в музее. Я увидел картину со старой лодкой. Я до сих пор о ней думаю. Моя подруга не любит искусство, поэтому ничего в ней не поняла. Но мы долго о ней говорили.
+
+@dag 2 | На рынке | Op de markt
+@w
+naartoe | adv | куда, туда (направление) | | vandaan | Waar ga je naartoe? | Куда ты идёшь?
+vandaan | adv | откуда, оттуда | | naartoe | Waar kom jij vandaan? | Откуда ты?
+heen | adv | туда, в ту сторону | | terug | Waar gaan jullie heen? | Куда вы идёте?
+vanaf | prep | начиная с, от | | tot | Vanaf maandag werk ik weer. | С понедельника я снова работаю.
+plein | het pleinen | площадь | op | | De markt is op het plein. | Рынок на площади.
+fruit | het - | фрукты | | | Fruit is gezond. | Фрукты полезны.
+appel | de appels | яблоко | | | Eet elke dag een appel. | Ешь каждый день по яблоку.
+banaan | de bananen | банан | | | De banaan is nog groen. | Банан ещё зелёный.
+peer | de peren | груша | | | Deze peer is lekker zoet. | Эта груша приятно сладкая.
+sinaasappel | de sinaasappels | апельсин | | | Ik wil graag vijf sinaasappels. | Мне, пожалуйста, пять апельсинов.
+aardbei | de aardbeien | клубника (ягода) | | | In juni zijn de aardbeien het lekkerst. | В июне клубника вкуснее всего.
+kilo | de kilo's | килограмм | | | Een kilo appels, alstublieft. | Килограмм яблок, пожалуйста.
+stuk | het stukken | кусок, штука | | | Mag ik een stuk kaas? | Можно мне кусок сыра?
+per | prep | за, в (на каждую единицу) | | | Ze kosten twee euro per kilo. | Они стоят два евро за килограмм.
+hoeveel | pron | сколько | | | Hoeveel kost dit? | Сколько это стоит?
+kosten | v kostte kostten gekost h | стоить | | | Wat kosten de peren? | Сколько стоят груши?
+proeven | v proefde proefden geproefd h | пробовать на вкус | van | | Wilt u even proeven? | Хотите попробовать?
+zuur | adj | кислый | | zoet | De citroen is zuur. | Лимон кислый.
+ophalen | v haalde-op haalden-op opgehaald h | забрать, встретить | van | wegbrengen | Ik haal je van het station op. | Я встречу тебя на вокзале.
++citroen | de citroenen | лимон | | | Thee met citroen, graag. | Чай с лимоном, пожалуйста.
++kers | de kersen | вишня, черешня | | | Deze kersen zijn erg zoet. | Эта черешня очень сладкая.
++vrucht | de vruchten | плод | | | Een kers is een kleine vrucht. | Вишня — маленький плод.
++cent | de centen | цент | | | Het kost vijftig cent. | Это стоит пятьдесят центов.
++kwartje | het kwartjes | старая монета в 25 центов | | | Vroeger kostte een ijsje een kwartje. | Раньше мороженое стоило 25 центов.
++koopman | de kooplieden | торговец | | | De koopman staat elke zaterdag op de markt. | Торговец каждую субботу стоит на рынке.
+@g Направление: naartoe, heen, vandaan | Richting
+По-русски «где», «куда» и «откуда» — разные слова. По-нидерландски — **waar** плюс слово в конце:
+Где? — _**Waar** ben je?_
+Куда? — _**Waar** ga je **naartoe**?_ или _**Waar** ga je **heen**?_
+Откуда? — _**Waar** kom je **vandaan**?_
+Так же с _hier, daar, ergens, nergens, overal_: _Ik ga **daar** morgen **naartoe**. Hij komt **hier vandaan**._
+С названием места — просто предлог: _naar Utrecht, uit Utrecht, naar huis_. Для людей и дома: _van mijn werk, van huis_.
+@t
+Вопрос | где? | куда? | откуда?
+wáár | waar | waar … naartoe | waar … vandaan
+здесь | hier | hiernaartoe | hiervandaan
+там | daar | daarnaartoe | daarvandaan
+город | in Leiden | naar Leiden | uit Leiden
+@e
+Waar gaan jullie naartoe? = Куда вы идёте?
+Waar komen deze appels vandaan? = Откуда эти яблоки?
+Ik ga nergens naartoe, ik blijf thuis. = Я никуда не иду, остаюсь дома.
+We gaan er samen heen. = Мы пойдём туда вместе.
+@f
+Говорят «Waar ga je?» в смысле «куда». Не хватает конца: _Waar ga je **naartoe**?_ или _Waar ga je **heen**?_
+@x
+c| Waar ga je ___? (куда) | *naartoe / vandaan / naar | Куда → naartoe.
+c| Waar kom jij ___? (откуда) | *vandaan / naartoe / uit | Откуда → vandaan.
+c| Ik ga ___ de markt. | *naar / naartoe / heen | Перед названием места → naar.
+c| De peren komen ___ België. | *uit / vandaan / heen | Перед названием страны → uit.
+c| Ik ga vandaag nergens ___. | *naartoe / vandaan / naar | Никуда → nergens naartoe.
+g| Waar komen deze kersen ___? (откуда) | vandaan | Откуда → waar … vandaan.
+g| Wat ___ de appels? (kosten) | kosten | Множественное число → kosten.
+q| Ik ga naar het plein. (куда?) | Waar ga je naartoe? / Waar ga je heen? / Waar ga jij naartoe? / Waar ga jij heen? / Waar gaat u naartoe? / Waar gaat u heen? | Куда → waar … naartoe.
+o| Waar komen deze appels vandaan? | Откуда эти яблоки? | vandaan — в самый конец.
+t| Куда вы идёте? (jullie) | Waar gaan jullie naartoe? / Waar gaan jullie heen? | Куда → naartoe или heen.
+@z
+c| Een kilo appels kost twee euro. Dat is twee euro ___ kilo. | *per / van / met | За килограмм → per kilo.
+c| We gaan er morgen ___. (туда) | *heen / vandaan / naar | Туда → er … heen.
+q| Ik kom uit Polen. (откуда?) | Waar kom je vandaan? / Waar kom jij vandaan? / Waar komt u vandaan? | Откуда → waar … vandaan.
+t| Сколько стоят груши? | Wat kosten de peren? / Hoeveel kosten de peren? | Множественное число → kosten.
+@d На рынке | Карим покупает фрукты.
+Koopman: Goedemorgen! Zegt u het maar. = Доброе утро! Что желаете?
+*Karim: Een kilo appels, alstublieft. = Килограмм яблок, пожалуйста.
+Koopman: Zoet of een beetje zuur? = Сладкие или чуть кислые?
+Karim: Zoet, graag. Waar komen ze vandaan? = Сладкие. Откуда они?
+Koopman: Uit de Betuwe. Wilt u een stukje proeven? = Из Бетюве. Хотите попробовать кусочек?
+Karim: Mmm, lekker! En wat kosten de aardbeien? = Ммм, вкусно! А почём клубника?
+*Koopman: Drie euro per bakje, twee voor vijf euro. = Три евро коробочка, две за пять.
+*Karim: Doet u maar twee bakjes. = Давайте две.
+Koopman: Anders nog iets? = Что-нибудь ещё?
+Karim: Nee, dat was het. = Нет, это всё.
+Koopman: Dat is dan zeven euro vijftig. = Тогда семь евро пятьдесят.
+Karim: Kan ik pinnen? = Можно картой?
+@v
+c| Wat voor appels wil Karim? | *zoete / zure / groene | Zoet, graag.
+c| Hoeveel aardbeien koopt hij? | *twee bakjes / een bakje / twee kilo | Doet u maar twee bakjes.
+c| Hoeveel moet hij betalen? | *€ 7,50 / € 5,00 / € 7,15 | Zeven euro vijftig.
+@p
+Waar ga je na de les naartoe? = Куда ты идёшь после урока? | Ik ga naar de markt om fruit te kopen. = Я иду на рынок за фруктами.
+Waar kom je vandaan? = Откуда ты? | Ik kom uit een klein dorp. = Я из маленькой деревни.
+Welk fruit vind je lekker? = Какие фрукты ты любишь? | Peren en aardbeien. = Груши и клубнику.
+Waar koop je je fruit? = Где ты покупаешь фрукты? | Meestal op de markt, want daar is het goedkoper. = Обычно на рынке, там дешевле.
+@s Напишите список покупок и короткий рассказ: куда идёте, что покупаете, сколько стоит. | Op zaterdag ga ik naar de markt. Ik koop een kilo appels en vijf sinaasappels. De appels kosten twee euro per kilo. Ik neem ook een stuk kaas. Daarna ga ik met de bus naar huis. | В субботу я иду на рынок. Покупаю килограмм яблок и пять апельсинов. Яблоки стоят два евро за килограмм. Ещё беру кусок сыра. Потом еду домой на автобусе.
+
+@dag 3 | Оставь, дай, пусть | Laten
+@w
+laten | v liet lieten gelaten h | оставлять; позволять; поручать | | | Laat de deur maar open. | Оставь дверь открытой.
+verlaten | v verliet verlieten verlaten h | покидать | | | Zij verlaat het huis om acht uur. | Она выходит из дома в восемь.
+achterlaten | v liet-achter lieten-achter achtergelaten h | оставлять (позади) | | meenemen | Laat geen geld in de auto achter. | Не оставляй денег в машине.
+binnenlaten | v liet-binnen lieten-binnen binnengelaten h | впускать | | | Laat de poes even binnen. | Впусти кошку.
+bang | adj | испуганный | voor | | Het kind is bang voor de hond. | Ребёнок боится собаки.
+schuld | de schulden | вина; долг | van | | Het is niet jouw schuld. | Это не твоя вина.
+meteen | adv | сразу, немедленно | | straks | Ik kom meteen! | Я сейчас же приду!
+keer | de keren | раз | | | Ik heb het drie keer gelezen. | Я прочитал это три раза.
+bedanken | v bedankte bedankten bedankt h | благодарить | voor | | Zij bedankt hem voor de hulp. | Она благодарит его за помощь.
+dus | conj | значит, поэтому | | | Ik ben ziek, dus ik blijf thuis. | Я болею, поэтому остаюсь дома.
+ander | adj | другой | | zelfde | Heeft u een andere maat? | У вас есть другой размер?
+gelijk | het - | правота; gelijk hebben — быть правым | in | ongelijk | Je hebt gelijk. | Ты прав.
+ongelijk | het - | неправота; ongelijk hebben — быть неправым | | gelijk | Hij heeft vaak ongelijk. | Он часто неправ.
+bril | de brillen | очки | | | Waar is mijn bril? | Где мои очки?
++mee | adv | с собой, вместе | | | Mag ik mee? | Можно мне с вами?
++doorlaten | v liet-door lieten-door doorgelaten h | пропускать | | | Dit raam laat geen licht door. | Это окно не пропускает свет.
++nalaten | v liet-na lieten-na nagelaten h | оставить в наследство; не делать | aan | | Opa liet ons een huis na. | Дедушка оставил нам в наследство дом.
++overlaten | v liet-over lieten-over overgelaten h | оставить; предоставить | aan | | Laat dat maar aan mij over. | Предоставь это мне.
++thuislaten | v liet-thuis lieten-thuis thuisgelaten h | оставить дома | | meenemen | Laat de auto vandaag thuis. | Оставь сегодня машину дома.
++uitlaten | v liet-uit lieten-uit uitgelaten h | выгуливать; проводить до двери | | binnenlaten | Ik laat de hond uit. | Я выгуливаю собаку.
++weglaten | v liet-weg lieten-weg weggelaten h | убрать, пропустить | | | Dit woord kun je weglaten. | Это слово можно опустить.
++meepraten | v praatte-mee praatten-mee meegepraat h | участвовать в разговоре | over | | Zij kan overal over meepraten. | Она может поддержать любой разговор.
++verleiden | v verleidde verleidden verleid h | соблазнять | tot | | Laat je niet verleiden! | Не поддавайся соблазну!
++paradijs | het paradijzen | рай | in | | Dit strand is een paradijs. | Этот пляж — рай.
++handvol | de - | горсть | | | Er was maar een handvol mensen. | Была только горстка людей.
+@g laten: все значения | Laten
+**1. Оставить:** _Ik laat mijn jas hier._ **Laat maar!** — «Не надо, оставь».
+**2. Позволить:** _Laat hem slapen. Zij laat de kinderen buiten spelen._
+**3. Поручить другому, чтобы сделал он:** _Ik laat mijn fiets maken_ — «мне чинят велосипед». Русское «я починил велосипед (в мастерской)» — именно так.
+**4. Предложение «давай»:** _Laten we gaan! Laten we iets drinken._
+**5. Готовые сочетания:** _laten zien_ — показать, _laten weten_ — сообщить, _laten vallen_ — уронить.
+С _laten_ второй глагол стоит без _te_. В перфекте — два инфинитива: _Ik heb mijn fiets **laten maken**._
+@t
+Значение | Пример | По-русски
+оставить | Laat het licht aan. | Оставь свет.
+позволить | Laat mij het doen. | Дай я сделаю.
+поручить | Ik laat mijn haar knippen. | Я стригусь (у мастера).
+давай | Laten we beginnen. | Давай начнём.
+показать | Laat eens zien! | Покажи-ка!
+@e
+Laten we vanavond thuis eten. = Давай сегодня поужинаем дома.
+Ik laat morgen mijn fiets maken. = Завтра я отдам велосипед в ремонт.
+Laat je me weten hoe laat je komt? = Сообщишь мне, во сколько придёшь?
+Hij heeft zijn telefoon laten vallen. = Он уронил телефон.
+@f
+«Ik maak mijn fiets» значит, что вы чините сами. Если чинит мастер: _Ik **laat** mijn fiets **maken**._
+@x
+c| ___ we naar huis gaan! (давай) | *Laten / Laat / Laten wij te | «Давай» → Laten we + инфинитив.
+c| Ik ___ mijn haar knippen. (у мастера) | *laat / maak / doe | Делает другой → laten.
+c| Kun je mij de foto laten ___? (показать) | *zien / kijken / te zien | Показать → laten zien, без te.
+c| Laat hem ___, hij is moe. | *slapen / te slapen / slaapt | После laten — инфинитив без te.
+c| Ik heb mijn fiets ___. | *laten maken / gelaten maken / laten gemaakt | Перфект: два инфинитива.
+g| ___ we iets drinken! (давай) | Laten | Laten we…
+g| Laat me ___ hoe laat je komt. (сообщи) | weten | Сообщить → laten weten.
+g| Zij heeft het glas laten ___. (уронила) | vallen | Уронить → laten vallen.
+o| Laten we vanavond thuis eten. | Давай сегодня поужинаем дома. | Laten we … инфинитив в конце.
+t| Покажи мне фотографию! | Laat me de foto zien! / Laat mij de foto zien! / Laat me de foto eens zien! / Laat de foto zien! | laten zien.
+@z
+c| Welke zin betekent: de fietsenmaker maakt mijn fiets? | *Ik laat mijn fiets maken. / Ik maak mijn fiets. / Ik wil mijn fiets maken. | Делает другой → laten + инфинитив.
+g| Ik ___ de hond binnen. (laten) | laat | ik laat … binnen.
+o| Hij heeft zijn telefoon laten vallen. | Он уронил телефон. | Два инфинитива в конце.
+t| Давай начнём! | Laten we beginnen! | Laten we + инфинитив.
+@d Очки Даана | Даан уронил очки.
+*Daan: O nee, ik heb mijn bril laten vallen! = О нет, я уронил очки!
+Lotte: Laat eens zien. Is hij kapot? = Покажи-ка. Сломались?
+Daan: Ja, helemaal. En zonder bril zie ik niets. = Да, совсем. А без очков я ничего не вижу.
+*Lotte: Je kunt hem laten maken. Er zit een winkel op het plein. = Их можно отдать в ремонт. На площади есть магазин.
+Daan: Je hebt gelijk. Ik ga er meteen naartoe. = Ты права. Сразу туда и пойду.
+Lotte: Laat mij rijden. Jij ziet niets! = Давай я поведу. Ты же ничего не видишь!
+Daan: Goed idee. Zal ik de winkel eerst bellen? = Хорошая мысль. Сначала позвонить в магазин?
+*Lotte: Laat maar, ze zijn tot zes uur open. = Не надо, они открыты до шести.
+Daan: Laten we dan snel gaan! = Тогда поехали скорее!
+@v
+c| Wat is er kapot? | *de bril van Daan / de telefoon van Lotte / de auto | Ik heb mijn bril laten vallen.
+c| Wie rijdt er? | *Lotte / Daan / de fietsenmaker | Laat mij rijden.
+c| Tot hoe laat is de winkel open? | *tot zes uur / tot vijf uur / tot acht uur | Ze zijn tot zes uur open.
+@p
+Waar laat je je haar knippen? = Где ты стрижёшься? | Bij een kapper in het centrum. = У парикмахера в центре.
+Maak je je fiets zelf? = Ты сам чинишь велосипед? | Nee, ik laat hem maken. = Нет, я отдаю его в ремонт.
+Waar ben je bang voor? = Чего ты боишься? | Ik ben bang voor grote honden. = Я боюсь больших собак.
+Wat zullen we vanavond doen? = Что будем делать вечером? | Laten we naar de film gaan. = Давай пойдём в кино.
+@s Напишите другу: что сломалось, где вы это починили, и предложите встретиться. | Hoi Karim! Ik heb gisteren mijn telefoon laten vallen. Hij was kapot, dus ik heb hem meteen laten maken. Nu werkt alles weer. Laten we zaterdag iets drinken. Laat me weten of je kunt! Groetjes, Lotte | Привет, Карим! Вчера я уронила телефон. Он сломался, и я сразу отдала его в ремонт. Теперь всё снова работает. Давай в субботу чего-нибудь выпьем. Дай знать, можешь ли! Привет, Лотте
+
+@dag 4 | В магазине одежды | In de kledingwinkel
+@w
+kleren | de mv | одежда | | | Ik heb nieuwe kleren nodig. | Мне нужна новая одежда.
+broek | de broeken | брюки | | | Deze broek is te lang. | Эти брюки слишком длинные.
+rok | de rokken | юбка | | | Zij draagt een korte rok. | На ней короткая юбка.
+jas | de jassen | куртка, пальто | | | Trek je jas aan, het is koud. | Надень куртку, холодно.
+jurk | de jurken | платье | | | Wat een mooie jurk! | Какое красивое платье!
+hemd | het hemden | майка; рубашка | | | Onder zijn trui draagt hij een hemd. | Под свитером у него майка.
+overhemd | het overhemden | мужская рубашка | | | Hij zoekt een wit overhemd. | Он ищет белую рубашку.
+schoen | de schoenen | ботинок, туфля | | | Mijn schoenen zijn nat. | Мои ботинки мокрые.
+sok | de sokken | носок | | | Ik kan mijn andere sok niet vinden. | Не могу найти второй носок.
+laars | de laarzen | сапог | | | In de regen draag ik laarzen. | В дождь я ношу сапоги.
+muts | de mutsen | шапка | | | Zet je muts op! | Надень шапку!
+hoed | de hoeden | шляпа | | | Opa draagt altijd een hoed. | Дедушка всегда носит шляпу.
+pet | de petten | кепка | | | De jongen heeft een rode pet. | У мальчика красная кепка.
+dragen | v droeg droegen gedragen h | носить, нести | | | Zij draagt vandaag een jurk. | Сегодня она в платье.
+aantrekken | v trok-aan trokken-aan aangetrokken h | надевать | | uittrekken | Wat trek jij vanavond aan? | Что ты наденешь вечером?
+aandoen | v deed-aan deden-aan aangedaan h | надеть; включить | | uitdoen | Doe je jas aan! | Надень куртку!
+uitdoen | v deed-uit deden-uit uitgedaan h | снять; выключить | | aandoen | Doe het licht uit. | Выключи свет.
++kous | de kousen | чулок | | | Oma draagt warme kousen. | Бабушка носит тёплые чулки.
+@g om … te и hoeven | Om te, hoeven te
+**om … te + инфинитив** — «чтобы» (цель): _Ik ga naar de stad **om** een jas **te kopen**._ Всё остальное стоит между _om_ и _te_.
+Ещё после прилагательных: _Het is leuk **om te** winkelen. Te duur **om te** kopen._
+Отделяемая приставка: _om je jas aan **te** trekken_.
+**hoeven** — «не нужно», только с отрицанием, и с **te**: _Je **hoeft** niet **te** wachten. Je hoeft geen jas aan te trekken._ Утверждение — _moeten_ без _te_: _Je moet wachten._
+С _te_ без _om_: _proberen te, beginnen te, zonder te, zitten te_.
+Без _te_: _kunnen, moeten, mogen, willen, zullen, gaan, laten, zien, horen_.
+@t
+Смысл | Пример | te?
+цель | om brood te kopen | om … te
+нужно | Je moet komen. | без te
+не нужно | Je hoeft niet te komen. | te
+пытаться | Ik probeer te slapen. | te
+идти делать | Ik ga slapen. | без te
+@e
+Ik kom om je te helpen. = Я пришёл, чтобы тебе помочь.
+Je hoeft vandaag niet te werken. = Сегодня тебе не нужно работать.
+Het is te warm om een jas te dragen. = Слишком тепло, чтобы носить куртку.
+Hij ging weg zonder iets te zeggen. = Он ушёл, ничего не сказав.
+@f
+«Не нужно» переводят как «niet moeten». Но _Je moet niet komen_ — «тебе не следует приходить». «Не нужно» — _Je **hoeft niet te** komen._
+@x
+c| Ik ga naar de winkel ___ een jas te kopen. | *om / voor / zodat | Цель → om … te.
+c| Je hoeft niet ___. | *te wachten / wachten / om wachten | hoeven + te.
+c| Je moet even ___. | *wachten / te wachten / om te wachten | moeten без te.
+c| Je ___ geen jas aan te trekken. (не нужно) | *hoeft / moet / mag | Не нужно → hoeven, есть te.
+c| Het is te duur om ___. | *te kopen / kopen / kopen te | te … om te.
+c| Hij ging weg zonder iets ___. | *te zeggen / zeggen / gezegd | zonder … te.
+g| Ik kom om je ___ helpen. | te | om … te + инфинитив.
+m| Скажите «не нужно»: _Je moet betalen._ | Je hoeft niet te betalen. | moeten → niet hoeven te.
+o| Ik ga naar de stad om schoenen te kopen. | Я еду в город, чтобы купить обувь. | om … te + инфинитив в конце.
+t| Тебе не нужно ждать. | Je hoeft niet te wachten. / Jij hoeft niet te wachten. | niet hoeven te.
+@z
+c| Trek je jas ___, het is koud! | *aan / op / uit | aantrekken — надевать.
+m| Скажите «не нужно»: _Je moet vandaag werken._ | Je hoeft vandaag niet te werken. | moeten → niet hoeven te.
+o| Het is leuk om nieuwe kleren te kopen. | Приятно покупать новую одежду. | leuk om … te.
+t| Я ищу белую рубашку. | Ik zoek een wit overhemd. | het overhemd → een wit overhemd.
+@d В магазине одежды | София ищет платье на праздник.
+Verkoper: Kan ik u helpen? = Вам помочь?
+*Sofia: Ja, ik zoek een jurk om naar een feest te gaan. = Да, я ищу платье для праздника.
+Verkoper: Welke maat heeft u? = Какой у вас размер?
+Sofia: Maat achtendertig, denk ik. = Думаю, тридцать восьмой.
+Verkoper: Deze blauwe misschien? = Может быть, вот это синее?
+*Sofia: Mooi! Mag ik hem even passen? = Красивое! Можно примерить?
+Verkoper: Natuurlijk, de paskamer is achterin. = Конечно, примерочная в глубине зала.
+Sofia: Hij is een beetje te groot. Heeft u hem ook kleiner? = Немного великовато. А поменьше есть?
+*Verkoper: Ja, hier is maat zesendertig. U hoeft niet te wachten. = Да, вот тридцать шестой. Ждать не нужно.
+Sofia: Deze zit perfect. Kan ik hem ruilen als het nodig is? = Это сидит отлично. Если что, можно обменять?
+Verkoper: Ja, met de bon, binnen veertien dagen. = Да, с чеком, в течение четырнадцати дней.
+@v
+c| Waarom zoekt Sofia een jurk? | *om naar een feest te gaan / om te werken / om op reis te gaan | Een jurk om naar een feest te gaan.
+c| Welke maat neemt ze? | *36 / 38 / 40 | Hier is maat zesendertig.
+c| Hoe lang kan ze de jurk ruilen? | *14 dagen / 40 dagen / 4 dagen | Binnen veertien dagen.
+@p
+Wat draag je vandaag? = Что на тебе сегодня? | Ik draag een blauwe broek en een witte trui. = На мне синие брюки и белый свитер.
+Welke maat schoenen heb je? = Какой у тебя размер обуви? | Ik heb maat tweeënveertig. = У меня сорок второй.
+Waarom ga je naar de stad? = Зачем ты едешь в город? | Om een nieuwe jas te kopen. = Чтобы купить новую куртку.
+Wat hoef je in het weekend niet te doen? = Что тебе не нужно делать в выходные? | Ik hoef niet vroeg op te staan. = Мне не нужно рано вставать.
+@s Опишите, что вы носите на работу, дома и на праздник. 4–5 предложений. Используйте om … te и hoeven. | Op mijn werk draag ik een broek en een overhemd. Thuis hoef ik geen nette kleren te dragen. Dan trek ik een oude trui aan. Morgen ga ik naar de stad om nieuwe schoenen te kopen. Ik heb ze nodig voor een feest. | На работе я ношу брюки и рубашку. Дома не нужно носить нарядную одежду. Тогда я надеваю старый свитер. Завтра поеду в город, чтобы купить новые туфли. Они нужны мне для праздника.
+
+@dag 5 | Праздник | Een feest
+@w
+verjaardag | de verjaardagen | день рождения | voor, op | | Mijn verjaardag is in mei. | Мой день рождения в мае.
+jarig | adj | именинник; jarig zijn — праздновать день рождения | | | Wie is er vandaag jarig? | У кого сегодня день рождения?
+trakteren | v trakteerde trakteerden getrakteerd h | угощать | op | | Zij trakteert op taart. | Она угощает тортом.
+slagroom | de - | взбитые сливки | met | | Appeltaart met slagroom, graag. | Яблочный пирог со сливками, пожалуйста.
+spelen | v speelde speelden gespeeld h | играть | met | | De kinderen spelen buiten. | Дети играют на улице.
+vol | adj | полный | van | leeg | De kamer is vol mensen. | Комната полна людей.
+volgend | adj | следующий | | vorig | Volgende week ben ik vrij. | На следующей неделе я свободен.
+immers | adv | ведь | | | Wij hebben tijd, het is immers zondag. | У нас есть время, сегодня ведь воскресенье.
+blij | adj | радостный, рад | met | verdrietig | Ik ben blij met het cadeau. | Я рад подарку.
+drukte | de - | суета, толпа | in | rust | Hij houdt niet van drukte. | Он не любит толпу.
+roos | de rozen | роза | | | Hij geeft haar een rode roos. | Он дарит ей красную розу.
+welkom | adj | желанный; Welkom! — Добро пожаловать! | bij, in | | Je bent altijd welkom. | Тебе всегда рады.
+voortaan | adv | впредь, отныне | | | Voortaan kom ik op tijd. | Впредь я буду приходить вовремя.
+@g zitten, staan, liggen, lopen te + инфинитив; met z'n drieën | Zitten te, met z'n drieën
+Действие идёт прямо сейчас, и важно, в каком положении человек: **zitten / staan / liggen / lopen + te + инфинитив**.
+_Zij zit te lezen_ — «она (сидит и) читает». _Hij staat te wachten_ — «он (стоит и) ждёт». По-русски глагол положения часто не переводим.
+То же без положения: **aan het + инфинитив + zijn**: _Ik ben aan het koken._
+В перфекте _te_ обычно исчезает, два инфинитива: _Ik heb de hele dag **zitten werken**._
+**Сколько нас:** _met z'n tweeën, met z'n drieën, met z'n vieren, met z'n vijven_ — «вдвоём, втроём…». С «мы» говорят и _met ons drieën_.
+@t
+Глагол | Пример | По-русски
+zitten | Hij zit te eten. | Он сидит и ест.
+staan | Zij staat te praten. | Она стоит и разговаривает.
+liggen | De kat ligt te slapen. | Кошка (лежит и) спит.
+lopen | Hij loopt te zingen. | Он ходит и поёт.
+aan het | Ik ben aan het koken. | Я готовлю.
+@e
+De gasten zitten in de tuin te praten. = Гости сидят в саду и разговаривают.
+Oma staat in de keuken te koken. = Бабушка готовит на кухне.
+We zijn met z'n zessen. = Нас шестеро.
+Ik heb een uur staan wachten. = Я прождал (стоя) час.
+@f
+Пропускают _te_: «Hij zit lezen». В настоящем времени _te_ обязательно: _Hij zit **te** lezen._
+@x
+c| Zij zit een boek ___. | *te lezen / lezen / leest | zitten + te + инфинитив.
+c| Hij ___ op de bus te wachten. (стоит) | *staat / ligt / is | Стоит и ждёт → staan te.
+c| De hond ___ te slapen. (лежит) | *ligt / staat / zit | Лежит и спит → liggen te.
+c| Ik ben ___ koken. | *aan het / te / om te | aan het + инфинитив.
+c| Wij gaan ___ op vakantie. (втроём) | *met z'n drieën / met drie / in drie | Втроём → met z'n drieën.
+g| Oma zit ___ slapen. | te | zitten te.
+g| Wij zijn met z'n ___. (вдвоём) | tweeën | twee → tweeën.
+m| Перестройте с _zitten te_: _Hij leest._ | Hij zit te lezen. | zitten te + инфинитив.
+o| De gasten staan in de tuin te praten. | Гости стоят в саду и разговаривают. | te praten — в самый конец.
+t| Она стоит и ждёт. | Zij staat te wachten. / Ze staat te wachten. | staan te.
+@z
+c| Ik heb de hele dag ___. | *zitten werken / zitten te gewerkt / gezeten werken | Перфект: два инфинитива.
+m| Перестройте с _liggen te_: _De poes slaapt._ | De poes ligt te slapen. | liggen te + инфинитив.
+g| We eten vanavond met z'n ___. (вчетвером) | vieren | vier → vieren.
+t| Дети играют на улице. | De kinderen spelen buiten. / De kinderen zijn buiten aan het spelen. / De kinderen zijn aan het buitenspelen. | Можно просто настоящее время.
+@d Праздник в саду | Лотте сегодня именинница.
+*Karim: Gefeliciteerd met je verjaardag! Wat een drukte. = С днём рождения! Сколько народу!
+Lotte: Ja, we zijn met z'n twintigen. Welkom! = Да, нас двадцать человек. Добро пожаловать!
+Karim: Hier, rozen voor jou. = Вот, розы для тебя.
+Lotte: Wat mooi! Ik ben er heel blij mee. = Какие красивые! Я очень рада.
+Karim: Waar is Daan? = А где Даан?
+*Lotte: Die staat in de keuken slagroom te kloppen. = На кухне, взбивает сливки.
+Karim: En Els? = А Элс?
+*Lotte: Die zit in de tuin met de kinderen te spelen. = Сидит в саду и играет с детьми.
+Karim: Zal ik iets doen? = Мне чем-нибудь помочь?
+Lotte: Ja, eet taart! Je hoeft vandaag niet te werken. = Да, ешь торт! Сегодня работать не нужно.
+@v
+c| Wie is er jarig? | *Lotte / Daan / Karim | Karim feliciteert Lotte.
+c| Wat krijgt Lotte van Karim? | *rozen / een boek / taart | Hier, rozen voor jou.
+c| Waar is Els? | *in de tuin / in de keuken / thuis | Die zit in de tuin.
+@p
+Wat ben je nu aan het doen? = Что ты сейчас делаешь? | Ik zit Nederlands te leren. = Сижу учу нидерландский.
+Met z'n hoevelen zijn jullie thuis? = Сколько вас дома? | We zijn met z'n vieren. = Нас четверо.
+Wat krijg je graag voor je verjaardag? = Что ты любишь получать на день рождения? | Een goed boek of bloemen. = Хорошую книгу или цветы.
+Waar ben je blij mee? = Чему ты рад? | Ik ben blij met mijn nieuwe werk. = Я рад своей новой работе.
+@s Опишите праздник: кто пришёл, кто что делает прямо сейчас. 5 предложений с zitten te, staan te, liggen te. | Vandaag is mijn zus jarig. We zijn met z'n tienen. Mijn vader staat in de keuken te koken. Oma zit op de bank te praten. De kinderen spelen in de tuin en de hond ligt onder de tafel te slapen. Het is heel gezellig. | Сегодня у моей сестры день рождения. Нас десять человек. Папа готовит на кухне. Бабушка сидит на диване и разговаривает. Дети играют в саду, а собака спит под столом. Очень уютно.

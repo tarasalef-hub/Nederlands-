@@ -1,0 +1,414 @@
+@les 8 | Сравнения и причины | Vergelijken en uitleggen | 130
+@dag 1 | Почему и когда | Omdat, als, toen
+@w
+omdat | conj | потому что | | | Ik blijf thuis, omdat ik ziek ben. | Я остаюсь дома, потому что болею.
+als | conj | если; когда; как (при сравнении) | | | Als het regent, neem ik de bus. | Если идёт дождь, я еду на автобусе.
+toen | conj | когда (один раз в прошлом); тогда | | | Toen ik klein was, woonde ik in een dorp. | Когда я был маленьким, я жил в деревне.
+terwijl | conj | в то время как, пока | | | Zij kookt, terwijl hij de krant leest. | Она готовит, а он в это время читает газету.
+hoewel | conj | хотя | | | Hij werkt, hoewel hij moe is. | Он работает, хотя устал.
+voordat | conj | прежде чем, до того как | | nadat | Ik ontbijt voordat ik wegga. | Я завтракаю, прежде чем уйти.
+zodra | conj | как только | | | Ik bel je zodra ik thuis ben. | Я позвоню тебе, как только буду дома.
+zodat | conj | так что; чтобы | | | Praat langzaam, zodat ik je begrijp. | Говори медленно, чтобы я тебя понял.
+sinds | conj | с тех пор как; с (какого-то времени) | | | Sinds ik hier woon, fiets ik elke dag. | С тех пор как я здесь живу, я каждый день езжу на велосипеде.
+wanneer | adv | когда | | | Wanneer kom je naar huis? | Когда ты придёшь домой?
+vergeten | v vergat vergaten vergeten hz | забывать | | onthouden | Ik ben zijn naam vergeten. | Я забыл его имя.
+trouwen | v trouwde trouwden getrouwd z | жениться, выходить замуж | met | scheiden | Zij trouwt met een Nederlander. | Она выходит замуж за нидерландца.
+verhuizen | v verhuisde verhuisden verhuisd z | переезжать | naar | | Wij verhuizen naar Utrecht. | Мы переезжаем в Утрехт.
+zorgen | v zorgde zorgden gezorgd h | заботиться | voor | | Zij zorgt voor haar moeder. | Она заботится о маме.
+wakker | adj | не спящий, проснувшийся | | | Ben je al wakker? | Ты уже проснулся?
++zorg | de zorgen | забота, уход; zorgen — тревоги | voor, over | | Maak je geen zorgen! | Не беспокойся!
++terugkeren | v keerde-terug keerden-terug teruggekeerd z | возвращаться | naar | weggaan | Hij keert nooit meer terug. | Он больше никогда не вернётся.
++vestigen | v vestigde vestigden gevestigd h | zich vestigen — поселиться, обосноваться | in | | Zij vestigen zich in Leiden. | Они поселяются в Лейдене.
+@g Придаточные: глагол в конец | Bijzinnen
+После союзов _omdat, dat, als, toen, terwijl, hoewel, voordat, zodra, zodat_ **спрягаемый глагол уходит в самый конец**: _Ik blijf thuis, omdat ik ziek **ben**._
+Отделяемый глагол снова пишется вместе: _Ik ben moe, omdat ik vroeg **opsta**._
+Если придаточное стоит первым, главное начинается с глагола: _Als het regent, **blijf** ik thuis._
+**want** и **omdat** — оба «потому что», но после _want_ порядок обычный: _want ik ben ziek_.
+**toen** — когда один раз в прошлом. **als** — если или каждый раз, когда. **wanneer** — вопрос «когда?».
+@t
+Союз | Значение | Пример
+omdat | потому что | omdat ik moe ben
+dat | что | Ik denk dat hij komt.
+als | если, когда | als je tijd hebt
+toen | когда (в прошлом) | toen ik klein was
+terwijl | в то время как | terwijl zij slaapt
+hoewel | хотя | hoewel het regent
+@e
+Ik kom niet, omdat ik moet werken. = Я не приду, потому что должен работать.
+Toen ik wakker werd, was het al licht. = Когда я проснулся, было уже светло.
+Als je klaar bent, gaan we eten. = Когда ты закончишь, мы будем есть.
+Ik denk dat zij het vergeten is. = Я думаю, что она это забыла.
+@f
+Ставят глагол как в русском: «omdat ik ben ziek». После _omdat_ глагол — последний: _omdat ik ziek ben_.
+@x
+c| Ik ga naar bed, omdat ___. | *ik moe ben / ik ben moe / ben ik moe | После omdat глагол в конце.
+c| Ik ga naar bed, want ___. | *ik ben moe / ik moe ben / ben ik moe | После want порядок обычный.
+c| ___ ik klein was, woonde ik in een dorp. | *Toen / Als / Wanneer | Один период в прошлом → toen.
+c| ___ het morgen regent, blijven we thuis. | *Als / Toen / Omdat | Условие «если» → als.
+c| Als je tijd hebt, ___ naar de markt. | *gaan we / we gaan / we | После придаточного сначала глагол.
+c| Ik ben moe, omdat ik altijd vroeg ___. | *opsta / sta op / op sta | В конце отделяемый глагол пишется вместе.
+g| Hij werkt, ___ hij ziek is. (хотя) | hoewel | hoewel — «хотя».
+g| Ik denk ___ zij morgen komt. (что) | dat | dat — «что».
+o| Ik blijf thuis omdat ik ziek ben. | Я остаюсь дома, потому что болею. | Глагол ben — в самый конец.
+t| Я думаю, что он дома. | Ik denk dat hij thuis is. | После dat глагол в конце.
+@z
+c| Ik bel je ___ ik thuis ben. (как только) | *zodra / hoewel / terwijl | Как только → zodra.
+g| Ik ontbijt ___ ik wegga. (прежде чем) | voordat | voordat — «прежде чем».
+o| Als het regent neem ik de bus. | Если идёт дождь, я еду на автобусе. | regent — конец придаточного, neem — начало главного.
+t| Я учу нидерландский, потому что живу здесь. | Ik leer Nederlands omdat ik hier woon. / Ik leer Nederlands, want ik woon hier. | omdat → глагол в конце, want → обычный порядок.
+@d Почему ты переезжаешь? | Карим рассказывает Элс новость.
+*Karim: Els, ik heb nieuws. Ik ga verhuizen! = Элс, у меня новость. Я переезжаю!
+Els: Echt? Waarom? = Правда? Почему?
+*Karim: Omdat ik een nieuwe baan heb in Utrecht. = Потому что у меня новая работа в Утрехте.
+Els: Wat goed! En wanneer ga je? = Здорово! И когда?
+Karim: Zodra ik een woning vind. = Как только найду квартиру.
+Els: Toen ik verhuisde, hielp iedereen mee. = Когда я переезжала, все помогали.
+*Karim: Kun jij mij ook helpen, als je tijd hebt? = Ты мне тоже поможешь, если будет время?
+Els: Natuurlijk! Hoewel ik het jammer vind dat je weggaat. = Конечно! Хотя мне жаль, что ты уезжаешь.
+Karim: Ik kom vaak terug, dat beloof ik. = Я буду часто приезжать, обещаю.
+@v
+c| Waarom verhuist Karim? | *omdat hij een nieuwe baan heeft / omdat hij gaat trouwen / omdat zijn huis te klein is | Omdat ik een nieuwe baan heb in Utrecht.
+c| Wanneer gaat hij? | *zodra hij een woning vindt / morgen / volgend jaar | Zodra ik een woning vind.
+c| Wat vindt Els jammer? | *dat Karim weggaat / dat zij moet helpen / dat Utrecht duur is | Zij vindt het jammer dat Karim weggaat.
+@p
+Waarom leer je Nederlands? = Почему ты учишь нидерландский? | Omdat ik in Nederland woon en werk. = Потому что я живу и работаю в Нидерландах.
+Wat doe je als het regent? = Что ты делаешь, если идёт дождь? | Als het regent, blijf ik lekker thuis. = Если идёт дождь, я остаюсь дома.
+Waar woonde je toen je klein was? = Где ты жил, когда был маленьким? | Toen ik klein was, woonde ik in een dorp. = Когда я был маленьким, я жил в деревне.
+Wat doe je voordat je naar bed gaat? = Что ты делаешь перед сном? | Voordat ik naar bed ga, lees ik een boek. = Перед сном я читаю книгу.
+@s Напишите, почему вы живёте там, где живёте: 5 предложений с omdat, toen, als, hoewel. | Ik woon in Leiden omdat mijn werk hier is. Toen ik hier kwam, kende ik niemand. Nu heb ik veel vrienden. Als het mooi weer is, fietsen we samen. Hoewel het vaak regent, woon ik hier graag. | Я живу в Лейдене, потому что здесь моя работа. Когда я приехал, я никого не знал. Теперь у меня много друзей. В хорошую погоду мы вместе катаемся на велосипедах. Хотя часто идёт дождь, мне нравится здесь жить.
+
+@dag 2 | Я не знаю, где | Ik weet niet waar
+@w
+probleem | het problemen | проблема | met | | Dat is geen probleem. | Это не проблема.
+afspreken | v sprak-af spraken-af afgesproken h | договариваться о встрече | met | | Zullen we morgen afspreken? | Встретимся завтра?
+kopen | v kocht kochten gekocht h | покупать | bij, van | verkopen | Zij koopt een nieuwe fiets. | Она покупает новый велосипед.
+verkopen | v verkocht verkochten verkocht h | продавать | aan | kopen | Hij verkoopt zijn auto. | Он продаёт свою машину.
+verhuren | v verhuurde verhuurden verhuurd h | сдавать в аренду | aan | huren | Zij verhuren een kamer. | Они сдают комнату.
+verdienen | v verdiende verdienden verdiend h | зарабатывать; заслуживать | met | | Hij verdient genoeg. | Он зарабатывает достаточно.
+werk | het - | работа | naar, op | | Zij heeft leuk werk. | У неё интересная работа.
+voorstellen | v stelde-voor stelden-voor voorgesteld h | представлять; предлагать | aan | | Mag ik mijn vrouw voorstellen? | Разрешите представить мою жену?
+overal | adv | везде | | nergens | Ik heb overal gezocht. | Я везде искал.
+pas | adv | только, лишь; недавно | | al | Het is pas acht uur. | Сейчас только восемь.
+genoeg | adv | достаточно | van | | Wij hebben genoeg brood. | У нас достаточно хлеба.
+klaar | adj | готовый; закончивший | met, voor | | Het eten is klaar! | Еда готова!
+duidelijk | adj | понятный, ясный | | onduidelijk | Is alles duidelijk? | Всё понятно?
+jammer | adj | жаль | | gelukkig | Wat jammer dat je niet komt! | Как жаль, что ты не придёшь!
++onduidelijk | adj | непонятный, неясный | | duidelijk | De brief is onduidelijk. | Письмо непонятное.
++werkloos | adj werkloze | безработный | | | Mijn buurman is werkloos. | Мой сосед безработный.
++ogenblik | het ogenblikken | мгновение | | | Een ogenblik, alstublieft. | Одну минуту, пожалуйста.
+@g Косвенные вопросы | Indirecte vragen
+Вопрос внутри предложения — это тоже придаточное, и **глагол уходит в конец**: _Waar woont hij? → Ik weet niet waar hij **woont**._
+С вопросительным словом оно и служит союзом: _wie, wat, waar, wanneer, hoe, waarom, hoeveel, welke_.
+Если вопрос без вопросительного слова, ставим **of** — «ли»: _Komt hij? → Ik weet niet **of** hij komt._
+Так звучит вежливее: _Weet u waar het station is? Kunt u mij vertellen hoe laat de trein gaat?_
+В конце ставим вопросительный знак, только если вся фраза — вопрос.
+@t
+Прямой вопрос | Косвенный вопрос
+Waar woont hij? | Ik weet niet waar hij woont.
+Hoe laat is het? | Weet je hoe laat het is?
+Wat kost dat? | Kunt u zeggen wat dat kost?
+Komt zij? | Ik weet niet of zij komt.
+Heeft hij werk? | Zij vraagt of hij werk heeft.
+@e
+Weet je wanneer de winkel opengaat? = Ты знаешь, когда откроется магазин?
+Ik vraag me af waarom hij niet belt. = Интересно, почему он не звонит.
+Zij vraagt of je genoeg geld hebt. = Она спрашивает, хватает ли тебе денег.
+Kunt u mij vertellen waar de bank is? = Вы не скажете, где банк?
+@f
+Путают _of_ и _als_: «Ik weet niet als hij komt». Русское «ли» — это всегда _of_: _Ik weet niet **of** hij komt._
+@x
+c| Ik weet niet waar ___. | *hij woont / woont hij / hij wonen | Косвенный вопрос: глагол в конце.
+c| Weet u hoe laat ___? | *het is / is het / is | Глагол is — в конец.
+c| Ik weet niet ___ hij komt. (придёт ли) | *of / als / dat | «ли» → of.
+c| Zij vraagt ___ dat kost. (сколько) | *hoeveel / hoe / of | Сколько → hoeveel.
+c| Kunt u zeggen ___ het station is? | *waar / wie / of | Место → waar.
+m| Начните с _Ik weet niet_: _Waar is mijn bril?_ | Ik weet niet waar mijn bril is. | is — в самый конец.
+m| Начните с _Weet jij_: _Komt Els?_ | Weet jij of Els komt? | Нет вопросительного слова → of.
+m| Начните с _Ik weet niet_: _Wat wil zij?_ | Ik weet niet wat zij wil. | wil — в самый конец.
+o| Ik weet niet waarom hij zijn auto verkoopt. | Я не знаю, почему он продаёт машину. | verkoopt — в самый конец.
+t| Ты знаешь, где он работает? | Weet je waar hij werkt? / Weet jij waar hij werkt? | werkt — в конец.
+@z
+c| Ik vraag me af ___ dat waar is. (правда ли) | *of / als / dan | «ли» → of.
+m| Начните с _Weet u_: _Hoe laat gaat de trein?_ | Weet u hoe laat de trein gaat? | gaat — в конец.
+o| Zij vraagt of het eten klaar is. | Она спрашивает, готова ли еда. | of … is в конце.
+t| Я не знаю, придёт ли она. | Ik weet niet of zij komt. / Ik weet niet of ze komt. | «ли» → of, глагол в конце.
+@d Звонок о комнате | София звонит по объявлению.
+Sofia: Goedemiddag, u spreekt met Sofia. Verhuurt u een kamer? = Добрый день, это София. Вы сдаёте комнату?
+Meneer: Ja, dat klopt. Zoekt u iets voor uzelf? = Да, верно. Ищете для себя?
+*Sofia: Ja. Mag ik vragen wat de kamer kost? = Да. Можно узнать, сколько стоит комната?
+Meneer: Zeshonderd euro per maand. = Шестьсот евро в месяц.
+*Sofia: En weet u of er een supermarkt in de buurt is? = А не знаете, есть ли рядом супермаркет?
+Meneer: Ja hoor, op vijf minuten lopen. = Да, в пяти минутах ходьбы.
+Sofia: Kunt u ook zeggen wanneer ik kan komen kijken? = А скажете, когда можно прийти посмотреть?
+Meneer: Zullen we morgen om vier uur afspreken? = Договоримся на завтра, на четыре?
+*Sofia: Goed. Ik weet alleen niet waar het precies is. = Хорошо. Только я не знаю, где это точно.
+Meneer: Geen probleem, ik stuur u het adres. = Не проблема, я пришлю вам адрес.
+@v
+c| Wat doet de meneer? | *Hij verhuurt een kamer. / Hij koopt een huis. / Hij verkoopt een fiets. | Verhuurt u een kamer? – Ja, dat klopt.
+c| Hoeveel kost de kamer? | *600 euro / 500 euro / 700 euro | Zeshonderd euro per maand.
+c| Wanneer spreken ze af? | *morgen om vier uur / vandaag om vier uur / morgen om vijf uur | Zullen we morgen om vier uur afspreken?
+@p
+Weet je hoe laat het is? = Ты знаешь, который час? | Ja, het is pas half negen. = Да, сейчас только половина девятого.
+Weet u waar de bank is? = Вы не знаете, где банк? | Ja, naast de supermarkt. = Да, рядом с супермаркетом.
+Wat voor werk doe je? = Кем ты работаешь? | Ik werk in een winkel. Ik verkoop fietsen. = Я работаю в магазине. Продаю велосипеды.
+Weet je al wat je morgen gaat doen? = Ты уже знаешь, что будешь делать завтра? | Nee, ik weet het nog niet. = Нет, ещё не знаю.
+@s Напишите вежливое сообщение хозяину комнаты: задайте 4 вопроса косвенно (Kunt u zeggen…, Ik wil graag weten…). | Goedemiddag! Ik zoek een kamer. Kunt u zeggen hoeveel de kamer kost? Ik wil graag weten of er een keuken is. Weet u ook wanneer ik kan komen kijken? Ik weet nog niet waar het huis precies is. Met vriendelijke groet, Sofia | Добрый день! Я ищу комнату. Не скажете, сколько она стоит? Хотела бы знать, есть ли кухня. Когда можно прийти посмотреть? Я пока не знаю, где точно находится дом. С уважением, София
+
+@dag 3 | Люди и места | Mensen en plaatsen
+@w
+koning | de koningen | король | van | | De koning woont in Den Haag. | Король живёт в Гааге.
+koningin | de koninginnen | королева | van | | De koningin geeft hem een hand. | Королева пожимает ему руку.
+groep | de groepen | группа | in | | Onze groep is klein. | Наша группа маленькая.
+boerderij | de boerderijen | ферма | op | | Zij wonen op een oude boerderij. | Они живут на старой ферме.
+boerin | de boerinnen | фермерша | | boer | De boerin verkoopt kaas en eieren. | Фермерша продаёт сыр и яйца.
+inwoner | de inwoners | житель | van | | Het dorp heeft duizend inwoners. | В деревне тысяча жителей.
+toerist | de toeristen | турист | | | In de zomer zijn er veel toeristen. | Летом много туристов.
+streek | de streken | местность, край | in | | Dit is een mooie streek. | Это красивые места.
+opa | de opa's | дедушка | | oma | Mijn opa vertelt graag verhalen. | Мой дедушка любит рассказывать истории.
+vriendin | de vriendinnen | подруга | van | vriend | Mijn vriendin komt uit Polen. | Моя подруга из Польши.
+bank | de banken | банк; диван, скамейка | naar, op | | Ik zit op de bank. | Я сижу на диване.
+suiker | de - | сахар | in | | Drink je koffie met suiker? | Ты пьёшь кофе с сахаром?
+nieuws | het - | новость, новости | over | | Heb je het nieuws gehoord? | Ты слышал новость?
++leeuwin | de leeuwinnen | львица | | leeuw | De leeuwin zorgt voor haar jongen. | Львица заботится о детёнышах.
++wolvin | de wolvinnen | волчица | | wolf | De wolvin loopt alleen door het bos. | Волчица идёт одна по лесу.
++matroos | de matrozen | матрос | op | | De matroos werkt op een grote boot. | Матрос работает на большом корабле.
++kop | de koppen | чашка; голова (животного) | | | Wil je een kop koffie? | Хочешь чашку кофе?
+@g die и dat: «который» | Betrekkelijke voornaamwoorden
+Русское «который» зависит от артикля:
+**de**-слова и всё множественное число → **die**: _de man **die** daar staat; de kinderen **die** spelen_.
+**het**-слова в единственном числе → **dat**: _het huis **dat** te koop is_.
+Глагол — в конце придаточного: _De vriendin die ik gisteren **zag**, komt uit Polen._
+После _alles, iets, niets_ ставят **wat**: _alles wat ik weet_.
+О человеке с предлогом — **wie**: _de vrouw met wie ik werk_. О месте — **waar**: _het dorp waar ik woon_.
+Женские формы часто на _-in_ и всегда с _de_: _boer — boerin, koning — koningin, vriend — vriendin_.
+@t
+Слово | «который» | Пример
+de man | die | de man die belt
+het kind | dat | het kind dat huilt
+de kinderen | die | de kinderen die spelen
+alles, iets, niets | wat | alles wat je zegt
+человек + предлог | wie | de vriend met wie ik reis
+место | waar | de stad waar ik woon
+@e
+De boerin die kaas verkoopt, woont hier vlakbij. = Фермерша, которая продаёт сыр, живёт здесь рядом.
+Het boek dat ik lees, is spannend. = Книга, которую я читаю, захватывающая.
+De toeristen die in ons hotel zitten, komen uit Spanje. = Туристы, которые живут в нашей гостинице, из Испании.
+Dit is de streek waar mijn opa woonde. = Это места, где жил мой дедушка.
+@f
+По-русски выбираем по роду и падежу, и рука тянется к _die_ для людей. Но _kind_ и _meisje_ — het-слова: _het meisje **dat** daar loopt_.
+@x
+c| De man ___ daar staat, is mijn opa. | *die / dat / wat | de man → die.
+c| Het huis ___ zij kopen, is oud. | *dat / die / wie | het huis → dat.
+c| De boeken ___ ik lees, zijn spannend. | *die / dat / wat | Множественное → die.
+c| Het meisje ___ daar loopt, is mijn zus. | *dat / die / wie | het meisje → dat.
+c| Alles ___ hij zegt, is waar. | *wat / die / dat | После alles → wat.
+c| De vriendin met ___ ik werk, komt uit Polen. | *wie / die / dat | Человек + предлог → wie.
+c| Het dorp ___ ik woon, is klein. (где) | *waar / wat / die | Место → waar.
+g| De groep ___ hier zit, komt uit Leiden. | die | de groep → die.
+o| Dit is het boek dat ik zoek. | Это книга, которую я ищу. | het boek → dat, глагол в конце.
+t| Женщина, которая звонит, — моя соседка. | De vrouw die belt, is mijn buurvrouw. | de vrouw → die.
+@z
+g| Het kind ___ huilt, heeft honger. | dat | het kind → dat.
+c| De koning en de koningin ___ in Den Haag wonen, hebben drie dochters. | *die / dat / wat | Двое → die.
+c| Is er iets ___ je niet begrijpt? | *wat / die / wie | После iets → wat.
+t| Город, где я живу, красивый. | De stad waar ik woon, is mooi. | Место → waar, глагол в конце.
+@d Старые фотографии | Элс показывает Лотте альбом.
+Lotte: Wie is die man die naast het paard staat? = Кто этот мужчина, который стоит рядом с лошадью?
+*Els: Dat is mijn opa. Hij had een boerderij. = Это мой дедушка. У него была ферма.
+Lotte: En de vrouw die lacht? = А женщина, которая смеётся?
+Els: Mijn oma, een echte boerin. = Моя бабушка, настоящая фермерша.
+*Lotte: Is dit het huis dat hier in het dorp staat? = Это тот дом, который стоит здесь, в деревне?
+Els: Nee, dat huis is er niet meer. = Нет, того дома больше нет.
+Lotte: En wie is het meisje dat op de bank zit? = А кто девочка, которая сидит на скамейке?
+*Els: Dat ben ik! Met de vriendin die ik nog elke week zie. = Это я! С подругой, с которой мы до сих пор видимся каждую неделю.
+Lotte: Wat leuk! Alles wat je vertelt, klinkt gezellig. = Как мило! Всё, что ты рассказываешь, звучит так уютно.
+@v
+c| Wie staat naast het paard? | *de opa van Els / de koning / een toerist | Dat is mijn opa.
+c| Waar is het oude huis nu? | *Het is er niet meer. / Het staat in de stad. / Er woont een toerist in. | Dat huis is er niet meer.
+c| Wie ziet Els elke week? | *haar vriendin / haar oma / de boerin | De vriendin die ik nog elke week zie.
+@p
+Wie is je beste vriend of vriendin? = Кто твой лучший друг или подруга? | Dat is een vriendin die ook in Utrecht woont. = Это подруга, которая тоже живёт в Утрехте.
+Wat is een boek dat je mooi vindt? = Какая книга тебе нравится? | Een boek dat ik mooi vind, is „De kleine prins”. = Книга, которая мне нравится, — «Маленький принц».
+Hoeveel inwoners heeft jouw stad? = Сколько жителей в твоём городе? | Mijn stad heeft honderdduizend inwoners. = В моём городе сто тысяч жителей.
+Drink je koffie met suiker? = Ты пьёшь кофе с сахаром? | Nee, zonder suiker, maar met melk. = Нет, без сахара, но с молоком.
+@s Опишите трёх людей или три места, используя die, dat и waar. 4–5 предложений. | De man die naast mij woont, is heel aardig. Hij heeft een hond die nooit blaft. Het huis dat achter ons staat, is leeg. De straat waar wij wonen, is rustig. Dat vind ik prettig. | Мужчина, который живёт рядом со мной, очень приветливый. У него собака, которая никогда не лает. Дом, который стоит за нами, пустой. Улица, где мы живём, тихая. Мне это нравится.
+
+@dag 4 | Лучше и дешевле | Beter en goedkoper
+@w
+best | adj beste | лучший; вполне | | slechtst | Dit is de beste kaas van Nederland. | Это лучший сыр в Нидерландах.
+meest | adv | больше всего, самый; de meeste — большинство | | minst | De meeste mensen fietsen hier. | Большинство людей здесь ездит на велосипеде.
+minder | adv | меньше | dan | meer | Ik werk nu minder. | Я теперь меньше работаю.
+minst | adv | меньше всего; минимум | | meest | Deze is het minst duur. | Этот наименее дорогой.
+liever | adv | охотнее, лучше | dan | | Ik drink liever thee. | Я предпочитаю чай.
+weinig | adv | мало | | veel | Ik heb weinig tijd. | У меня мало времени.
+rijk | adj | богатый | | arm | Zij zijn rijk, maar niet gelukkig. | Они богаты, но не счастливы.
+zelden | adv | редко | | vaak | Hij is zelden ziek. | Он редко болеет.
+uitstekend | adj | отличный | | slecht | Het eten was uitstekend. | Еда была отличная.
+bovendien | adv | к тому же | | | Het is duur en bovendien te klein. | Это дорого и к тому же мало.
+zwaar | adj | тяжёлый | | licht | Die tas is zwaar! | Эта сумка тяжёлая!
+druk | adj | занятой; оживлённый | met | rustig | Het is druk in de stad. | В городе людно.
++volkomen | adv | полностью, совершенно | | | Je hebt volkomen gelijk. | Ты совершенно прав.
+@g Степени сравнения | Vergelijken
+**Сравнительная: + -er:** _klein — kleiner, mooi — mooier_. После _-r_ добавляем _-der_: _duur — duurder, zwaar — zwaarder_.
+**Превосходная: het + -st:** _het kleinst, het duurst_. Перед существительным _-ste_: _de kleinste kamer_.
+«Чем» — **dan**: _Leiden is kleiner **dan** Utrecht._
+Одинаково — **even … als** или **net zo … als**: _Zij is even oud als ik._
+Неправильные: _goed — beter — best; veel — meer — meest; weinig — minder — minst; graag — liever — liefst_.
+После _iets, niets, veel, wat_ прилагательное получает **-s**: _iets moois, niets nieuws, iets beters_.
+@t
+ | сравнительная | превосходная
+klein | kleiner | het kleinst
+groot | groter | het grootst
+duur | duurder | het duurst
+goed | beter | het best
+veel | meer | het meest
+weinig | minder | het minst
+graag | liever | het liefst
+@e
+De trein is sneller dan de bus. = Поезд быстрее автобуса.
+Mijn broer is even groot als ik. = Мой брат такого же роста, как я.
+Dit is de goedkoopste winkel van de stad. = Это самый дешёвый магазин в городе.
+Ik wil iets lekkers eten. = Я хочу съесть что-нибудь вкусное.
+@f
+Говорят «meer duur» по образцу «более дорогой». По-нидерландски — окончание: _duur**der**_. И «чем» после сравнения — _dan_, а не _als_: _duurder **dan**_.
+@x
+g| Utrecht is ___ dan Leiden. (groot) | groter | groot → groter, одно o.
+g| Deze fiets is ___ dan die. (duur) | duurder | После r → -der.
+g| Zijn Nederlands is ___ dan mijn Nederlands. (goed) | beter | goed → beter.
+c| Mijn zus is ouder ___ ik. | *dan / als / dat | После сравнительной → dan.
+c| Hij is even oud ___ ik. | *als / dan / zoals | even … als.
+c| Dit is de ___ kamer van het huis. | *kleinste / kleinst / kleiner | Перед существительным → -ste.
+c| Ik wil iets ___. | *moois / mooi / mooie | iets + -s.
+c| Ik drink graag koffie, maar ik drink ___ thee. | *liever / grager / beter | graag → liever.
+o| De trein is sneller dan de bus. | Поезд быстрее автобуса. | sneller dan.
+t| Моя сумка тяжелее, чем твоя. | Mijn tas is zwaarder dan jouw tas. / Mijn tas is zwaarder dan die van jou. / Mijn tas is zwaarder dan de jouwe. | zwaar → zwaarder dan.
+@z
+g| Ik heb ___ tijd dan jij. (weinig) | minder | weinig → minder.
+c| Dit is ___ boek van allemaal. | *het mooiste / de mooiste / mooiste | het boek → het mooiste.
+c| Er is niets ___ in de krant. | *nieuws / nieuw / nieuwe | niets + -s.
+t| Он такого же возраста, как я. | Hij is even oud als ik. / Hij is net zo oud als ik. | even … als.
+@d Какая квартира лучше? | Лотте и Карим сравнивают две квартиры.
+Lotte: Welke woning vind jij beter? = Какая квартира тебе больше нравится?
+*Karim: De eerste is groter dan de tweede. = Первая больше второй.
+Lotte: Ja, maar ook veel duurder! = Да, но и намного дороже!
+Karim: Hoeveel duurder? = На сколько дороже?
+*Lotte: Tweehonderd euro per maand. = На двести евро в месяц.
+Karim: Dat is veel. De tweede ligt bovendien dichter bij het station. = Это много. К тому же вторая ближе к вокзалу.
+Lotte: En de buurt is rustiger. = И район спокойнее.
+Karim: De keuken is wel even klein als hier. = Кухня, правда, такая же маленькая, как здесь.
+*Lotte: Dat vind ik minder belangrijk. Ik heb liever een tuin. = Это для меня менее важно. Я предпочитаю сад.
+Karim: Dan is de tweede de beste! = Тогда вторая — лучшая!
+@v
+c| Welke woning is groter? | *de eerste / de tweede / Ze zijn even groot. | De eerste is groter dan de tweede.
+c| Hoeveel duurder is de eerste woning? | *200 euro / 100 euro / 300 euro | Tweehonderd euro per maand.
+c| Wat vindt Lotte het belangrijkst? | *een tuin / een grote keuken / het station | Ik heb liever een tuin.
+@p
+Wat drink je liever, koffie of thee? = Что ты больше любишь, кофе или чай? | Ik drink liever thee dan koffie. = Я больше люблю чай, чем кофе.
+Wie is de oudste in jouw familie? = Кто самый старший в твоей семье? | Mijn oma is de oudste. Ze is negentig. = Моя бабушка самая старшая. Ей девяносто.
+Is Nederland groter dan jouw land? = Нидерланды больше твоей страны? | Nee, Nederland is veel kleiner. = Нет, Нидерланды намного меньше.
+Wat vind je het lekkerst? = Что ты считаешь самым вкусным? | Ik vind verse vis het lekkerst. = Самое вкусное для меня — свежая рыба.
+@s Сравните два города, где вы жили или бывали: 5 предложений со сравнениями. | Amsterdam is groter dan Leiden. Het is er ook drukker en duurder. Leiden is even mooi als Amsterdam. Ik woon liever in Leiden, omdat het rustiger is. De mooiste straat is de Kerkstraat. | Амстердам больше Лейдена. Там также более людно и дорого. Лейден такой же красивый, как Амстердам. Я предпочитаю жить в Лейдене, потому что там спокойнее. Самая красивая улица — Керкстраат.
+
+@dag 5 | День рождения и даты | Een feest en data
+@w
+tweede | num | второй | | | Dit is mijn tweede fiets. | Это мой второй велосипед.
+derde | num | третий | | | Wij wonen op de derde verdieping. | Мы живём на третьем этаже (по-русски — на четвёртом).
+vijfde | num | пятый | | | Het is al de vijfde keer. | Это уже пятый раз.
+achtste | num | восьмой | | | Vandaag is de achtste les. | Сегодня восьмой урок.
+laatst | adj laatste | последний; недавно | | eerst | De laatste trein gaat om twaalf uur. | Последний поезд уходит в двенадцать.
+zulk | pron | такой, такие | | | Zulk mooi weer is er zelden! | Такая хорошая погода бывает редко!
+feliciteren | v feliciteerde feliciteerden gefeliciteerd h | поздравлять | met | | Wij feliciteren je met je verjaardag. | Мы поздравляем тебя с днём рождения.
+geboorte | de geboorten | рождение | van | dood | Na de geboorte van het kind bleef zij thuis. | После рождения ребёнка она осталась дома.
+veertien | num | четырнадцать | | | Mijn zoon is veertien. | Моему сыну четырнадцать.
+vijftien | num | пятнадцать | | | Er zijn vijftien mensen in de groep. | В группе пятнадцать человек.
+zestien | num | шестнадцать | | | De kaas kost zestien euro. | Сыр стоит шестнадцать евро.
+zeventien | num | семнадцать | | | Het is zeventien graden. | Семнадцать градусов.
+negentien | num | девятнадцать | | | Zij is negentien jaar. | Ей девятнадцать лет.
+dertig | num | тридцать | | | Hij wordt morgen dertig. | Завтра ему исполнится тридцать.
+veertig | num | сорок | | | Ik werk veertig uur per week. | Я работаю сорок часов в неделю.
+zestig | num | шестьдесят | | | Een uur heeft zestig minuten. | В часе шестьдесят минут.
+zeventig | num | семьдесят | | | Opa is zeventig geworden. | Дедушке исполнилось семьдесят.
+tachtig | num | восемьдесят | | | Je mag hier tachtig rijden. | Здесь можно ехать восемьдесят.
+negentig | num | девяносто | | | Oma is bijna negentig. | Бабушке почти девяносто.
+honderd | num | сто | | | Er zijn honderd gasten. | Там сто гостей.
++zesde | num | шестой | | | Het feest is op de zesde. | Праздник шестого числа.
++zevende | num | седьмой | | | Zij is de zevende in de rij. | Она седьмая в очереди.
++negende | num | девятый | | | De negende dag regende het. | На девятый день шёл дождь.
++tiende | num | десятый | | | Hij woont op de tiende verdieping. | Он живёт на десятом этаже.
++elfde | num | одиннадцатый | | | November is de elfde maand. | Ноябрь — одиннадцатый месяц.
++twaalfde | num | двенадцатый | | | December is de twaalfde maand. | Декабрь — двенадцатый месяц.
++dertiende | num | тринадцатый | | | Vandaag is het vrijdag de dertiende. | Сегодня пятница, тринадцатое.
++veertiende | num | четырнадцатый | | | Wij komen op de veertiende. | Мы приедем четырнадцатого.
++vijftiende | num | пятнадцатый | | | De vijftiende ga ik naar Leiden. | Пятнадцатого я еду в Лейден.
++zestiende | num | шестнадцатый | | | Zij trouwen op de zestiende. | Они женятся шестнадцатого.
++zeventiende | num | семнадцатый | | | Dit huis is uit de zeventiende eeuw. | Этот дом семнадцатого века.
++achttiende | num | восемнадцатый | | | De kerk is uit de achttiende eeuw. | Церковь восемнадцатого века.
++negentiende | num | девятнадцатый | | | Het museum is uit de negentiende eeuw. | Музей девятнадцатого века.
++twintigste | num | двадцатый | | | De twintigste ben ik vrij. | Двадцатого я свободен.
++dertigste | num | тридцатый | | | Zij viert haar dertigste verjaardag. | Она празднует тридцатилетие.
++veertigste | num | сороковой | | | Dit is al mijn veertigste boek dit jaar. | Это уже моя сороковая книга в этом году.
++vijftigste | num | пятидесятый | | | Op zijn vijftigste stopte hij met werken. | В пятьдесят он перестал работать.
++zeventigste | num | семидесятый | | | Oma viert haar zeventigste verjaardag. | Бабушка празднует семидесятилетие.
++negentigste | num | девяностый | | | Hij fietste nog op zijn negentigste. | Он ещё в девяносто ездил на велосипеде.
++duizendste | num | тысячный | | | U bent onze duizendste klant! | Вы наш тысячный клиент!
++achterkleinzoon | de achterkleinzonen | правнук | van | | Opa speelt met zijn achterkleinzoon. | Дедушка играет с правнуком.
+@g Порядковые, даты, zo'n и zulk, 's zomers | Rangtelwoorden en data
+**Порядковые:** до 19 обычно **-de** (_tweede, vierde, tiende_), но _eerste_ и _achtste_; от 20 — **-ste** (_twintigste, honderdste_). Особые: _eerste, derde_.
+**Даты:** пишут _3 mei_, читают _drie mei_. «Третьего мая» с предлогом: _op drie mei_. Без месяца — порядковое: _op de derde_.
+**Год:** 1995 — _negentienvijfennegentig_, 2026 — _tweeduizendzesentwintig_.
+**zo'n** — «такой» с одним предметом: _zo'n huis_. **zulk / zulke** — без счёта и во множественном: _zulk weer, zulke huizen_. С _het_-словами без _-e_, иначе _zulke_.
+**Привычное время с 's:** _'s ochtends, 's avonds, 's nachts, 's zomers, 's winters_. Но: _in de lente, in de herfst_.
+@t
+Число | Порядковое
+1 | eerste
+2 | tweede
+3 | derde
+4 | vierde
+8 | achtste
+12 | twaalfde
+20 | twintigste
+31 | eenendertigste
+@e
+Ik ben op twaalf mei jarig. = Мой день рождения двенадцатого мая.
+Zo'n lekkere taart heb ik nog nooit gegeten! = Такого вкусного торта я ещё никогда не ел!
+Zulke schoenen draag ik nooit. = Такую обувь я никогда не ношу.
+'s Zomers eten we vaak in de tuin. = Летом мы часто едим в саду.
+@f
+Дату читают порядковым числом, как по-русски: «op derde mei». Правильно: _op **drie** mei_ или _op **de derde**_.
+@x
+c| Vandaag is het de ___ mei. (3) | *derde / driede / drie | С артиклем → порядковое, особая форма derde.
+c| Ik ben jarig op ___ juni. (8) | *acht / achtste / de acht | С месяцем → обычное число.
+c| Wij wonen op de ___ verdieping. (8) | *achtste / achtde / acht | 8 → achtste.
+c| Zij viert haar ___ verjaardag. (20) | *twintigste / twintigde / twintig | От 20 → -ste.
+c| ___ huis wil ik ook! | *Zo'n / Zulke / Zulk | Один предмет → zo'n.
+c| ___ mensen ken ik niet. | *Zulke / Zo'n / Zulk | Множественное → zulke.
+c| ___ zomers gaan we naar zee. | *'s / Op / In | Привычно летом → 's zomers.
+g| Dit is mijn ___ fiets. (2, словом) | tweede | twee → tweede.
+o| Ik ben op twaalf mei jarig. | Мой день рождения двенадцатого мая. | op + число + месяц.
+t| Поздравляю с днём рождения! | Gefeliciteerd met je verjaardag! / Gefeliciteerd met uw verjaardag! / Van harte gefeliciteerd met je verjaardag! / Ik feliciteer je met je verjaardag! | feliciteren met.
+@z
+c| 1995 — это | *negentienvijfennegentig / negentiennegenenvijftig / negenhonderdvijfennegentig | negentien + vijfennegentig.
+g| December is de ___ maand. (12, словом) | twaalfde | twaalf → twaalfde.
+c| ___ mooie taart heb ik nog nooit gezien! | *Zo'n / Zulke / Zulk | Один торт → zo'n.
+t| Летом мы часто едим в саду. | 's Zomers eten we vaak in de tuin. / In de zomer eten we vaak in de tuin. | 's zomers + инверсия.
+@d День рождения Даана | Гости приходят в воскресенье.
+*Lotte: Van harte gefeliciteerd, Daan! = Поздравляю от всего сердца, Даан!
+Daan: Dank je! Kom binnen. Dit is mijn moeder. = Спасибо! Заходи. Это моя мама.
+*Lotte: Gefeliciteerd met uw zoon, mevrouw! = Поздравляю вас с сыном!
+Moeder: Dank je wel. Wil je taart? = Спасибо. Хочешь торта?
+Lotte: Graag! Hoe oud ben je geworden, Daan? = С удовольствием! Сколько тебе исполнилось, Даан?
+Daan: Dertig! Dit is dus mijn dertigste verjaardag. = Тридцать! Значит, это мой тридцатый день рождения.
+Lotte: Hier, een cadeautje. Maak maar open. = Вот подарочек. Открывай.
+*Daan: Wauw, zo'n mooi boek! Dank je! = Ого, такая красивая книга! Спасибо!
+Moeder: Wanneer ben jij jarig, Lotte? = А у тебя когда день рождения, Лотте?
+Lotte: Op zestien juli. 's Zomers vier ik het altijd buiten. = Шестнадцатого июля. Летом я всегда праздную на улице.
+@v
+c| Hoe oud is Daan geworden? | *30 / 13 / 20 | Dertig!
+c| Wat krijgt Daan van Lotte? | *een boek / een taart / bloemen | Zo'n mooi boek!
+c| Wanneer is Lotte jarig? | *op 16 juli / op 6 juli / op 16 juni | Op zestien juli.
+@p
+Wanneer ben je jarig? = Когда у тебя день рождения? | Ik ben op vijftien maart jarig. = Мой день рождения пятнадцатого марта.
+Hoe vier je je verjaardag? = Как ты празднуешь день рождения? | Ik nodig vrienden uit en we eten taart. = Я приглашаю друзей, и мы едим торт.
+Op welke verdieping woon je? = На каком этаже ты живёшь? | Ik woon op de tweede verdieping. = Я живу на втором этаже (по-русски — на третьем).
+Wat doe je 's zomers graag? = Что ты любишь делать летом? | 's Zomers zwem ik graag in zee. = Летом я люблю плавать в море.
+@s Напишите приглашение на день рождения: дата, время, адрес, что будет. | Hallo Lotte! Op zaterdag twaalf mei word ik dertig. Ik geef een feest en nodig je uit. Het begint om acht uur 's avonds. Er is taart en muziek. Laat je weten of je komt? Groetjes, Daan | Привет, Лотте! В субботу, двенадцатого мая, мне исполнится тридцать. Я устраиваю праздник и приглашаю тебя. Начало в восемь вечера. Будут торт и музыка. Дашь знать, придёшь ли? Привет, Даан

@@ -1,0 +1,496 @@
+@les 7 | Животные, цвета, движение | Dieren, kleuren, beweging | 110
+@dag 1 | По дороге | Onderweg
+@w
+achter | prep | за, позади | | voor | De fiets staat achter het huis. | Велосипед стоит за домом.
+door | prep | через, сквозь; из-за; кем | | | Wij lopen door het bos. | Мы идём через лес.
+langs | prep | вдоль, мимо | | | Hij fietst langs de gracht. | Он едет вдоль канала.
+na | prep | после | | voor | Na de les gaan wij naar huis. | После урока мы идём домой.
+binnen | adv | внутри; в течение | | buiten | Kom binnen, het regent! | Заходи, идёт дождь!
+boven | prep | над; наверху | | onder, beneden | Mijn broer woont boven ons. | Мой брат живёт над нами.
+behalve | prep | кроме | | | Iedereen is er, behalve Karim. | Все здесь, кроме Карима.
+tuin | de tuinen | сад, участок у дома | in | | De kinderen spelen in de tuin. | Дети играют в саду.
+bibliotheek | de bibliotheken | библиотека | in, naar | | Ik leer in de bibliotheek. | Я занимаюсь в библиотеке.
+museum | het musea | музей | in, naar | | Het museum is op maandag dicht. | Музей закрыт по понедельникам.
+kerk | de kerken | церковь | in, naar | | De kerk staat in het centrum. | Церковь стоит в центре.
+hotel | het hotels | гостиница | in | | Ons hotel is vlak bij zee. | Наша гостиница рядом с морем.
+dorp | het dorpen | деревня, посёлок | in | stad | Zij woont in een klein dorp. | Она живёт в маленькой деревне.
+hoofdstad | de hoofdsteden | столица | van | | Amsterdam is de hoofdstad van Nederland. | Амстердам — столица Нидерландов.
+krant | de kranten | газета | in | | Opa leest elke dag de krant. | Дедушка каждый день читает газету.
+fles | de flessen | бутылка | | | Een fles water, alstublieft. | Бутылку воды, пожалуйста.
+water | het - | вода | in | | Het water is koud. | Вода холодная.
+rijden | v reed reden gereden hz | ехать, водить машину | naar, met | | Hij rijdt naar zijn werk. | Он едет на работу на машине.
+zitten | v zat zaten gezeten h | сидеть; находиться | in, op | staan | Wij zitten in de tuin. | Мы сидим в саду.
+onderweg | adv | в пути, по дороге | naar | | Ik ben al onderweg. | Я уже в пути.
++bar | de bars | бар; барная стойка | aan, in | | Hij zit aan de bar. | Он сидит за барной стойкой.
++ober | de obers | официант | | | De ober brengt de koffie. | Официант приносит кофе.
++heer | de heren | господин, мужчина | | dame | Dames en heren, welkom! | Дамы и господа, добро пожаловать!
++hemel | de hemels | небо | in, aan | | De hemel is blauw. | Небо голубое.
++natuur | de - | природа | in | | Wij wandelen graag in de natuur. | Мы любим гулять на природе.
++boot | de boten | лодка, корабль | met | | Wij gaan met de boot. | Мы поплывём на корабле.
++weg | adv | прочь; нет на месте; де weg — дорога | | | Mijn telefoon is weg! | Мой телефон пропал!
+@g Предлоги achter, door, langs, na | Voorzetsels
+**achter** — «за» (где?): _achter de kerk_. Противоположность — _voor_: _voor het huis_ — «перед домом».
+**door** — «через, сквозь»: _door het bos, door de stad_. Ещё «из-за» и «кем»: _door de regen; geschreven door mijn oma_.
+**langs** — «вдоль» или «мимо»: _langs de gracht lopen, langs de winkel rijden_.
+**na** — «после» по времени: _na het eten, na de les_. С глаголом: _na het werken_.
+Не путайте: _na_ — после, _naar_ — куда, _naast_ — рядом. И _achter_ (место) — _na_ (время).
+Ещё для дороги: _over de brug_ — «через мост, по мосту», _tegenover_ — «напротив», _tussen_ — «между».
+@t
+Предлог | Вопрос | Пример
+achter | где? | achter het museum
+voor | где? когда? | voor de deur, voor het eten
+door | через что? | door de tuin
+langs | вдоль чего? | langs het water
+na | когда? | na het ontbijt
+@e
+Na het werk rijd ik langs de winkel. = После работы я заеду в магазин.
+Achter de kerk is een kleine tuin. = За церковью есть маленький сад.
+De trein rijdt door het dorp. = Поезд идёт через деревню.
+Iedereen drinkt koffie, behalve ik. = Все пьют кофе, кроме меня.
+@f
+Русское «через» бывает разным: «через лес» — _door het bos_, «через мост» — _over de brug_, а «через час» — _over een uur_.
+@x
+c| Wij lopen ___ het bos. (через) | *door / over / na | Сквозь пространство → door.
+c| ___ de les drinken we koffie. (после) | *Na / Naar / Achter | Время → na.
+c| De tuin is ___ het huis. (за) | *achter / na / langs | Место → achter.
+c| Hij fietst ___ de gracht. (вдоль) | *langs / door / achter | Вдоль → langs.
+c| Wij gaan ___ het museum. (в, куда) | *naar / na / naast | Куда → naar.
+c| ___ een uur gaat de trein. (через) | *Over / Door / Na | Через время от «сейчас» → over.
+g| Iedereen is hier, ___ Els. (кроме) | behalve | behalve — «кроме».
+g| Mijn auto staat ___ de deur. (перед) | voor | voor — «перед».
+o| Na het eten wandelen we langs het water. | После еды мы гуляем вдоль воды. | Время — глагол — подлежащее — место.
+t| Велосипед стоит за домом. | De fiets staat achter het huis. | achter + het huis.
+@z
+c| De bibliotheek is ___ de kerk. (рядом с) | *naast / na / naar | Рядом → naast.
+g| Wij rijden ___ de stad. (через) | door | door de stad.
+c| ___ het ontbijt lees ik de krant. | *Na / Achter / Langs | После завтрака → na.
+t| После работы я еду домой. | Na het werk ga ik naar huis. / Na het werk rijd ik naar huis. / Na mijn werk ga ik naar huis. | na + инверсия.
+@d Где музей? | Туристка спрашивает дорогу у Даана.
+*Mevrouw: Pardon, ik zoek het museum. = Простите, я ищу музей.
+Daan: U gaat hier rechtdoor, langs de gracht. = Идите прямо, вдоль канала.
+Mevrouw: En dan? = А потом?
+*Daan: Bij de kerk gaat u rechts, door een kleine tuin. = У церкви направо, через маленький сад.
+Mevrouw: Achter de kerk dus? = Значит, за церковью?
+Daan: Ja, het museum zit naast de bibliotheek. = Да, музей рядом с библиотекой.
+Mevrouw: Is het vandaag open? = Он сегодня открыт?
+*Daan: Ja, elke dag, behalve op maandag. = Да, каждый день, кроме понедельника.
+Mevrouw: Dank u! Na het museum wil ik koffie drinken. = Спасибо! После музея хочу выпить кофе.
+Daan: Dat kan in de tuin van het hotel. Lekker rustig. = Это можно в саду гостиницы. Там приятно и тихо.
+@v
+c| Waar is het museum? | *naast de bibliotheek / naast het hotel / voor de kerk | Het museum zit naast de bibliotheek.
+c| Wanneer is het museum dicht? | *op maandag / op zondag / vandaag | Elke dag, behalve op maandag.
+c| Wat wil de mevrouw na het museum? | *koffie drinken / een krant lezen / naar huis gaan | Na het museum wil ik koffie drinken.
+@p
+Hoe kom ik bij het station? = Как мне пройти к вокзалу? | U gaat rechtdoor en bij de kerk links. = Идите прямо, а у церкви налево.
+Wat doe je na het werk? = Что ты делаешь после работы? | Na het werk ga ik naar de bibliotheek. = После работы я иду в библиотеку.
+Wat is er achter je huis? = Что находится за твоим домом? | Achter mijn huis is een tuin. = За моим домом сад.
+Hoe ga je naar je werk? = Как ты добираешься на работу? | Ik fiets langs de gracht. = Я еду на велосипеде вдоль канала.
+@s Опишите свой путь на работу, в школу или в магазин: 5 предложений с achter, door, langs, na, naast. | Ik ga elke dag met de fiets. Eerst rijd ik langs de gracht. Dan ga ik door een klein bos. De winkel is naast de kerk. Achter de winkel is een tuin. Na het winkelen ga ik weer naar huis. | Я каждый день езжу на велосипеде. Сначала вдоль канала. Потом через небольшой лес. Магазин рядом с церковью. За магазином сад. После покупок я еду домой.
+
+@dag 2 | Утро и дорога | Opstaan en weggaan
+@w
+opstaan | v stond-op stonden-op opgestaan z | вставать | | naar bed gaan | Ik sta om zeven uur op. | Я встаю в семь.
+aankleden | v kleedde-aan kleedden-aan aangekleed h | одевать; zich aankleden — одеваться | | uitkleden | Zij kleedt het kind aan. | Она одевает ребёнка.
+meenemen | v nam-mee namen-mee meegenomen h | брать с собой | | | Neem je brood mee? | Ты возьмёшь с собой хлеб?
+opbellen | v belde-op belden-op opgebeld h | позвонить по телефону | | | Ik bel je morgen op. | Я тебе завтра позвоню.
+aankomen | v kwam-aan kwamen-aan aangekomen z | прибывать | in, op | vertrekken | De trein komt om negen uur aan. | Поезд прибывает в девять.
+binnenkomen | v kwam-binnen kwamen-binnen binnengekomen z | входить | | weggaan | De dokter komt binnen. | Входит врач.
+doorbrengen | v bracht-door brachten-door doorgebracht h | проводить (время) | met | | Wij brengen de zomer aan zee door. | Мы проводим лето у моря.
+dichtdoen | v deed-dicht deden-dicht dichtgedaan h | закрывать | | opendoen | Doe de deur dicht! | Закрой дверь!
+opendoen | v deed-open deden-open opengedaan h | открывать | | dichtdoen | Doe het raam even open. | Открой окно на минутку.
+opeten | v at-op aten-op opgegeten h | съедать | | | De hond at de worst op. | Собака съела колбасу.
+tegenkomen | v kwam-tegen kwamen-tegen tegengekomen z | встретить случайно | | | Ik kwam Els in de stad tegen. | Я встретил Элс в городе.
+uitnodigen | v nodigde-uit nodigden-uit uitgenodigd h | приглашать | voor | | Wij nodigen de buren uit. | Мы приглашаем соседей.
+uitnodiging | de uitnodigingen | приглашение | voor | | Ik kreeg een uitnodiging. | Я получил приглашение.
+weggaan | v ging-weg gingen-weg weggegaan z | уходить, уезжать | | blijven | Zij gaan straks weg. | Они скоро уйдут.
+meegaan | v ging-mee gingen-mee meegegaan z | идти вместе с кем-то | met, naar | | Ga je mee naar het museum? | Пойдёшь со мной в музей?
+teruggaan | v ging-terug gingen-terug teruggegaan z | возвращаться | naar | | Wij gaan zondag terug. | Мы возвращаемся в воскресенье.
+langskomen | v kwam-langs kwamen-langs langsgekomen z | зайти в гости | bij | | Kom vanavond even langs! | Загляни сегодня вечером!
+nadenken | v dacht-na dachten-na nagedacht h | обдумывать | over | | Ik denk er nog over na. | Я ещё об этом подумаю.
+boodschap | de boodschappen | сообщение; boodschappen — покупки | | | Ik doe de boodschappen. | Я хожу за продуктами.
++aankijken | v keek-aan keken-aan aangekeken h | смотреть на кого-то | | | Hij keek mij boos aan. | Он сердито посмотрел на меня.
++aannemen | v nam-aan namen-aan aangenomen h | принимать; предполагать | van | | Zij nam het cadeau aan. | Она приняла подарок.
++achterblijven | v bleef-achter bleven-achter achtergebleven z | оставаться, отставать | | meegaan | De hond bleef alleen achter. | Собака осталась одна.
++afkomen | v kwam-af kwamen-af afgekomen z | сойти; избавиться | van, op | | Hij kwam van de trap af. | Он спустился с лестницы.
++afvragen | v vroeg-af vroegen-af afgevraagd h | zich afvragen — спрашивать себя | | | Ik vraag me af waar hij is. | Интересно, где он.
++afwachten | v wachtte-af wachtten-af afgewacht h | выжидать | | | Wij wachten het nieuws af. | Мы ждём новостей.
++bovenkomen | v kwam-boven kwamen-boven bovengekomen z | подниматься наверх | | | Kom maar boven! | Поднимайся!
++buitenkomen | v kwam-buiten kwamen-buiten buitengekomen z | выходить наружу | | binnenkomen | De buurman komt nooit buiten. | Сосед никогда не выходит.
++dichtgaan | v ging-dicht gingen-dicht dichtgegaan z | закрываться | | opengaan | De winkel gaat om zes uur dicht. | Магазин закрывается в шесть.
++opengaan | v ging-open gingen-open opengegaan z | открываться | | dichtgaan | Het museum gaat om tien uur open. | Музей открывается в десять.
++doorlezen | v las-door lazen-door doorgelezen h | прочитать до конца; читать дальше | | | Lees de brief goed door. | Внимательно прочитай письмо.
++langsgaan | v ging-langs gingen-langs langsgegaan z | зайти, заехать | bij | | Ik ga even bij oma langs. | Я загляну к бабушке.
++meebrengen | v bracht-mee brachten-mee meegebracht h | приносить с собой | | | Zij bracht bloemen mee. | Она принесла цветы.
++meevallen | v viel-mee vielen-mee meegevallen z | оказаться лучше, чем ждали | | tegenvallen | Het werk viel mee. | Работа оказалась легче, чем думали.
++tegenvallen | v viel-tegen vielen-tegen tegengevallen z | разочаровать | | meevallen | De film viel tegen. | Фильм разочаровал.
++opkikkeren | v kikkerde-op kikkerden-op opgekikkerd hz | взбодриться; взбодрить | van | | Van koffie kikker ik op. | Кофе меня бодрит.
++opkikkertje | het opkikkertjes | то, что бодрит | | | Koffie is een lekker opkikkertje. | Кофе приятно бодрит.
++overgaan | v ging-over gingen-over overgegaan z | проходить (о боли); переходить | | | De pijn gaat vanzelf over. | Боль пройдёт сама.
++paardrijden | v reed-paard reden-paard paardgereden h | ездить верхом | | | Zij wil leren paardrijden. | Она хочет научиться ездить верхом.
++stilstaan | v stond-stil stonden-stil stilgestaan h | стоять на месте | bij | lopen | De trein staat stil. | Поезд стоит.
++vasthouden | v hield-vast hielden-vast vastgehouden h | держать | aan | loslaten | Houd mijn hand vast! | Держи меня за руку!
+@g Отделяемые приставки | Scheidbare werkwoorden
+У многих глаголов приставка отрывается и уходит **в конец предложения**: _opstaan → Ik sta om zeven uur op._
+**Настоящее и имперфект:** приставка в конце: _Hij belde mij gisteren op._
+**С модальным** глагол снова целый: _Ik moet vroeg opstaan._
+**С te** частица встаёт внутрь: _Ik probeer vroeg op te staan._
+**Причастие:** _ge_ тоже внутри: _opgestaan, meegenomen, uitgenodigd_.
+Как узнать отделяемую приставку? На неё падает ударение: _**op**staan, **mee**nemen_. Это обычно самостоятельные слова: _aan, af, binnen, door, mee, op, open, terug, uit, weg_.
+@t
+Форма | opstaan | meenemen
+настоящее | ik sta op | ik neem mee
+имперфект | ik stond op | ik nam mee
+перфект | ik ben opgestaan | ik heb meegenomen
+с модальным | ik moet opstaan | ik wil meenemen
+с te | op te staan | mee te nemen
+@e
+Ik neem een fles water mee. = Я беру с собой бутылку воды.
+Hoe laat sta je op? = Во сколько ты встаёшь?
+Wij hebben de buren uitgenodigd. = Мы пригласили соседей.
+Kun je het raam dichtdoen? = Можешь закрыть окно?
+@f
+Забывают приставку в конце: «Ik sta om zeven uur.» — это значит «я стою в семь». Правильно: _Ik sta om zeven uur **op**._
+@x
+g| Ik sta om zeven uur ___. (opstaan) | op | Приставка в конце.
+g| Neem je een boek ___? (meenemen) | mee | Приставка в конце.
+g| Doe de deur ___! (закрой) | dicht | dichtdoen → doe … dicht.
+g| Wij hebben Els ___. (uitnodigen) | uitgenodigd | ge внутри: uit-ge-nodigd.
+g| Hij is vroeg ___. (opstaan) | opgestaan | ge внутри: op-ge-staan.
+c| Ik moet vroeg ___. | *opstaan / sta op / op staan | С модальным глагол целый.
+c| Ik probeer vroeg ___. | *op te staan / te opstaan / opstaan te | te между приставкой и глаголом.
+o| De trein komt om negen uur aan. | Поезд прибывает в девять. | aan — в самый конец.
+o| Ga je morgen mee naar het museum? | Пойдёшь завтра со мной в музей? | ga … mee, дальше куда.
+t| Закрой окно! | Doe het raam dicht! | dichtdoen → doe … dicht.
+@z
+g| Ik ___ je morgen op. (opbellen) | bel | Приставка op уже стоит в конце.
+c| Heb je brood ___? | *meegenomen / gemeenomen / meenomen | ge внутри: mee-ge-nomen.
+o| Wij gaan zondag weer terug. | Мы возвращаемся в воскресенье. | terug — в самый конец.
+t| Я встаю в семь часов. | Ik sta om zeven uur op. | op в конце.
+@d Опоздали на поезд | Элс звонит Даану: он проспал.
+*Els: Daan! Ben je al opgestaan? = Даан! Ты уже встал?
+Daan: Eh… nee. Hoe laat is het? = Э… нет. Который час?
+Els: Kwart voor negen! De trein gaat om negen uur weg. = Без четверти девять! Поезд уходит в девять.
+*Daan: O nee! Ik kleed me aan en kom eraan. = О нет! Одеваюсь и бегу.
+Els: Neem je de boeken mee? = Книги захватишь?
+Daan: Ja, en ik neem ook brood mee. = Да, и хлеб тоже возьму.
+Els: Vergeet de uitnodiging niet! = Не забудь приглашение!
+*Daan: Bel Karim even op. Hij gaat toch ook mee? = Позвони Кариму. Он ведь тоже едет?
+Els: Hij is er al. Doe je deur dicht en kom! = Он уже здесь. Закрывай дверь и выходи!
+@v
+c| Hoe laat gaat de trein weg? | *om negen uur / om kwart voor negen / om tien uur | De trein gaat om negen uur weg.
+c| Wat neemt Daan mee? | *boeken en brood / een fles water / bloemen | De boeken en brood.
+c| Wie is er al? | *Karim / Daan / Sofia | Hij (Karim) is er al.
+@p
+Hoe laat sta je op? = Во сколько ты встаёшь? | Ik sta om half zeven op. = Я встаю в половине седьмого.
+Wat neem je mee naar je werk? = Что ты берёшь с собой на работу? | Ik neem brood en een fles water mee. = Я беру хлеб и бутылку воды.
+Wie nodig je uit voor je verjaardag? = Кого ты приглашаешь на день рождения? | Ik nodig mijn vrienden uit. = Я приглашаю друзей.
+Hoe breng je je weekend door? = Как ты проводишь выходные? | Ik breng het weekend met mijn familie door. = Я провожу выходные с семьёй.
+@s Опишите своё утро: 5–6 предложений с отделяемыми глаголами. | Ik sta om half zeven op. Dan kleed ik me aan. Ik eet mijn brood op en doe het raam dicht. Ik neem een boek mee voor de trein. Om acht uur ga ik weg. Onderweg bel ik mijn zus op. | Я встаю в половине седьмого. Потом одеваюсь. Съедаю свой хлеб и закрываю окно. Беру книгу в поезд. В восемь ухожу. По дороге звоню сестре.
+
+@dag 3 | Сон и настроение | Dromen en gevoel
+@w
+beloven | v beloofde beloofden beloofd h | обещать | aan | | Hij belooft het aan zijn moeder. | Он обещает это маме.
+brengen | v bracht brachten gebracht h | приносить, отвозить | naar | halen | Ik breng je naar het station. | Я отвезу тебя на вокзал.
+vallen | v viel vielen gevallen z | падать | van, op | | Zij is van de trap gevallen. | Она упала с лестницы.
+huilen | v huilde huilden gehuild h | плакать | om | lachen | Waarom huilt het kind? | Почему ребёнок плачет?
+duren | v duurde duurden geduurd h | длиться | | | De les duurt twee uur. | Урок длится два часа.
+dromen | v droomde droomden gedroomd h | видеть сны; мечтать | over, van | | Ik droomde over de zee. | Мне снилось море.
+droom | de dromen | сон; мечта | over | | Het was een mooie droom. | Это был красивый сон.
+belangrijk | adj | важный | voor | onbelangrijk | Slaap is belangrijk. | Сон важен.
+eerlijk | adj | честный, справедливый | | oneerlijk | Wees eerlijk tegen mij. | Будь со мной честен.
+vriendelijk | adj | дружелюбный | voor, tegen | onvriendelijk | De ober is heel vriendelijk. | Официант очень дружелюбный.
+vervelend | adj | неприятный; скучный | | leuk | Wat een vervelende dag! | Какой неприятный день!
+prettig | adj | приятный | | onprettig | Prettig weekend! | Приятных выходных!
+onzin | de - | ерунда | | | Dat is onzin! | Это ерунда!
+geduldig | adj | терпеливый | | ongeduldig | Onze leraar is geduldig. | Наш учитель терпеливый.
+licht | adj | светлый; лёгкий | | donker, zwaar | Het is al licht buiten. | На улице уже светло.
+donker | adj | тёмный | | licht | In de winter is het vroeg donker. | Зимой рано темно.
+open | adj open | открытый | | dicht | De deur is open. | Дверь открыта.
+dicht | adj | закрытый; плотный | | open | Het raam is dicht. | Окно закрыто.
+opeens | adv | вдруг | | | Opeens ging de deur open. | Вдруг дверь открылась.
++kleden | v kleedde kleedden gekleed h | одевать; zich kleden — одеваться | | | Zij kleedt zich mooi. | Она красиво одевается.
++onaardig | adj | неприветливый | | aardig | Doe niet zo onaardig. | Не будь таким неприветливым.
++onbekend | adj | неизвестный, незнакомый | met | bekend | Een onbekende man belde op. | Звонил незнакомый мужчина.
++onbelangrijk | adj | неважный | | belangrijk | Dat is onbelangrijk. | Это неважно.
++onecht | adj | ненастоящий | | echt | De bloemen zijn onecht. | Цветы ненастоящие.
++oneerlijk | adj | нечестный | | eerlijk | Dat is oneerlijk! | Это нечестно!
++ongelukkig | adj | несчастный | | gelukkig | Zij voelde zich ongelukkig. | Она чувствовала себя несчастной.
++ongewoon | adj ongewone | необычный | | gewoon | Het was een ongewone droom. | Это был необычный сон.
++ongezellig | adj | неуютный | | gezellig | Zonder jou is het ongezellig. | Без тебя неуютно.
++ongezond | adj | нездоровый, вредный | | gezond | Patat is ongezond. | Картошка фри вредная.
++onnatuurlijk | adj | неестественный | | natuurlijk | Die kleur is onnatuurlijk. | Этот цвет неестественный.
++onnodig | adj | ненужный | | nodig | Dat was onnodig. | Это было не нужно.
++onprettig | adj | неприятный | | prettig | Het was een onprettig gevoel. | Это было неприятное чувство.
++onrustig | adj | беспокойный | | rustig | Ik heb onrustig geslapen. | Я спал беспокойно.
++onvriendelijk | adj | недружелюбный | | vriendelijk | Hij keek onvriendelijk. | Он смотрел недружелюбно.
++schitterend | adj | блестящий, великолепный | | | Het weer is schitterend. | Погода великолепная.
++machtig | adj | могущественный; тяжёлый (о еде) | | | De leeuw is een machtig dier. | Лев — могучий зверь.
+@g Неотделяемые приставки be-, ge-, ver-, ont-, her-, er- | Onscheidbare werkwoorden
+Эти приставки **никогда не отрываются**, и ударение на них не падает: _betalen, geloven, vertellen, ontbijten, herinneren_.
+**Причастие без ge-:** _betaald, geloofd, verteld, ontbeten, herinnerd, beloofd_.
+**te** стоит перед глаголом: _Ik probeer het te vertellen._
+Смысл часто меняется: _staan_ — стоять, _bestaan_ — существовать, _verstaan_ — расслышать; _vallen_ — падать, _bevallen_ — нравиться; _huren_ — снимать, _verhuren_ — сдавать; _kopen_ — покупать, _verkopen_ — продавать.
+**on-** у прилагательных — «не»: _eerlijk — oneerlijk, gezond — ongezond_.
+@t
+ | отделяемый | неотделяемый
+глагол | opbellen | beloven
+настоящее | ik bel op | ik beloof
+перфект | opgebeld | beloofd
+с te | op te bellen | te beloven
+ударение | на приставке | на корне
+@e
+Hij heeft het beloofd. = Он это обещал.
+Ik heb je verhaal niet geloofd. = Я не поверил твоей истории.
+Zij heeft al ontbeten. = Она уже позавтракала.
+Ik heb vannacht vreemd gedroomd. = Ночью мне снились странные сны.
+@f
+Говорят «gebetaald», «geverteld». Приставка уже есть, _ge-_ не добавляем: _betaald, verteld_.
+@x
+g| Heb je al ___? (betalen) | betaald | be- → без ge-.
+g| Hij heeft een verhaal ___. (vertellen) | verteld | ver- → без ge-.
+g| Zij heeft het ___. (beloven) | beloofd | be- → без ge-; v → f + d.
+g| Wij hebben laat ___. (ontbijten) | ontbeten | ont- → без ge-, неправильный глагол.
+c| Ik heb hem niet ___. | *geloofd / gegeloofd / geloven | ge- уже часть глагола.
+c| Какой глагол отделяемый? | *opbellen / beloven / vertellen | Ударение на op: ik bel op.
+c| Какой глагол неотделяемый? | *ontbijten / opstaan / meenemen | ont- не отрывается: ik ontbijt.
+c| Антоним к eerlijk: | *oneerlijk / vereerlijk / geen eerlijk | on- = «не».
+o| Hij probeert de waarheid te vertellen. | Он пытается рассказать правду. | te перед глаголом с ver-.
+t| Он обещал это. | Hij heeft het beloofd. / Hij beloofde het. / Hij heeft dat beloofd. / Hij beloofde dat. | beloven → beloofd.
+@z
+g| Ik heb over jou ___. (dromen) | gedroomd | Приставки нет → ge- + droom + d.
+c| Hij heeft zijn naam ___. | *vergeten / gevergeten / vergeet | ver- → без ge-.
+g| Антоним к gezond: ___ | ongezond | on- + gezond.
+t| Ты уже позавтракал? | Heb je al ontbeten? | ontbijten → ontbeten.
+@d Странный сон | За завтраком Лотте рассказывает сон.
+*Lotte: Ik heb vannacht zo gek gedroomd! = Мне ночью приснилось такое!
+Karim: Vertel eens. Was het een mooie droom? = Расскажи-ка. Хороший сон?
+Lotte: Eerst wel. Ik liep door een donker bos. = Сначала да. Я шла по тёмному лесу.
+*Lotte: Opeens werd het licht en ik zag een deur. = Вдруг стало светло, и я увидела дверь.
+Karim: Een deur in het bos? Was die open? = Дверь в лесу? Она была открыта?
+Lotte: Nee, dicht. En een vriendelijke hond zei: „Je hebt niet betaald!” = Нет, закрыта. И приветливый пёс сказал: «Ты не заплатила!»
+Karim: Een hond die praat? Wat een onzin! = Говорящая собака? Какая ерунда!
+Lotte: Echt! Toen viel ik van mijn bed. = Правда! А потом я упала с кровати.
+*Karim: Beloof me één ding: eet 's avonds geen kaas meer! = Обещай мне одно: больше не ешь сыр на ночь!
+@v
+c| Waar liep Lotte in haar droom? | *door een donker bos / door de stad / langs het strand | Ik liep door een donker bos.
+c| Wat zei de hond? | *Je hebt niet betaald! / Je bent te laat! / De deur is open! | „Je hebt niet betaald!”
+c| Hoe eindigde de droom? | *Lotte viel van haar bed. / De deur ging open. / Karim belde op. | Toen viel ik van mijn bed.
+@p
+Wat heb je vannacht gedroomd? = Что тебе снилось ночью? | Ik heb over mijn oma gedroomd. = Мне снилась бабушка.
+Wat is belangrijk voor jou? = Что для тебя важно? | Mijn familie is heel belangrijk voor mij. = Моя семья для меня очень важна.
+Heb je vandaag al ontbeten? = Ты сегодня уже позавтракал? | Ja, ik heb brood met kaas gegeten. = Да, я ел хлеб с сыром.
+Ben je geduldig? = Ты терпеливый? | Meestal wel, maar niet altijd. = Обычно да, но не всегда.
+@s Расскажите свой сон, настоящий или придуманный. 5–6 предложений в прошедшем времени. | Ik droomde dat ik in een groot museum was. Het was donker. Opeens ging een deur open. Een vriendelijke man gaf mij een sleutel. Hij beloofde mij een cadeau. Toen werd ik wakker. | Мне снилось, что я в большом музее. Было темно. Вдруг открылась дверь. Приветливый мужчина дал мне ключ. Он пообещал мне подарок. Тут я проснулся.
+
+@dag 4 | В зоопарке | In de dierentuin
+@w
+iemand | pron | кто-то, кто-нибудь | | niemand | Er is iemand aan de deur. | Кто-то у двери.
+niemand | pron | никто | | iemand, iedereen | Niemand weet het. | Никто не знает.
+iets | pron | что-то, что-нибудь | | niets | Wil je iets drinken? | Хочешь что-нибудь выпить?
+niets | pron | ничего | | iets, alles | Ik zie niets. | Я ничего не вижу.
+nergens | adv | нигде | | overal, ergens | Ik vind het nergens. | Я нигде не нахожу.
+alles | pron | всё | | niets | Alles is duur. | Всё дорого.
+allerlei | pron | всякие, разные | | | Er zijn allerlei dieren. | Там самые разные животные.
+ieder | pron | каждый | | | Ieder kind krijgt een ijsje. | Каждый ребёнок получает мороженое.
+elk | pron | каждый | | | Elk dier heeft een naam. | У каждого животного есть имя.
+ding | het dingen | вещь, предмет | | | Wat is dat voor een ding? | Что это за вещь?
+mens | de mensen | человек; mensen — люди | | dier | Er zijn veel mensen. | Там много людей.
+dier | het dieren | животное | | mens | Het dier heeft honger. | Животное голодное.
+vogel | de vogels | птица | | | De vogel zit in de boom. | Птица сидит на дереве.
+paard | het paarden | лошадь | op | | Het paard staat achter de boerderij. | Лошадь стоит за фермой.
+koe | de koeien | корова | | | De koe geeft melk. | Корова даёт молоко.
+kip | de kippen | курица | | haan | De kip legt een ei. | Курица несёт яйцо.
+varken | het varkens | свинья | | | Het varken is roze. | Свинья розовая.
+soms | adv | иногда | | | Soms ga ik naar het bos. | Иногда я хожу в лес.
+meestal | adv | обычно | | zelden | Meestal eten wij thuis. | Обычно мы едим дома.
+steeds | adv | всё время, всё (больше) | | | Het regent steeds. | Всё время идёт дождь.
++niks | pron | ничего (разг.) | | iets | Ik heb niks gezegd. | Я ничего не сказал.
++vanzelf | adv | само собой | | | De deur gaat vanzelf open. | Дверь открывается сама.
++aap | de apen | обезьяна | | | De aap eet een banaan. | Обезьяна ест банан.
++beer | de beren | медведь | | | De beer slaapt in de winter. | Медведь зимой спит.
++duif | de duiven | голубь | | | Op het plein zitten veel duiven. | На площади много голубей.
++eend | de eenden | утка | | | De eend zwemt in de gracht. | Утка плавает в канале.
++fazant | de fazanten | фазан | | | De fazant loopt door de duinen. | Фазан ходит по дюнам.
++gans | de ganzen | гусь | | | De ganzen vliegen naar het zuiden. | Гуси летят на юг.
++haan | de hanen | петух | | kip | De haan kraait vroeg. | Петух рано кукарекает.
++haring | de haringen | селёдка | | | Een haring met ui, graag. | Селёдку с луком, пожалуйста.
++kikker | de kikkers | лягушка | | | De kikker is groen. | Лягушка зелёная.
++konijn | het konijnen | кролик | | | Het konijn heeft lange oren. | У кролика длинные уши.
++kraai | de kraaien | ворона | | | De kraai is zwart. | Ворона чёрная.
++kraaien | v kraaide kraaiden gekraaid h | кукарекать | | | De haan kraait elke ochtend. | Петух кукарекает каждое утро.
++leeuw | de leeuwen | лев | | | De leeuw ligt in de zon. | Лев лежит на солнце.
++meeuw | de meeuwen | чайка | | | De meeuw wil mijn patat. | Чайка хочет мою картошку.
++mier | de mieren | муравей | | | Een mier is heel klein. | Муравей очень маленький.
++mug | de muggen | комар | | | De mug zit op je arm. | Комар сидит у тебя на руке.
++muis | de muizen | мышь | | | De poes ziet een muis. | Кошка видит мышь.
++mus | de mussen | воробей | | | De mus eet brood. | Воробей ест хлеб.
++olifant | de olifanten | слон | | | De olifant is enorm. | Слон огромный.
++rat | de ratten | крыса | | | Er zit een rat onder de kast. | Под шкафом крыса.
++schaap | het schapen | овца | | | Het schaap is wit. | Овца белая.
++slang | de slangen | змея; шланг | | | De slang ligt stil. | Змея лежит неподвижно.
++spin | de spinnen | паук | | | De spin zit in de hoek. | Паук сидит в углу.
++spinnen | v spon sponnen gesponnen h | мурлыкать; прясть | | | De poes ligt te spinnen. | Кошка мурлычет.
++tijger | de tijgers | тигр | | | De tijger slaapt overdag. | Тигр днём спит.
++vlieg | de vliegen | муха | | | Er zit een vlieg in de soep. | В супе муха.
++walvis | de walvissen | кит | | | De walvis leeft in zee. | Кит живёт в море.
++waterrat | de waterratten | водяная крыса; кто любит плавать | | | Mijn zoon is een echte waterrat. | Мой сын обожает плавать.
++wolf | de wolven | волк | | | De wolf loopt door het bos. | Волк идёт по лесу.
++zwaan | de zwanen | лебедь | | | De zwaan is wit. | Лебедь белый.
++kippig | adj | близорукий (разг.) | | | Oma is kippig zonder bril. | Бабушка без очков плохо видит.
++paardenbloem | de paardenbloemen | одуванчик | | | De paardenbloem is geel. | Одуванчик жёлтый.
++verrekijker | de verrekijkers | бинокль | door | | Hij kijkt door de verrekijker. | Он смотрит в бинокль.
+@g iemand, niemand, iets, niets, ergens, nergens | Onbepaalde voornaamwoorden
+Три ряда: люди — _iemand, niemand, iedereen_; вещи — _iets, niets, alles_; места — _ergens, nergens, overal_.
+**Одно отрицание.** По-русски «никто не знает» — два «не». По-нидерландски только одно: _Niemand weet het. Ik zie niets._
+**iedereen** и **niemand** требуют единственного числа: _Iedereen is er._
+**elk и ieder** — «каждый». С _het_-словами без _-e_: _elk dier, ieder kind_. С _de_-словами с _-e_: _elke dag, iedere week_.
+**iets + прилагательное + s:** _iets lekkers, niets nieuws_.
+«Кто-нибудь» и «что-нибудь» в вопросах — те же _iemand, iets_: _Is er iemand thuis?_
+@t
+ | есть | нет | все
+люди | iemand | niemand | iedereen
+вещи | iets | niets | alles
+места | ergens | nergens | overal
+время | soms | nooit | altijd
+@e
+Is er iemand thuis? = Есть кто-нибудь дома?
+Niemand heeft de tijger gezien. = Никто не видел тигра.
+Ik heb niets gegeten. = Я ничего не ел.
+Elk dier heeft een eigen naam. = У каждого животного своё имя.
+@f
+«Я ничего не вижу» → «Ik zie niets niet» — ошибка. Два отрицания не ставим: _Ik zie niets._
+@x
+c| ___ weet waar de slang is. (никто не знает) | *Niemand / Iemand / Niets | Никто → niemand, без niet.
+c| Ik zie ___. (ничего не вижу) | *niets / niets niet / niet iets | Одно отрицание.
+c| Is er ___ thuis? (кто-нибудь) | *iemand / iets / ergens | Человек → iemand.
+c| Mijn bril is ___. (нигде нет) | *nergens / niemand / niets | Место → nergens.
+c| Iedereen ___ er. | *is / zijn | iedereen → единственное число.
+c| ___ kind krijgt een ijsje. | *Elk / Elke | het kind → elk.
+c| ___ dag gaan we naar buiten. | *Elke / Elk | de dag → elke.
+g| Wil je ___ drinken? (что-нибудь) | iets | Вещь → iets.
+o| Niemand heeft de vogel gezien. | Никто не видел птицу. | Niemand + единственное число, без niet.
+t| Я ничего не слышу. | Ik hoor niets. / Ik hoor niks. | Одно отрицание: niets.
+@z
+c| ___ is duur in deze winkel. (всё) | *Alles / Iedereen / Allemaal | Вещи → alles.
+g| ___ heeft gebeld. (кто-то) | Iemand | Человек → iemand.
+c| Heb je ___ lekkers? | *iets / iemand / ergens | iets + lekkers.
+t| Никто не дома. | Niemand is thuis. / Er is niemand thuis. | niemand без niet.
+@d Кто съел хлеб? | Лотте и Даан в зоопарке.
+Lotte: Kijk, er zijn hier allerlei dieren! = Смотри, тут самые разные животные!
+*Daan: Ik zie niets. Waar is de leeuw? = Я ничего не вижу. Где лев?
+Lotte: Die ligt ergens in de zon. Meestal slaapt hij. = Лежит где-то на солнце. Обычно он спит.
+Daan: En de tijger? Die is nergens. = А тигр? Его нигде нет.
+*Lotte: Niemand heeft hem vandaag gezien. = Его сегодня никто не видел.
+Daan: Wil je iets eten? Ik heb brood. = Хочешь что-нибудь съесть? У меня есть хлеб.
+Lotte: Graag! Hé, waar is het brood? = Давай! Эй, а где хлеб?
+Daan: Weg! Iemand heeft alles opgegeten! = Пропал! Кто-то всё съел!
+*Lotte: Niet iemand, maar iets: kijk, een aap! = Не кто-то, а что-то: смотри, обезьяна!
+@v
+c| Wat doet de leeuw meestal? | *slapen / eten / lopen | Meestal slaapt hij.
+c| Wie heeft de tijger gezien? | *niemand / Lotte / Daan | Niemand heeft hem vandaag gezien.
+c| Wie heeft het brood opgegeten? | *een aap / Daan / de leeuw | Kijk, een aap!
+@p
+Welk dier vind je mooi? = Какое животное тебе нравится? | Ik vind paarden heel mooi. = Мне очень нравятся лошади.
+Is er iemand bij jou thuis? = У тебя дома кто-нибудь есть? | Nee, er is niemand thuis. = Нет, никого нет дома.
+Wil je iets drinken? = Хочешь что-нибудь выпить? | Ja, een glas water graag. = Да, стакан воды, пожалуйста.
+Wat doe je meestal op zondag? = Что ты обычно делаешь в воскресенье? | Meestal blijf ik thuis, soms ga ik wandelen. = Обычно я дома, иногда хожу гулять.
+@s Опишите животное: какое оно, где живёт, что ест. 5 предложений, используйте elk, soms, meestal, niemand или niets. | Mijn buurman heeft een oud paard. Het paard staat meestal achter het huis. Elke dag brengt hij het brood en water. Soms mag ik erop rijden. Niemand kent het paard zo goed als de buurman. | У моего соседа старая лошадь. Обычно она стоит за домом. Каждый день он приносит ей хлеб и воду. Иногда мне можно на ней покататься. Никто не знает лошадь так хорошо, как сосед.
+
+@dag 5 | Цвета и размеры | Kleuren en maten
+@w
+kleur | de kleuren | цвет | in | | Welke kleur heeft je fiets? | Какого цвета твой велосипед?
+blauw | adj | синий, голубой | | | Mijn fiets is blauw. | Мой велосипед синий.
+geel | adj | жёлтый | | | De trein is geel. | Поезд жёлтый.
+groen | adj | зелёный | | | De deur is groen. | Дверь зелёная.
+bruin | adj | коричневый | | | Hij heeft bruine ogen. | У него карие глаза.
+grijs | adj | серый; седой | | | De lucht is grijs. | Небо серое.
+oranje | adj | оранжевый | | | Op Koningsdag is alles oranje. | В День короля всё оранжевое.
+roze | adj | розовый | | | Zij koopt een roze bloem. | Она покупает розовый цветок.
+breed | adj | широкий | | smal | De straat is breed. | Улица широкая.
+hoog | adj | высокий | | laag | De kerk is heel hoog. | Церковь очень высокая.
+koud | adj | холодный | | warm | Het water is te koud. | Вода слишком холодная.
+meter | de meters | метр | | | De tafel is een meter breed. | Стол шириной метр.
+kilometer | de kilometers | километр | | | Het is nog tien kilometer. | Ещё десять километров.
+leven | v leefde leefden geleefd h | жить (существовать) | van | sterven | Mijn opa leeft nog. | Мой дедушка ещё жив.
+logeren | v logeerde logeerden gelogeerd h | гостить, останавливаться | bij, in | | Wij logeren bij vrienden. | Мы гостим у друзей.
+woning | de woningen | жильё, квартира | in | | De woning heeft drie kamers. | В квартире три комнаты.
+vliegen | v vloog vlogen gevlogen hz | летать | naar | | De vogel vliegt over het water. | Птица летит над водой.
+zwemmen | v zwom zwommen gezwommen hz | плавать | in | | Wij zwemmen in zee. | Мы плаваем в море.
+twintig | num | двадцать | | | Zij is twintig jaar. | Ей двадцать лет.
+duizend | num | тысяча | | | Er wonen duizend mensen in het dorp. | В деревне живёт тысяча человек.
++dertien | num | тринадцать | | | Het kind is dertien jaar. | Ребёнку тринадцать лет.
++tweehonderd | num | двести | | | Het museum is tweehonderd jaar oud. | Музею двести лет.
++driehonderd | num | триста | | | Het is nog driehonderd meter. | Ещё триста метров.
++vierhonderd | num | четыреста | | | De kerk is vierhonderd jaar oud. | Церкви четыреста лет.
++vijfhonderd | num | пятьсот | | | De fiets kost vijfhonderd euro. | Велосипед стоит пятьсот евро.
++zeshonderd | num | шестьсот | | | Wij betalen zeshonderd euro per maand. | Мы платим шестьсот евро в месяц.
++zevenhonderd | num | семьсот | | | De school heeft zevenhonderd leerlingen. | В школе семьсот учеников.
++achthonderd | num | восемьсот | | | Het dorp heeft achthonderd huizen. | В деревне восемьсот домов.
++negenhonderd | num | девятьсот | | | De telefoon kost negenhonderd euro. | Телефон стоит девятьсот евро.
++centimeter | de centimeters | сантиметр | | | De pen is tien centimeter lang. | Ручка длиной десять сантиметров.
++zoet | adj | сладкий | | zout, zuur | De koekjes zijn te zoet. | Печенье слишком сладкое.
++zout | adj | солёный | | zoet | De soep is te zout. | Суп слишком солёный.
++vast | adj | твёрдый, постоянный; наверняка | | los | Hij heeft een vaste baan. | У него постоянная работа.
++piepklein | adj | крошечный | | enorm | Zij woont in een piepklein huis. | Она живёт в крошечном доме.
++geleden | adv | тому назад | | | Een jaar geleden kwam ik hier. | Год назад я приехал сюда.
++paar | het paren | пара; een paar — несколько | | | Ik blijf een paar dagen. | Я останусь на несколько дней.
++lezing | de lezingen | лекция, доклад | over | | De lezing duurt een uur. | Лекция длится час.
++net | adv | только что; точно (как) | | | Hij is net weg. | Он только что ушёл.
++roepen | v riep riepen geroepen h | звать, кричать | | | Mama roept de kinderen. | Мама зовёт детей.
+@g Числа от 100, цвета и размеры; leven, wonen, logeren | Getallen, kleuren, maten
+**Числа:** сначала единицы, потом десятки: 45 — _vijfenveertig_. 100 — _honderd_, 145 — _honderdvijfenveertig_, 1000 — _duizend_ (без _een_). До тысячи пишем одним словом, после _duizend_ — пробел: 1250 — _duizend tweehonderdvijftig_. Цену читаем так: €2,50 — _twee euro vijftig_.
+**Цвета** — обычные прилагательные: _een groene deur, een groen huis_. Но _oranje_ и _roze_ не меняются. _Donkerblauw, lichtblauw_ — одним словом.
+**Размер:** число + мера + прилагательное: _twee meter lang, tien centimeter breed_. Вопрос: _Hoe lang is…? Hoe hoog is…?_
+**Жить:** _wonen_ — где дом (_Ik woon in Leiden_), _leven_ — быть живым, вести жизнь (_Oma leeft nog_), _logeren_ — гостить (_Ik logeer bij mijn zus_).
+@t
+Число | Словом
+21 | eenentwintig
+38 | achtendertig
+100 | honderd
+356 | driehonderdzesenvijftig
+1000 | duizend
+2400 | vierentwintighonderd / tweeduizend vierhonderd
+@e
+De kerk is honderd meter hoog. = Церковь высотой сто метров.
+Ik zoek een donkerblauwe fiets. = Я ищу тёмно-синий велосипед.
+Wij logeren een week bij mijn ouders. = Мы неделю гостим у родителей.
+Het kost driehonderdvijftig euro. = Это стоит триста пятьдесят евро.
+@f
+Путают порядок: 45 — не «veertigvijf», а _vijfenveertig_ («пять и сорок»). На слух сначала звучат единицы, поэтому записывайте число, когда услышите его целиком.
+@x
+c| 67 — это | *zevenenzestig / zesenzeventig / zestigzeven | Сначала единицы: zeven-en-zestig.
+c| 45 — это | *vijfenveertig / veertigvijf / vierenvijftig | vijf-en-veertig.
+c| tweehonderdachtendertig — это | *238 / 283 / 328 | acht-en-dertig = 38.
+c| driehonderdnegentien — это | *319 / 390 / 391 | negentien = 19.
+c| Ik ___ in Leiden, op de Kerkstraat. | *woon / leef / logeer | Адрес → wonen.
+c| Mijn oma ___ nog, ze is negentig. | *leeft / woont / logeert | Жива → leven.
+c| Wij ___ een week bij vrienden. | *logeren / wonen / leven | Гостим → logeren.
+g| Een ___ deur. (groen) | groene | de deur → с -e.
+o| De tafel is twee meter lang. | Стол длиной два метра. | Число + мера + прилагательное.
+t| У меня синий велосипед. | Ik heb een blauwe fiets. | de fiets → blauwe.
+@z
+c| 92 — это | *tweeënnegentig / negenentwintig / negentigtwee | twee-ën-negentig.
+c| Een ___ jurk. | *roze / rozee / rozen | roze не меняется.
+g| Een ___ huis. (geel) | geel | het huis + een → без -e.
+t| Церковь высотой сто метров. | De kerk is honderd meter hoog. | Число + мера + прилагательное.
+@d В мастерской | Карим принёс велосипед в ремонт и смотрит новый.
+*Karim: Goedemiddag, mijn fiets is kapot. = Добрый день, у меня сломался велосипед.
+Fietsenmaker: Wat is het probleem? = Что с ним?
+Karim: Ik heb een lekke band en het licht doet het niet. = Спустило колесо, и фара не горит.
+*Fietsenmaker: Dat kan ik maken. Morgen is hij klaar. = Могу починить. Завтра будет готов.
+Karim: Hoeveel kost het? = Сколько это стоит?
+Fietsenmaker: Vijfendertig euro. = Тридцать пять евро.
+Karim: En die groene fiets daar? = А вон тот зелёный велосипед?
+*Fietsenmaker: Die kost vierhonderdvijftig euro. = Он стоит четыреста пятьдесят евро.
+Karim: O, dat is te duur. Heeft u ook oude fietsen? = О, это слишком дорого. А подержанные у вас есть?
+Fietsenmaker: Ja, die blauwe is honderdtwintig euro. = Да, вот тот синий — сто двадцать евро.
+@v
+c| Wat is er kapot? | *een band en het licht / de kleur / het slot | Een lekke band en het licht doet het niet.
+c| Hoeveel kost de reparatie? | *35 euro / 53 euro / 120 euro | Vijfendertig euro.
+c| Welke fiets kost 120 euro? | *de blauwe / de groene / de gele | Die blauwe is honderdtwintig euro.
+@p
+Welke kleur vind je mooi? = Какой цвет тебе нравится? | Ik vind donkerblauw heel mooi. = Мне очень нравится тёмно-синий.
+Hoe lang ben je? = Какой у тебя рост? | Ik ben een meter vijfenzeventig. = Мой рост метр семьдесят пять.
+Bij wie logeer je in de zomer? = У кого ты гостишь летом? | Ik logeer bij mijn zus. = Я гощу у сестры.
+Hoeveel kost je telefoon? = Сколько стоит твой телефон? | Hij kost driehonderd euro. = Он стоит триста евро.
+@s Составьте объявление о продаже велосипеда или мебели: цвет, размер, возраст, цена. | Te koop: een donkergroene fiets. Hij is twee jaar oud. Het licht en de banden zijn goed. De fiets is geschikt voor mensen van een meter zeventig. Hij kost honderdvijftig euro. Bel Karim! | Продаётся тёмно-зелёный велосипед. Ему два года. Фара и шины в порядке. Подходит людям ростом метр семьдесят. Стоит сто пятьдесят евро. Звоните Кариму!

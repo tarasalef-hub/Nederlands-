@@ -6,14 +6,15 @@ const rnd = n => Math.floor(Math.random() * n), pick = a => a[rnd(a.length)];
 const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const PREPS = 'aan achter bij binnen boven door in langs met na naar naast om onder op over sinds tegen tot tussen uit van vanaf voor zonder tijdens'.split(' ');
 const PERS = ['ik', 'jij', 'u', 'hij', 'zij (она)', 'wij', 'jullie', 'zij (они)'];
-const IMPERS = new Set('regenen gebeuren waaien lukken meevallen tegenvallen duren kosten kloppen'.split(' '));
+const IMPERS = new Set('regenen gebeuren waaien lukken meevallen tegenvallen duren kosten kloppen opengaan dichtgaan overgaan'.split(' '));
+const MOTION = new Set('fietsen wandelen lopen reizen rijden vliegen zwemmen varen rennen'.split(' '));
 const TENSE = { p: 'настоящее', i: 'имперфект', f: 'перфект', z: 'будущее' };
 const C = { days: [], words: [], byId: {}, lex: {}, sents: [] };
 const means = s => s.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map(x => x.trim()).filter(Boolean);
 const label = w => w.art ? (w.art + ' ' + w.nl) : w.nl;
 
 function load(lessons, gl) {
-  C.lessons = lessons; C.gl = gl; C.days = lessons.flatMap(l => l.days); C.words = lessons.flatMap(l => l.words);
+  C.lessons = lessons; C.gl = gl; C.days = lessons.flatMap(l => l.days); C.words = lessons.flatMap(l => l.words); AN.setVerbs(C.words);
   C.lex = {}; C.byId = {}; C.sents = []; C.tasks = {};
   const put = (f, w) => { f = AN.bare(f.toLowerCase()); (C.lex[f] = C.lex[f] || []).includes(w) || C.lex[f].push(w); };
   for (const w of C.words) { C.byId[w.id] = w; for (const f of GZ.forms(w)) if (!f.includes(' ')) put(f, w); }
@@ -81,7 +82,7 @@ const short = s => { const n = s.nl.split(' ').length; return n >= 2 && n <= 8; 
 function conj(w, p, t) { // p: номер лица; возвращает варианты
   const sg = p < 5, sep = w.sep ? ' ' + w.sep : '';
   const pi = p === 0 ? 0 : p < 3 ? 1 : p < 5 ? 2 : 3;
-  if (t === 'p') { let v = pi === 3 ? w.base : w.pres[pi]; const o = [v + sep];
+  if (t === 'p') { let v = pi === 3 ? w.base : w.pres[pi]; const o = [v + sep]; if (p === 0 && /(ijd|houd)$/.test(v)) o.push(v.slice(0, -1) + sep);
     if (w.nl === 'kunnen' && (p === 1 || p === 2)) o.push('kan'); if (w.nl === 'zullen' && (p === 1 || p === 2)) o.push('zal'); if (w.nl === 'willen' && (p === 1 || p === 2)) o.push('wil'); if (w.nl === 'hebben' && p === 2) o.push('heeft'); return o; }
   if (t === 'i') return [w.past[sg ? 0 : 1] + sep];
   const H = ['heb', 'hebt', 'heeft', 'hebben'][pi], Z = ['ben', 'bent', 'is', 'zijn'][pi], Zl = ['zal', 'zult', 'zal', 'zullen'][pi], G = ['ga', 'gaat', 'gaat', 'gaan'][pi];
@@ -91,7 +92,7 @@ function conj(w, p, t) { // p: номер лица; возвращает вар�
 const RULE = {
   p: w => 'Настоящее: ik — основа, jij/u/hij — основа + t, wij/jullie/zij — инфинитив.',
   i: w => /(te|de)$/.test(w.past[0]) && w.part && /[td]$/.test(w.part) ? `Правильный глагол: основа + ${w.past[0].slice(-2)} / ${w.past[0].slice(-2)}n.` : 'Неправильный глагол, формы нужно запомнить.',
-  f: w => `Перфект: ${w.aux === 'h' ? 'hebben' : w.aux === 'z' ? 'zijn' : 'hebben или zijn'} + ${w.part}.${w.aux === 'hz' ? ' С целью движения — zijn, просто действие — hebben.' : ''}`,
+  f: w => `Перфект: ${w.aux === 'h' ? 'hebben' : w.aux === 'z' ? 'zijn' : 'hebben или zijn'} + ${w.part}.${w.aux === 'hz' && MOTION.has(w.nl) ? ' С целью движения — zijn, просто действие — hebben.' : ''}`,
   z: w => 'Будущее: zullen или gaan + инфинитив.' };
 function verb(w, tenses) {
   let ts = tenses.filter(t => !(t === 'f' && (w.imp || !w.part)) && !(t === 'z' && (w.nl === 'zullen'))); if (!ts.length) ts = ['p'];

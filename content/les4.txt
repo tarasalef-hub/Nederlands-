@@ -2,7 +2,7 @@
 @dag 1 | Что ты сделал? | Wat heb je gedaan?
 @w
 lopen | v liep liepen gelopen hz | идти пешком, ходить | naar | | Ik loop naar school. | Я иду в школу пешком.
-reizen | v reisde reisden gereisd h | путешествовать, ездить | naar | | Hij heeft veel gereisd. | Он много путешествовал.
+reizen | v reisde reisden gereisd hz | путешествовать, ездить | naar | | Ik heb veel gereisd. | Я много путешествовал.
 spreken | v sprak spraken gesproken h | говорить; разговаривать | met, over | | Zij spreekt drie talen. | Она говорит на трёх языках.
 vragen | v vroeg vroegen gevraagd h | спрашивать; просить | aan, om | antwoorden | Hij vraagt mijn naam. | Он спрашивает моё имя.
 antwoorden | v antwoordde antwoordden geantwoord h | отвечать | op | vragen | Zij heeft niet geantwoord. | Она не ответила.
@@ -23,7 +23,7 @@ trots | adj | гордый | op | | Hij is trots op zijn zus. | Он горди�
 **Правильные глаголы:** _ge-_ + основа + _-t_ или _-d_. Посмотрите на последний звук перед _-en_ в инфинитиве. Если это согласная из слова **SoFT KeTCHuP** (_s, f, t, k, ch, p_), пишем _-t_: _werken → gewerkt_. Иначе _-d_: _horen → gehoord, reizen → gereisd_.
 **Неправильные** запоминаем: _gelezen, gegeten, gedaan, gesproken_.
 **Без ge-**: глаголы на _be-, ver-, ge-, ont-, her-_: _betaald, verteld, gebruikt_.
-**zijn** — когда меняется место или состояние: _gegaan, gekomen, gebleven, begonnen_. С _lopen, fietsen, wandelen_: _Ik heb gefietst_, но с целью _Ik ben naar huis gefietst_.
+**zijn** — когда меняется место или состояние: _gegaan, gekomen, gebleven, begonnen_. С _lopen, fietsen, wandelen, reizen_: _Ik heb veel gereisd_, но с целью _Ik ben naar Gent gereisd_.
 @t
 Инфинитив | Перфект | Почему
 maken | heeft gemaakt | k → t
@@ -53,6 +53,7 @@ t| Я никогда не пил пиво. | Ik heb nooit bier gedronken. | nooi
 g| Oma heeft een sprookje ___. (vertellen) | verteld | ver- → без ge-, l → -d.
 c| Reizen → Hij heeft veel ___. | *gereisd / gereist / gereizen | Смотрим на z в инфинитиве: её нет в SoFT KeTCHuP → -d.
 g| Ik ___ naar school gelopen. (hebben/zijn) | ben | Есть цель: naar school → zijn.
+c| Ik ___ naar Gent gereisd. | *ben / heb | Есть цель: naar Gent → zijn. Но без цели: Ik heb veel gereisd.
 t| Она пришла домой. | Ze is thuisgekomen. / Ze is naar huis gekomen. / Ze is thuis gekomen. | komen → is gekomen.
 @d Как прошли выходные | Коллеги говорят в понедельник утром в столовой.
 *Lotte: Wat heb je dit weekend gedaan, Karim? = Что ты делал в выходные, Карим?

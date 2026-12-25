@@ -41,7 +41,7 @@ g| Wij ___ op de trein. (wachten) | wachtten | Основа wacht + ten.
 g| Het ___ hard. (waaien) | waaide | i → -de.
 g| Hij ___ veel. (reizen) | reisde | z в инфинитиве → -de.
 g| Wij ___ een huisje aan zee. (huren) | huurden | r → -den, множественное число.
-c| Jij ___ altijd naar school. | *fietste / fietstet / fietsde | Одна форма для ик, jij, hij: fietste.
+c| Jij ___ altijd naar school. | *fietste / fietstet / fietsde | Одна форма для ik, jij, hij: fietste.
 c| Ik ___ op zijn vraag. | *antwoordde / antwoorde / antwoordte | Основа на d: antwoord + de.
 o| Vroeger werkte mijn vader op zee. | Раньше мой отец работал в море. | Время — глагол — подлежащее.
 t| Вчера шёл дождь. | Gisteren regende het. / Het regende gisteren. / Gisteren heeft het geregend. / Het heeft gisteren geregend. | regenen → regende, инверсия после gisteren.

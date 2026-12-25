@@ -324,7 +324,7 @@ Waar eet je graag? = Где ты любишь есть? | Ik eet graag thuis. = 
 maar | conj | но | | | Het huis is klein, maar leuk. | Дом маленький, но приятный.
 want | conj | потому что, так как | | | Ik blijf thuis, want ik werk. | Я остаюсь дома, потому что работаю.
 wel | adv | да, всё-таки (противоположно «не»); довольно | | niet | Ik kook wel. | А я готовлю.
-zoals | conj | как, например | | | Hij leest graag, zoals ik. | Он любит читать, как и я.
+zoals | conj | как, например | | | Zij drinkt graag iets warms, zoals koffie. | Она любит пить что-нибудь тёплое, например кофе.
 trouwens | adv | кстати | | | Ik ben trouwens getrouwd. | Я, кстати, женат.
 natuurlijk | adj | конечно; естественный | | onnatuurlijk | Natuurlijk kom ik. | Конечно, я приду.
 iedereen | pron | все, каждый | | niemand | Iedereen is thuis. | Все дома.
@@ -341,6 +341,7 @@ pilsje | het pilsjes | стакан или бутылка светлого пи�
 Второе место — это вторая часть предложения, а не второе слово: _Mijn broer Daan woont hier._
 Время обычно стоит раньше места: _Ik werk vandaag thuis._
 Союзы _en_ (и), _maar_ (но), _want_ (потому что), _of_ (или) порядок слов не меняют. После них снова подлежащее и глагол: _Ik blijf thuis, want ik werk._
+**net als** — «так же, как»: _Zij leest graag, net als ik._ **zoals** — «например»: _iets warms, zoals koffie_.
 **С большой буквы** пишем имена, города, страны, языки: _Els, Utrecht, Nederland, Nederlands_. Дни и месяцы — с маленькой: _maandag, mei_.
 @t
 1 | 2 (глагол) | остальное
@@ -367,7 +368,7 @@ g| Ik woon alleen, ___ ik heb een hond. (но) | maar | но = maar.
 t| Я живу один, но у меня есть кошка. | Ik woon alleen, maar ik heb een poes. / Ik woon alleen, maar ik heb een kat. | maar + обычный порядок слов.
 t| Он готовит, потому что любит готовить. | Hij kookt, want hij kookt graag. | want + подлежащее + глагол.
 @z
-c| Zij leest graag, ___ ik. | *zoals / want / of | «как и я» — zoals ik.
+c| Zij leest graag, net ___ ik. | *als / want / of | «как и я» — net als ik.
 o| Ik woon alleen, maar ik eet vaak samen. | Я живу один, но часто ем вместе с кем-то. | После maar снова подлежащее и глагол.
 g| Hij komt, ___ hij blijft thuis. (или) | of | или = of.
 t| Все дома. | Iedereen is thuis. | iedereen — единственное число: is.
@@ -379,7 +380,7 @@ Tekst: Ik studeer en mijn zus werkt in een winkel. = Я учусь, а моя с
 *Tekst: Ik doe het huishouden, want zij werkt veel. = Я веду хозяйство, потому что она много работает.
 Tekst: Ik kook graag, maar de was is verschrikkelijk! = Я люблю готовить, но стирка — это ужас!
 Tekst: We hebben trouwens ook een poes. = Кстати, у нас ещё есть кошка.
-*Tekst: De poes is lui, zoals iedereen thuis. = Кошка ленивая, как и все дома.
+*Tekst: De poes is lui, net als iedereen thuis. = Кошка ленивая, как и все дома.
 Tekst: Dat is natuurlijk gewoon leuk. = Это, конечно, просто мило.
 @v
 c| Waar woont Sofia? | *in Utrecht / in Odessa / in een winkel | Ik woon nu in Utrecht.

@@ -3,7 +3,7 @@
 'use strict';
 const V = 'aeiou';
 /* глаголы с безударным последним слогом: гласную в основе не удваиваем */
-const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen'.split(' '));
+const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen'.split(' '));
 const PRES = { zijn: ['ben', 'bent', 'is'], hebben: ['heb', 'hebt', 'heeft'], gaan: ['ga', 'gaat', 'gaat'], staan: ['sta', 'staat', 'staat'], doen: ['doe', 'doet', 'doet'], zien: ['zie', 'ziet', 'ziet'],
   kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'] };
 const BASES = ['gaan', 'staan', 'doen', 'zien', 'komen'];
@@ -98,8 +98,8 @@ function forms(w) {
   const s = new Set([w.nl]);
   if (w.pl) s.add(w.pl);
   if (w.pos === 'adj') s.add(w.e);
-  if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.part) { s.add(w.part);} 
-    if (w.sep) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); s.add(w.sep + 'te' + w.base); } }
+  if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); if (/(ijd|houd)$/.test(w.pres[0])) s.add(w.pres[0].slice(0, -1)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.part) { s.add(w.part);} 
+    if (w.sep) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); } }
   return [...s];
 }
 const TOK = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ÿ]+)*|['’][smtnk]\b/g;

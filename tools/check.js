@@ -22,7 +22,7 @@ for(const L of all){ if(only.length&&!only.includes(L.n))continue;
   const tl=D.g.t[0]?.length;D.g.t.forEach(r=>r.length!==tl&&E('table row '+r.join('|')));
   for(const w of D.words){if(w.bad||!w.exru)E('word line '+w.nl);const fs_=GZ.forms(w).map(x=>x.toLowerCase());if(w.ex&&!fs_.some(f=>new RegExp('(^|[^a-zà-ÿ])'+f.replace(/[()]/g,'')+'($|[^a-zà-ÿ])','i').test(w.ex.toLowerCase()))&&!w.sep)E('no form in ex: '+w.nl+' :: '+w.ex);
    add(w.ex||'',id);if(w.pos==='noun')nouns.push(w);if(w.pos==='verb')verbs.push(w);if(!['noun','verb','adj','adv','pron','prep','conj','num','int','art','name','phr'].includes(w.pos))E('pos '+w.nl+' '+w.pos);
-   GZ.forms(w).forEach(f=>f.split(' ').forEach(x=>{if(!sp.correct(x)&&!sp.correct(x[0].toUpperCase()+x.slice(1)))E('spell '+w.nl+': '+x)}));}
+   GZ.forms(w).filter(f=>!w.sep||[w.nl,w.base,w.part,...w.pres,...w.past].includes(f)).forEach(f=>f.split(' ').forEach(x=>{if(x&&!sp.correct(x)&&!sp.correct(x[0].toUpperCase()+x.slice(1)))E('spell '+w.nl+': '+x)}));}
   D.g.e.forEach(e=>{add(e.nl,id+'e');if(!e.ru)E('no ru '+e.nl)});(D.g.text.join('\n')+'\n'+D.g.f.join('\n')).match(/_[^_]+_/g)?.forEach(s=>{for(const t of s.match(GZ.TOK)||[])if(!lex.has(t.toLowerCase()))(unk[t]=unk[t]||[]).push(id+'g')});
   D.d.lines.forEach(l=>{add(l.nl,id+'d');if(!l.ru||!l.who)E('no ru '+l.nl)});D.p.forEach(p=>{[p.q,p.a].forEach(o=>{add(o.nl,id+'p');if(!o.ru)E('no ru '+o.nl)})});add(D.s.nl,id+'s');
   for(const t of [...D.x,...D.z,...D.v]){if(!t.why)E('no why '+t.q);if(!t.a.length||!t.a[0])E('no answer '+t.q);

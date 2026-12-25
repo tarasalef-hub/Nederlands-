@@ -1,0 +1,447 @@
+@les 6 | Тело, здоровье, календарь | Lichaam, gezondheid, kalender | 92
+@dag 1 | Письмо от друга | Een brief van een vriend
+@w
+krijgen | v kreeg kregen gekregen h | получать | van | geven | Ik heb een brief gekregen. | Я получил письмо.
+worden | v werd werden geworden z | становиться | | | Hij wil leraar worden. | Он хочет стать учителем.
+liggen | v lag lagen gelegen h | лежать | in, op | staan | De brief ligt op tafel. | Письмо лежит на столе.
+gebeuren | v gebeurde gebeurden gebeurd z | происходить, случаться | met | | Wat is er gebeurd? | Что случилось?
+verschijnen | v verscheen verschenen verschenen z | появляться; выходить (о книге) | | verdwijnen | Zijn boek is verschenen. | Его книга вышла.
+eruitzien | v zag-eruit zagen-eruit eruitgezien h | выглядеть | | | Je ziet er goed uit! | Ты хорошо выглядишь!
+bellen | v belde belden gebeld h | звонить | met, naar | | Ik bel je morgen. | Я позвоню тебе завтра.
+oefenen | v oefende oefenden geoefend h | упражняться, тренироваться | | | Wij oefenen elke dag. | Мы тренируемся каждый день.
+vervelen | v verveelde verveelden verveeld h | надоедать; zich vervelen — скучать | | | Zij verveelt zich thuis. | Ей дома скучно.
+oefening | de oefeningen | упражнение | | | Deze oefening is makkelijk. | Это упражнение лёгкое.
+brief | de brieven | письмо | aan, van | | Zij schreef een lange brief. | Она написала длинное письмо.
+kus | de kussen | поцелуй | | | Een dikke kus van oma! | Крепкий поцелуй от бабушки!
+bezoek | het bezoeken | визит; гости | aan, op | | Wij krijgen vanavond bezoek. | Сегодня вечером у нас гости.
+leraar | de leraren | учитель | | | De leraar gaf ons huiswerk. | Учитель дал нам домашнее задание.
+grap | de grappen | шутка | over | | Hij vertelde een grap. | Он рассказал шутку.
+grappig | adj | смешной | | flauw | Het was een grappige film. | Это был смешной фильм.
+uitspraak | de uitspraken | произношение | van | | Haar uitspraak is heel goed. | У неё очень хорошее произношение.
+foto | de foto's | фотография | van, op | | Hij heeft een foto gemaakt. | Он сделал фотографию.
+beter | adj | лучший; лучше; выздоровевший | | slechter | Ik voel me vandaag beter. | Сегодня я чувствую себя лучше.
+dom | adj | глупый | | slim | Dat was een domme grap. | Это была глупая шутка.
++engel | de engelen | ангел | | | Je bent een engel! | Ты ангел!
+@g Неправильные глаголы: три формы | Onregelmatige werkwoorden
+У неправильных глаголов меняется гласный. Учите сразу три формы: **инфинитив — имперфект — причастие**. Удобно запоминать группами.
+**ij — ee — e:** _schrijven — schreef — geschreven, krijgen — kreeg — gekregen, blijven — bleef — gebleven_.
+**i — o — o:** _drinken — dronk — gedronken, vinden — vond — gevonden, beginnen — begon — begonnen_.
+**e — a — o:** _nemen — nam — genomen, spreken — sprak — gesproken, komen — kwam — gekomen_.
+**e/i — a — e:** _lezen — las — gelezen, eten — at — gegeten, liggen — lag — gelegen, geven — gaf — gegeven_.
+**a — ie — a:** _slapen — sliep — geslapen, laten — liet — gelaten_; похоже _lopen — liep — gelopen_.
+Отдельно: _worden — werd — geworden, denken — dacht — gedacht, brengen — bracht — gebracht_.
+@t
+Инфинитив | Имперфект | Перфект
+krijgen | kreeg, kregen | heeft gekregen
+worden | werd, werden | is geworden
+liggen | lag, lagen | heeft gelegen
+nemen | nam, namen | heeft genomen
+vinden | vond, vonden | heeft gevonden
+slapen | sliep, sliepen | heeft geslapen
+lopen | liep, liepen | heeft gelopen
+@e
+Ik kreeg gisteren een brief. = Вчера я получил письмо.
+Zij is lerares geworden. = Она стала учительницей.
+Hij heeft lang in bed gelegen. = Он долго лежал в кровати.
+Wij vonden de film grappig. = Фильм показался нам смешным.
+@f
+Путают _liggen_ (лежать: _lag, gelegen_) и _leggen_ (класть: _legde, gelegd_). _Het boek ligt op tafel. Ik leg het boek op tafel._
+@x
+g| Gisteren ___ ik een brief. (krijgen) | kreeg | krijgen — kreeg — gekregen.
+g| Ik heb een brief ___. (schrijven) | geschreven | schrijven — schreef — geschreven.
+g| Zij is ziek ___. (worden) | geworden | worden — werd — geworden.
+g| Wij hebben zijn huis niet ___. (vinden) | gevonden | vinden — vond — gevonden.
+g| Hij ___ gisteren naar school. (lopen) | liep | lopen — liep — gelopen.
+c| De foto ___ op tafel. | *lag / legde / gelegen | Лежать: liggen — lag.
+c| Heb je goed ___? | *geslapen / geslaapt / gesliepen | slapen — sliep — geslapen.
+c| Wij ___ gisteren veel koffie. | *dronken / dronk / drinkten | Множественное число: dronken.
+o| Wat is er gisteren gebeurd? | Что вчера случилось? | is … gebeurd: причастие в конце.
+t| Я получил подарок. | Ik heb een cadeau gekregen. / Ik kreeg een cadeau. | krijgen — kreeg — gekregen.
+@z
+g| Hij heeft de tram ___. (nemen) | genomen | nemen — nam — genomen.
+c| Ik heb het boek op tafel ___. | *gelegd / gelegen | Класть: leggen — gelegd.
+g| Wij ___ een mooi boek. (lezen, имперфект) | lazen | lezen — las, lazen.
+t| Он стал учителем. | Hij is leraar geworden. / Hij werd leraar. | worden с zijn, профессия без артикля.
+@d Письмо из Гента | София рассказывает Кариму про письмо от старой подруги.
+*Karim: Je kijkt zo blij. Wat is er gebeurd? = Ты такая радостная. Что случилось?
+Sofia: Ik heb een brief gekregen van Eva! = Я получила письмо от Евы!
+Karim: Een brief? Schrijft zij nog op papier? = Письмо? Она ещё пишет на бумаге?
+*Sofia: Ja, en er lag een foto bij. = Да, и там была фотография.
+Karim: Ze ziet er grappig uit met die hoed! = Она смешно выглядит в этой шляпе!
+Sofia: Ze is lerares geworden in Gent. = Она стала учительницей в Генте.
+Karim: Leuk! Hebben jullie samen gestudeerd? = Здорово! Вы вместе учились?
+Sofia: Nee, zij heeft mij Nederlands geleerd. = Нет, она учила меня нидерландскому.
+*Sofia: Wij oefenden elke dag de uitspraak. = Мы каждый день тренировали произношение.
+Karim: Dan was ze een goede lerares! = Тогда она была хорошей учительницей!
+@v
+c| Wat heeft Sofia gekregen? | *een brief met een foto / een hoed / een boek | Een brief … er lag een foto bij.
+c| Wat is Eva geworden? | *lerares / dokter / student | Ze is lerares geworden.
+c| Wat oefenden ze elke dag? | *de uitspraak / de grammatica / grappen | Wij oefenden elke dag de uitspraak.
+@p
+Heb je pas een cadeau gekregen? = Ты недавно получал подарок? | Ja, ik heb een boek gekregen. = Да, я получил книгу.
+Wat wilde je vroeger worden? = Кем ты раньше хотел стать? | Ik wilde leraar worden. = Я хотел стать учителем.
+Heb je goed geslapen? = Ты хорошо спал? | Ja, ik heb heel goed geslapen. = Да, я очень хорошо спал.
+Wanneer heb je je familie gebeld? = Когда ты звонил семье? | Ik heb gisteren mijn moeder gebeld. = Вчера я звонил маме.
+@s Напишите короткое письмо другу: что вы делали на прошлой неделе. Минимум 5 неправильных глаголов. | Lieve Eva, bedankt voor je brief! Vorige week heb ik veel gelezen. Ik ben naar zee gegaan en ik heb lekker geslapen. Zondag kreeg ik bezoek. We dronken koffie en aten taart. Een dikke kus, Sofia | Дорогая Ева, спасибо за письмо! На прошлой неделе я много читала. Я съездила к морю и хорошо спала. В воскресенье ко мне приходили гости. Мы пили кофе и ели торт. Целую, София
+
+@dag 2 | У врача | Bij de huisarts
+@w
+dokter | de dokters | врач | naar, bij | | Ik moet naar de dokter. | Мне надо к врачу.
+ziek | adj | больной | van | gezond | Mijn dochter is ziek. | Моя дочь болеет.
+gezond | adj | здоровый; полезный | | ziek, ongezond | Fietsen is gezond. | Ездить на велосипеде полезно.
+pijn | de pijnen | боль | in, aan | | Ik heb pijn in mijn rug. | У меня болит спина.
+koorts | de - | температура, жар | | | Het kind heeft koorts. | У ребёнка температура.
+griep | de - | грипп | | | Zij ligt in bed met griep. | Она лежит в постели с гриппом.
+verkouden | adj verkouden | простуженный | | | Ik ben erg verkouden. | Я сильно простужен.
+medicijn | het medicijnen | лекарство | tegen, voor | | Neem dit medicijn na het eten. | Примите это лекарство после еды.
+hoofd | het hoofden | голова | | | Mijn hoofd doet pijn. | У меня болит голова.
+keel | de kelen | горло | | | Zij heeft een rode keel. | У неё красное горло.
+buik | de buiken | живот | | | Hij heeft pijn in zijn buik. | У него болит живот.
+rug | de ruggen | спина | | | Mijn rug is moe. | У меня устала спина.
+arm | de armen | рука (от плеча до кисти) | | been | Mijn arm doet pijn. | У меня болит рука.
+hand | de handen | кисть, рука | | voet | Geef me je hand. | Дай мне руку.
+been | het benen | нога; кость | | arm | Hij heeft lange benen. | У него длинные ноги.
+voet | de voeten | стопа, нога | | hand | Mijn voeten zijn koud. | У меня холодные ноги.
+oor | het oren | ухо | | | De hond heeft grote oren. | У собаки большие уши.
+mond | de monden | рот | | | Doe uw mond open. | Откройте рот.
+neus | de neuzen | нос | | | Mijn neus is rood. | У меня красный нос.
+tand | de tanden | зуб | | | Het kind heeft twee tanden. | У ребёнка два зуба.
++lichaam | het lichamen | тело | | | Sport is goed voor het lichaam. | Спорт полезен для тела.
++gezicht | het gezichten | лицо | | | Zij heeft een lief gezicht. | У неё милое лицо.
++hoofdpijn | de - | головная боль | | | Ik heb hoofdpijn. | У меня болит голова.
++keelpijn | de - | боль в горле | | | Heb je keelpijn? | У тебя болит горло?
++buikpijn | de - | боль в животе | | | Het kind heeft buikpijn. | У ребёнка болит живот.
++maag | de magen | желудок | | | Koffie is slecht voor mijn maag. | Кофе вреден для моего желудка.
++maagpijn | de - | боль в желудке | | | Van koffie krijg ik maagpijn. | От кофе у меня болит желудок.
++ziekte | de ziekten | болезнь | | gezondheid | Griep is een ziekte. | Грипп — это болезнь.
++hart | het harten | сердце | | | Mijn hart klopt snel. | Моё сердце быстро бьётся.
++bloed | het - | кровь | | | Er komt bloed uit mijn neus. | У меня идёт кровь из носа.
++borst | de borsten | грудь | | | Hij heeft pijn op de borst. | У него боль в груди.
++hals | de halzen | шея (спереди) | | | Zij heeft een lange hals. | У неё длинная шея.
++nek | de nekken | шея (сзади) | | | Mijn nek doet pijn. | У меня болит шея.
++schouder | de schouders | плечо | | | Hij heeft brede schouders. | У него широкие плечи.
++elleboog | de ellebogen | локоть | | | Mijn elleboog is rood. | У меня красный локоть.
++pols | de polsen | запястье; пульс | | | Het horloge zit om mijn pols. | Часы у меня на запястье.
++vinger | de vingers | палец (на руке) | | teen | Een hand heeft vijf vingers. | На руке пять пальцев.
++nagel | de nagels | ноготь | | | Zijn nagels zijn te lang. | У него слишком длинные ногти.
++knie | de knieën | колено | | | Ik heb pijn aan mijn knie. | У меня болит колено.
++enkel | de enkels | щиколотка | | | Mijn enkel is dik. | У меня опухла щиколотка.
++hiel | de hielen | пятка | | | Mijn hiel doet pijn. | У меня болит пятка.
++teen | de tenen | палец (на ноге) | | vinger | Hij staat op mijn teen. | Он стоит у меня на пальце.
++tong | de tongen | язык (во рту) | | | De hond heeft een lange tong. | У собаки длинный язык.
++lip | de lippen | губа | | | Haar lippen zijn droog. | У неё сухие губы.
++kin | de kinnen | подбородок | | | Hij heeft een brede kin. | У него широкий подбородок.
++wang | de wangen | щека | | | Oma gaf een kus op mijn wang. | Бабушка поцеловала меня в щёку.
++voorhoofd | het voorhoofden | лоб | | | Je voorhoofd is warm. | У тебя горячий лоб.
++wenkbrauw | de wenkbrauwen | бровь | | | Hij heeft zwarte wenkbrauwen. | У него чёрные брови.
++wimper | de wimpers | ресница | | | Zij heeft lange wimpers. | У неё длинные ресницы.
++baard | de baarden | борода | | | Mijn vader heeft een baard. | У моего отца борода.
+@g pijn hebben; приём у врача | Klachten bij de huisarts
+«У меня болит…» говорят тремя способами:
+**Ik heb pijn in…** — _Ik heb pijn in mijn rug._ С коленом, рукой, ногой — _aan_: _pijn aan mijn knie_.
+**… doet pijn** — _Mijn hoofd doet pijn. Mijn voeten doen pijn._
+**Одним словом** — _Ik heb hoofdpijn, keelpijn, buikpijn_, без артикля.
+Перед частями тела ставим _mijn, zijn, haar_, а не артикль: _Ik was mijn handen._
+**Записаться к врачу:** _Goedemorgen, ik wil graag een afspraak maken._ Врач спрашивает: _Wat zijn uw klachten? Hoe lang heeft u dat al?_ Ответ: _Al drie dagen_ — «уже три дня», и глагол в настоящем времени.
+@t
+Фраза | Перевод
+Ik heb koorts. | У меня температура.
+Ik ben verkouden. | Я простужен.
+Ik ben misselijk. | Меня тошнит.
+Ik moet hoesten. | Я кашляю.
+Hoe lang heeft u dat al? | Как давно это у вас?
+Beterschap! | Выздоравливайте!
+@e
+Mijn keel doet pijn. = У меня болит горло.
+Ik heb al drie dagen hoofdpijn. = У меня уже три дня болит голова.
+Zij heeft pijn aan haar voet. = У неё болит стопа.
+Ik wil graag een afspraak maken. = Я хотел бы записаться на приём.
+@f
+«Я болею три дня» — не «Ik was ziek drie dagen». Если болезнь ещё не прошла, нужно настоящее время и _al_: _Ik ben al drie dagen ziek._
+@x
+c| Mijn hoofd ___ pijn. | *doet / heeft / is | … doet pijn.
+c| Mijn voeten ___ pijn. | *doen / doet / hebben | Множественное число: doen.
+c| Ik ___ hoofdpijn. | *heb / ben / doe | hoofdpijn hebben.
+c| Ik ___ verkouden. | *ben / heb / doe | verkouden zijn.
+g| Ik heb pijn ___ mijn rug. | in | pijn in mijn rug.
+g| Ik ben ___ drie dagen ziek. (уже) | al | al + срок, глагол в настоящем.
+c| Как записаться к врачу? | *Ik wil graag een afspraak maken. / Ik wil een dokter kopen. / Ik kom nu. | een afspraak maken — «записаться».
+c| Врач спрашивает: Wat zijn uw klachten? Что он хочет знать? | *Что вас беспокоит? / Сколько вам лет? / Где вы живёте? | klachten — жалобы.
+o| Hoe lang heeft u al koorts? | Как давно у вас температура? | Hoe lang + глагол + подлежащее + al.
+t| У меня болит спина. | Ik heb pijn in mijn rug. / Mijn rug doet pijn. / Ik heb rugpijn. | Три способа, все верны.
+@z
+c| Ik ___ koorts. | *heb / ben / doe | koorts hebben.
+c| Больному желают: | *Beterschap! / Welterusten! / Eet smakelijk! | Beterschap — «выздоравливай(те)».
+g| Mijn oor ___ pijn. (doen) | doet | Одно ухо: doet.
+t| Ребёнок болеет. | Het kind is ziek. | ziek zijn.
+@d Приём у врача | Карим пришёл к своему huisarts.
+Dokter: Goedemorgen, wat zijn uw klachten? = Доброе утро, на что жалуетесь?
+*Karim: Ik heb keelpijn en ik ben erg moe. = У меня болит горло, и я очень устал.
+Dokter: Hoe lang heeft u dat al? = Как давно это у вас?
+*Karim: Al vier dagen. Ik heb ook koorts. = Уже четыре дня. Ещё у меня температура.
+Dokter: Doe uw mond maar open. Ja, uw keel is rood. = Откройте рот. Да, горло красное.
+Karim: Is het griep, dokter? = Это грипп, доктор?
+Dokter: Ja, dat denk ik wel. U moet veel drinken en slapen. = Думаю, да. Вам надо много пить и спать.
+Karim: Krijg ik een medicijn? = Вы дадите мне лекарство?
+*Dokter: Neem drie keer per dag paracetamol. = Принимайте парацетамол три раза в день.
+Dokter: Bel me als het niet beter wordt. Beterschap! = Позвоните, если не станет лучше. Выздоравливайте!
+@v
+c| Hoe lang is Karim al ziek? | *vier dagen / drie dagen / een week | Al vier dagen.
+c| Wat heeft Karim? | *griep / buikpijn / pijn in zijn rug | Is het griep? – Ja, dat denk ik wel.
+c| Wat moet Karim doen? | *veel drinken en slapen / veel lopen / naar kantoor gaan | U moet veel drinken en slapen.
+@p
+Wat zijn uw klachten? = Что вас беспокоит? | Ik heb pijn in mijn buik. = У меня болит живот.
+Hoe lang heeft u dat al? = Как давно это у вас? | Al twee dagen. = Уже два дня.
+Heeft u koorts? = У вас температура? | Nee, maar ik ben wel verkouden. = Нет, но я простужен.
+Gebruikt u medicijnen? = Вы принимаете лекарства? | Nee, ik gebruik geen medicijnen. = Нет, я не принимаю лекарств.
+@s Напишите сообщение на работу: вы заболели и не придёте. Что болит, как давно, когда позвоните. | Beste Els, ik kan vandaag helaas niet komen. Ik ben ziek. Ik heb al twee dagen koorts en keelpijn. Vandaag blijf ik in bed. Ik bel je morgen. Groeten, Karim | Уважаемая Элс, сегодня я, к сожалению, не могу прийти. Я болен. У меня уже два дня температура и болит горло. Сегодня останусь в постели. Позвоню вам завтра. С приветом, Карим
+
+@dag 3 | Год и праздники | Het jaar
+@w
+jaar | het jaren | год | in | | Ik woon hier al een jaar. | Я живу здесь уже год.
+maand | de maanden | месяц | in | | De maand mei is mooi. | Май — красивый месяц.
+week | de weken | неделя | in | | Een week heeft zeven dagen. | В неделе семь дней.
+begin | het - | начало | aan, in | einde | Het is het begin van het jaar. | Это начало года.
+lente | de lentes | весна | in | herfst | In de lente is alles groen. | Весной всё зелёное.
+zomer | de zomers | лето | in | winter | In de zomer gaan wij naar zee. | Летом мы ездим к морю.
+herfst | de - | осень | in | lente | In de herfst waait het vaak. | Осенью часто дует ветер.
+winter | de winters | зима | in | zomer | De winter is lang. | Зима длинная.
+januari | de - | январь | in | | Het jaar begint in januari. | Год начинается в январе.
+februari | de - | февраль | in | | Februari is een korte maand. | Февраль — короткий месяц.
+maart | de - | март | in | | In maart begint de lente. | В марте начинается весна.
+april | de - | апрель | in | | In april zijn er veel bloemen. | В апреле много цветов.
+mei | de - | май | in | | Op 5 mei zijn wij vrij. | 5 мая мы свободны.
+juni | de - | июнь | in | | In juni zijn de dagen lang. | В июне дни длинные.
+juli | de - | июль | in | | In juli is het vaak warm. | В июле часто тепло.
+augustus | de - | август | in | | Mijn zoon is in augustus geboren. | Мой сын родился в августе.
+september | de - | сентябрь | in | | De school begint in september. | Школа начинается в сентябре.
+oktober | de - | октябрь | in | | In oktober regent het veel. | В октябре много дождей.
+november | de - | ноябрь | in | | In november is het vroeg donker. | В ноябре рано темнеет.
+december | de - | декабрь | in | | December is een gezellige maand. | Декабрь — уютный месяц.
++voorjaar | het - | весна | in | najaar | Het voorjaar is begonnen. | Весна началась.
++najaar | het - | осень | in | voorjaar | In het najaar vallen de bladeren. | Осенью падают листья.
++jaargetijde | het jaargetijden | время года | | | De zomer is een warm jaargetijde. | Лето — тёплое время года.
+@g Дни, месяцы, даты; op, in, om | Tijdsbepalingen
+**op** — день и дата: _op maandag, op 5 mei_ (читаем: _vijf mei_). **in** — месяц, время года, год: _in mei, in de zomer, in 2024_. **om** — часы: _om acht uur_. **aan het begin van** — в начале.
+Запомните от точного к общему: _om_ час, _op_ день, _in_ месяц и год.
+Дни и месяцы пишем с маленькой буквы, месяцы — без артикля.
+«Каждую неделю» — _elke week_, «каждый год» — _elk jaar_. «На прошлой неделе» — _vorige week_, «на следующей» — _volgende week_, без предлога.
+**Год читаем так:** 1995 — _negentienvijfennegentig_, 2024 — _tweeduizendvierentwintig_.
+@t
+Предлог | С чем | Пример
+om | часы | om half negen
+op | день, дата | op vrijdag, op 1 april
+in | месяц, сезон, год | in juli, in de winter
+in | часть дня с артиклем | in de ochtend
+— | elke, vorige, volgende | vorige maand
+@e
+Mijn zus is op 3 maart geboren. = Моя сестра родилась 3 марта.
+In de winter is het vroeg donker. = Зимой рано темнеет.
+De les begint op maandag om negen uur. = Урок начинается в понедельник в девять.
+Volgende week heb ik vakantie. = На следующей неделе у меня отпуск.
+@f
+Русское «в» — это три разных предлога: «в пятницу» — _op vrijdag_, «в мае» — _in mei_, «в пять» — _om vijf uur_.
+@x
+c| ___ maandag werk ik niet. | *Op / In / Om | День → op.
+c| ___ juli gaan wij naar zee. | *In / Op / Om | Месяц → in.
+c| De film begint ___ acht uur. | *om / op / in | Час → om.
+c| Zij is ___ 12 mei geboren. | *op / in / om | Дата → op.
+c| ___ de zomer slaap ik buiten. | *In / Op / Om | Время года → in.
+c| Ik ben ___ 1990 geboren. | *in / op / om | Год → in.
+c| Где всё написано верно? | *op vrijdag 5 april / op Vrijdag 5 April / in vrijdag 5 april | Дни и месяцы с маленькой буквы, дата с op.
+g| ___ week ga ik naar de dokter. (на следующей) | Volgende | volgende week — без предлога.
+o| In de herfst regent het vaak. | Осенью часто идёт дождь. | Время — глагол — подлежащее.
+t| Урок начинается в девять часов. | De les begint om negen uur. | Час → om.
+@z
+c| Wij eten ___ zondag samen. | *op / in / om | День → op.
+c| ___ week was ik ziek. | *Vorige / In vorige / Op vorige | vorige week без предлога.
+c| Какой месяц идёт после maart? | *april / mei / februari | maart, april, mei.
+t| Летом мы ездим к морю. | In de zomer gaan we naar zee. / We gaan in de zomer naar zee. | in de zomer + инверсия.
+@d Когда у тебя день рождения? | Лотте записывает дни рождения коллег.
+*Lotte: Karim, wanneer ben je jarig? = Карим, когда у тебя день рождения?
+Karim: Op 21 januari, midden in de winter. = 21 января, посреди зимы.
+Lotte: En jij, Sofia? = А у тебя, София?
+*Sofia: In de zomer, op 8 juli. = Летом, 8 июля.
+Karim: Dan ben je vaak met vakantie! = Тогда ты часто в отпуске!
+Sofia: Ja, vorig jaar was ik op mijn verjaardag aan zee. = Да, в прошлом году в свой день рождения я была у моря.
+Lotte: Ik ben in april jarig. Dan regent het altijd. = А у меня день рождения в апреле. Тогда всегда идёт дождь.
+Karim: En Daan? = А у Даана?
+*Lotte: Daan is volgende week jarig, op vrijdag. = У Даана на следующей неделе, в пятницу.
+Sofia: Volgende week al? Dan hebben we een cadeau nodig! = Уже на следующей неделе? Тогда нужен подарок!
+@v
+c| Wanneer is Sofia jarig? | *op 8 juli / op 21 januari / in april | In de zomer, op 8 juli.
+c| In welk jaargetijde is Karim jarig? | *in de winter / in de lente / in de herfst | Midden in de winter.
+c| Wie is volgende week jarig? | *Daan / Lotte / Karim | Daan is volgende week jarig.
+@p
+Wanneer ben je jarig? = Когда у тебя день рождения? | Ik ben op 4 mei jarig. = У меня день рождения 4 мая.
+Wat doe je in de zomer? = Что ты делаешь летом? | In de zomer ga ik naar mijn ouders. = Летом я езжу к родителям.
+Op welke dagen werk je? = По каким дням ты работаешь? | Ik werk van maandag tot vrijdag. = Я работаю с понедельника по пятницу.
+Welke maand vind je mooi? = Какой месяц тебе нравится? | Ik vind mei mooi, want dan is alles groen. = Мне нравится май, потому что всё зелёное.
+@s Расскажите о своём годе: что вы делаете зимой, весной, летом, осенью. 5 предложений с датами. | In januari begint mijn cursus. In de lente werk ik in de tuin. Op 27 april vieren we Koningsdag. In de zomer gaan we naar zee. In december zijn we met de familie samen. | В январе начинается мой курс. Весной я работаю в саду. 27 апреля мы празднуем День короля. Летом ездим к морю. В декабре мы вместе с семьёй.
+
+@dag 4 | Поездка на выходные | Een weekend weg
+@w
+maandag | de maandagen | понедельник | op | | Op maandag begint de week. | В понедельник начинается неделя.
+dinsdag | de dinsdagen | вторник | op | | Dinsdag heb ik les. | Во вторник у меня урок.
+woensdag | de woensdagen | среда | op | | Op woensdag zijn de kinderen vrij. | В среду дети свободны.
+donderdag | de donderdagen | четверг | op | | Donderdag bel ik de dokter. | В четверг я позвоню врачу.
+vrijdag | de vrijdagen | пятница | op | | Op vrijdag eten wij vis. | В пятницу мы едим рыбу.
+zaterdag | de zaterdagen | суббота | op | | Zaterdag gaan wij naar het bos. | В субботу мы идём в лес.
+ochtend | de ochtenden | утро | in | avond | In de ochtend drink ik koffie. | Утром я пью кофе.
+middag | de middagen | день (после полудня) | in | | Wij komen in de middag. | Мы придём днём.
+avond | de avonden | вечер | in | ochtend | Het was een mooie avond. | Это был прекрасный вечер.
+vanochtend | adv | сегодня утром | | vanavond | Vanochtend was ik ziek. | Сегодня утром я был болен.
+vanmiddag | adv | сегодня днём | | | Vanmiddag heb ik een afspraak. | Сегодня днём у меня встреча.
+vannacht | adv | этой ночью | | | Vannacht heb ik slecht geslapen. | Этой ночью я плохо спал.
+tijd | de tijden | время | voor | | Ik heb vandaag geen tijd. | У меня сегодня нет времени.
+uit | prep | из | | in | Zij komt uit Gent. | Она из Гента.
+tegen | prep | против; к (о времени); кому (сказать) | | voor | Hij zei het tegen mij. | Он сказал это мне.
+ergens | adv | где-то, где-нибудь | | nergens | Mijn bril ligt ergens thuis. | Мои очки лежат где-то дома.
+bos | het bossen | лес | in | | Het is stil in het bos. | В лесу тихо.
+stad | de steden | город | in | dorp | De stad is mooi in de avond. | Город красив вечером.
+land | het landen | страна; земля | in | | Nederland is een klein land. | Нидерланды — маленькая страна.
+eiland | het eilanden | остров | op | | Texel is een eiland. | Тексел — это остров.
++noorden | het - | север | in | zuiden | Texel ligt in het noorden. | Тексел находится на севере.
++zuiden | het - | юг | in | noorden | In het zuiden is het warmer. | На юге теплее.
++oosten | het - | восток | in | westen | Zij woont in het oosten van het land. | Она живёт на востоке страны.
++westen | het - | запад | in | oosten | De zee is in het westen. | Море на западе.
+@g Наречие er; предлоги over, uit, tegen, van | Er en vaste voorzetsels
+**er** — «там» без ударения. Если место уже названо, не повторяем его: _Ken je Texel? – Ja, ik ben er geweest._ С ударением и в начале предложения — _daar_: _Daar is het stil._
+**er с количеством** — «их, штук»: _Hoeveel kinderen heeft u? – Ik heb er twee._
+**Предлоги** — это часто пара к глаголу или прилагательному, учите вместе:
+_over_ — о чём, через: _praten over, over een week_. _uit_ — из, откуда: _komen uit, uit de kast_. _tegen_ — против, кому: _zeggen tegen, een medicijn tegen griep_; о времени — «ближе к»: _tegen zes uur_. _van_ — чей, от, люблю: _houden van, een brief van Els_.
+@t
+Выражение | Перевод
+praten over | говорить о
+komen uit | быть родом из
+zeggen tegen | сказать кому
+houden van | любить
+wachten op | ждать
+denken aan | думать о
+kijken naar | смотреть на
+@e
+Hoeveel broers heb je? – Ik heb er drie. = Сколько у тебя братьев? – Трое.
+Ik hou van het bos. = Я люблю лес.
+Woon je in Gent? – Ja, ik woon er al lang. = Ты живёшь в Генте? – Да, живу там давно.
+Zij komt tegen zes uur thuis. = Она придёт домой к шести.
+@f
+«У меня их два» нельзя сказать «Ik heb twee». Нужно _er_: _Ik heb er twee._ И «люблю» с предметом или человеком — _houden van_: _Ik hou van jou._
+@x
+c| Hoeveel kinderen heb je? – Ik heb ___ twee. | *er / het / ze | Количество без существительного → er.
+c| Ken je Utrecht? – Ja, ik woon ___. | *er / het / hem | Место уже названо → er.
+c| Wij praten ___ de vakantie. | *over / van / tegen | praten over — говорить о.
+c| Zij komt ___ België. | *uit / van / over | komen uit — откуда.
+c| Wat zei je ___ hem? | *tegen / aan / over | zeggen tegen — кому.
+c| Ik hou ___ de zee. | *van / over / aan | houden van — любить.
+g| Hij wacht ___ de trein. | op | wachten op.
+g| Een medicijn ___ griep. | tegen | Против → tegen.
+o| Ik ben er vorig jaar geweest. | Я был там в прошлом году. | er сразу после глагола.
+t| Она говорит о городе. | Ze praat over de stad. / Ze spreekt over de stad. | praten over.
+@z
+c| Hoeveel fietsen heeft hij? – Hij heeft ___ geen. | *er / het / van | И с geen: er geen — «ни одного».
+g| Ik kijk graag ___ de zee. | naar | kijken naar.
+g| Neem het boek ___ de kast. (из) | uit | uit de kast — «из шкафа».
+t| Я люблю тебя. | Ik hou van je. / Ik houd van je. / Ik hou van jou. / Ik houd van jou. | houden van.
+@d Билеты до острова | Элс и Карим покупают билеты на вокзале.
+*Karim: Ben je weleens op Texel geweest? = Ты когда-нибудь была на Текселе?
+Els: Ja, ik ben er twee keer geweest. Het is er zo stil! = Да, я была там два раза. Там так тихо!
+Karim: Zullen we er zaterdag naartoe gaan? = Поедем туда в субботу?
+Els: Leuk! Eerst met de trein en dan met de boot. = Здорово! Сначала на поезде, потом на пароме.
+*Karim: Dag mevrouw, twee kaartjes naar Den Helder, graag. = Здравствуйте, два билета до Ден-Хелдера, пожалуйста.
+Mevrouw: Enkele reis of retour? = В одну сторону или туда и обратно?
+Karim: Retour. Hoe laat gaat de trein in de ochtend? = Туда и обратно. Во сколько утром поезд?
+Mevrouw: Elk half uur. U hoeft niet over te stappen. = Каждые полчаса. Пересаживаться не нужно.
+*Els: Mooi! Dan zijn we tegen elf uur op het eiland. = Отлично! Тогда к одиннадцати будем на острове.
+@v
+c| Hoe vaak is Els op Texel geweest? | *twee keer / een keer / nooit | Ik ben er twee keer geweest.
+c| Wanneer gaan ze? | *zaterdag / zondag / vrijdag | Zullen we er zaterdag naartoe gaan?
+c| Wat voor kaartjes koopt Karim? | *retour / enkele reis / voor de film | Retour.
+@p
+Ben je weleens op een eiland geweest? = Ты когда-нибудь был на острове? | Ja, ik ben er vorig jaar geweest. = Да, я был там в прошлом году.
+Waar hou je van? = Что ты любишь? | Ik hou van het bos en van de zee. = Я люблю лес и море.
+Woon je in een stad of in een dorp? = Ты живёшь в городе или в деревне? | Ik woon in een kleine stad. = Я живу в маленьком городе.
+Wat doe je zaterdag? = Что ты делаешь в субботу? | Zaterdag ga ik in de ochtend naar het bos. = В субботу утром я иду в лес.
+@s Напишите план поездки на выходные: куда, когда, на чём, что будете делать. Используйте er. | Zaterdag gaan we naar Leiden. We nemen de trein van negen uur. Ik ben er nog nooit geweest. We willen er de grachten zien en in een café lunchen. Tegen zes uur zijn we weer thuis. | В субботу мы едем в Лейден. Поедем на поезде в девять. Я там ещё никогда не был. Мы хотим посмотреть там каналы и пообедать в кафе. К шести будем дома.
+
+@dag 5 | Как прошёл отпуск | Hoe was je vakantie?
+@w
+vakantie | de vakanties | отпуск, каникулы | met, op | werk | Wij gaan met vakantie. | Мы едем в отпуск.
+aardig | adj | милый, приветливый | voor | onaardig | De buren zijn heel aardig. | Соседи очень приветливые.
+echt | adj | настоящий; правда, действительно | | onecht | Is dat echt waar? | Это действительно правда?
+eerst | adv | сначала | | daarna | Eerst eten, dan praten. | Сначала еда, потом разговоры.
+gauw | adv | быстро, скоро | | | Word maar gauw beter! | Поправляйся скорее!
+moe | adj moeë | усталый | van | fit | Ik ben moe van het werk. | Я устал от работы.
+nodig | adj | нужный; nodig hebben — нуждаться | | onnodig | Ik heb rust nodig. | Мне нужен покой.
+rustig | adj | спокойный, тихий | | druk, onrustig | Het is hier lekker rustig. | Здесь приятно и спокойно.
+rust | de - | покой, отдых | | drukte | De dokter zegt: neem rust. | Врач говорит: отдыхайте.
+orde | de - | порядок | in | | Alles is in orde. | Всё в порядке.
+last | de lasten | тяжесть; last hebben van — страдать от | van | | Ik heb last van mijn rug. | Меня беспокоит спина.
+melk | de - | молоко | in, met | | Wil je melk in je koffie? | Тебе молоко в кофе?
+pannenkoek | de pannenkoeken | блин | met | | De kinderen eten pannenkoeken. | Дети едят блины.
+einde | het - | конец | aan | begin | Het is het einde van de vakantie. | Это конец отпуска.
+voorbij | adj voorbije | мимо; закончился | | | De zomer is voorbij. | Лето прошло.
+eergisteren | adv | позавчера | | overmorgen | Eergisteren kwamen we thuis. | Позавчера мы вернулись домой.
+overdag | adv | днём, в дневное время | | 's nachts | Overdag was het warm. | Днём было тепло.
+tegenwoordig | adv | в наше время, теперь | | vroeger | Tegenwoordig werkt hij thuis. | Теперь он работает дома.
+enorm | adj | огромный; очень | | piepklein | Het was een enorm huis. | Это был огромный дом.
+anderhalf | num | полтора | | | Wij wachtten anderhalf uur. | Мы ждали полтора часа.
++fabriek | de fabrieken | фабрика, завод | in | | Zijn vader werkte in een fabriek. | Его отец работал на заводе.
++groet | de groeten | привет, поклон | aan, van | | Doe de groeten aan je moeder. | Передай привет маме.
++liter | de liters | литр | | | Ik wil een liter melk. | Мне литр молока.
++tenslotte | adv | в конце концов, ведь | | | Je bent tenslotte ziek! | Ты ведь болен!
+@g Перфект с hebben или zijn; модальные глаголы в прошлом; toch | Hebben of zijn, modale verleden tijd
+**zijn** берут глаголы, где меняется место или состояние: _komen, gaan, vertrekken, vallen, worden, gebeuren, beginnen, sterven_; а ещё _blijven_ и _zijn_: _Ik ben er geweest._ Все остальные — _hebben_.
+**Двойные:** _lopen, fietsen, reizen, wandelen_. Есть куда — _zijn_: _Ik ben naar het strand gelopen._ Просто занятие — _hebben_: _Ik heb een uur gelopen._
+**Модальные в прошлом** почти всегда в имперфекте: _kon/konden, wilde/wilden (wou), moest/moesten, mocht/mochten_. _Ik kon niet slapen. Wij moesten lang wachten._
+**toch** — «всё-таки, несмотря на»: _Het regende, maar we gingen toch._ После _toch_ в начале — инверсия: _Toch was het leuk._
+@t
+Глагол | Имперфект ед. / мн. | Пример
+kunnen | kon / konden | Ik kon niet komen.
+willen | wilde / wilden | Zij wilde rust.
+moeten | moest / moesten | Wij moesten wachten.
+mogen | mocht / mochten | Hij mocht niet mee.
+zullen | zou / zouden | Het zou regenen.
+@e
+Ik ben gisteren thuisgebleven. = Вчера я остался дома.
+Wij konden geen hotel vinden. = Мы не могли найти гостиницу.
+Hij was moe, maar hij kwam toch. = Он устал, но всё-таки пришёл.
+Wat is er met je arm gebeurd? = Что случилось с твоей рукой?
+@f
+«Я был в Генте» — не «Ik heb geweest». Глагол _zijn_ берёт _zijn_: _Ik ben in Gent geweest._ И _blijven_ тоже: _Ik ben gebleven._
+@x
+c| Ik ___ in Gent geweest. | *ben / heb | zijn → is geweest.
+c| Zij ___ drie dagen gebleven. | *is / heeft | blijven с zijn.
+c| Wij ___ pannenkoeken gegeten. | *hebben / zijn | Обычное действие → hebben.
+c| Hij ___ naar het strand gefietst. | *is / heeft | Есть цель → zijn.
+c| Hij ___ de hele dag gefietst. | *heeft / is | Просто занятие, без цели → hebben.
+g| Ik ___ vannacht niet slapen. (kunnen) | kon | Имперфект: kon.
+g| Wij ___ lang wachten. (moeten, прошедшее) | moesten | Множественное: moesten.
+g| Het regende, maar we gingen ___. (всё-таки) | toch | toch — «несмотря на это».
+o| Wij wilden een rustig hotel. | Мы хотели тихую гостиницу. | wilden — прошедшее от willen.
+t| Он не мог прийти. | Hij kon niet komen. | kunnen → kon.
+@z
+c| Wat ___ er gebeurd? | *is / heeft | gebeuren с zijn.
+g| De kinderen ___ laat naar bed. (mogen, прошедшее) | mochten | Множественное: mochten.
+o| Toch was het een mooie vakantie. | Всё-таки это был прекрасный отпуск. | После Toch сразу глагол.
+t| Я остался дома. | Ik ben thuisgebleven. / Ik ben thuis gebleven. / Ik bleef thuis. | blijven с zijn.
+@d После отпуска | Даан вернулся из отпуска, Лотте расспрашивает.
+*Lotte: Hé Daan, hoe was je vakantie? = Эй, Даан, как прошёл отпуск?
+Daan: Nou… het begin was niet zo goed. = Ну… начало было так себе.
+Lotte: O nee, wat is er gebeurd? = О нет, что случилось?
+Daan: Ik ben van mijn fiets gevallen. = Я упал с велосипеда.
+*Daan: Ik kon drie dagen niet lopen. = Три дня я не мог ходить.
+Lotte: Wat vervelend! Moest je naar de dokter? = Как неприятно! Пришлось идти к врачу?
+Daan: Ja, maar gelukkig was alles in orde. = Да, но, к счастью, всё было в порядке.
+Lotte: En heb je nog last van je been? = А нога ещё беспокоит?
+*Daan: Nee, het is voorbij. Toch was het leuk! = Нет, всё прошло. И всё-таки было здорово!
+Daan: De mensen waren aardig en ik heb enorm veel pannenkoeken gegeten. = Люди были приветливые, и я съел огромное количество блинов.
+@v
+c| Wat is er gebeurd? | *Daan is van zijn fiets gevallen. / Daan was ziek. / Daan kon geen hotel vinden. | Ik ben van mijn fiets gevallen.
+c| Hoe lang kon Daan niet lopen? | *drie dagen / drie weken / anderhalf uur | Ik kon drie dagen niet lopen.
+c| Hoe vond Daan de vakantie? | *toch leuk / verschrikkelijk / saai | Toch was het leuk!
+@p
+Waar ben je met vakantie geweest? = Где ты был в отпуске? | Ik ben in België geweest. = Я был в Бельгии.
+Wat moest je gisteren doen? = Что тебе вчера надо было сделать? | Ik moest naar de dokter. = Мне надо было к врачу.
+Wat kon je als kind goed? = Что ты хорошо умел в детстве? | Ik kon goed tekenen. = Я хорошо рисовал.
+Heb je rust nodig? = Тебе нужен отдых? | Ja, ik ben moe en ik heb vakantie nodig. = Да, я устал, и мне нужен отпуск.
+@s Расскажите об отпуске или поездке: что было хорошо, что пошло не так. 6 предложений. | Vorige zomer ben ik naar Italië geweest. Het was overdag enorm warm. Wij konden eerst ons hotel niet vinden. We moesten anderhalf uur lopen. Toch was het een mooie vakantie. We hebben heerlijk gegeten en veel gelachen. | Прошлым летом я был в Италии. Днём было ужасно жарко. Сначала мы не могли найти гостиницу. Пришлось идти полтора часа. И всё-таки это был прекрасный отпуск. Мы чудесно ели и много смеялись.
