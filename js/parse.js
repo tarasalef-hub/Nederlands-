@@ -1,0 +1,108 @@
+/* Разбор файлов content/lesN.txt и грамматика форм. Работает и в браузере, и в Node. */
+(function (root) {
+'use strict';
+const V = 'aeiou';
+/* глаголы с безударным последним слогом: гласную в основе не удваиваем */
+const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen'.split(' '));
+const PRES = { zijn: ['ben', 'bent', 'is'], hebben: ['heb', 'hebt', 'heeft'], gaan: ['ga', 'gaat', 'gaat'], staan: ['sta', 'staat', 'staat'], doen: ['doe', 'doet', 'doet'], zien: ['zie', 'ziet', 'ziet'],
+  kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'] };
+const BASES = ['gaan', 'staan', 'doen', 'zien', 'komen'];
+
+function stem(inf) {
+  let b = inf.slice(0, -2), n = b.length, c = b[n - 1], v = b[n - 2], p = b[n - 3];
+  if (c === v) b = b.slice(0, -1);
+  else if (!V.includes(c) && V.includes(v) && !(p && (V.includes(p))) && ![...UNSTR].some(u => inf.endsWith(u)) && c !== 'w' && c !== 'j') b = b.slice(0, -1) + v + c;
+  return b.replace(/z$/, 's').replace(/v$/, 'f');
+}
+function present(inf) {
+  if (PRES[inf]) return PRES[inf];
+  for (const b of BASES) if (inf.endsWith(b)) { const p = inf.slice(0, -b.length); return PRES[b].map(x => p + x); }
+  const s = stem(inf), t = /t$/.test(s) ? s : s + 't';
+  return [s, t, t];
+}
+/* прилагательное с окончанием -e */
+function adjE(a) {
+  if (/(oranje|roze|lila)$/.test(a)) return a;
+  if (/e$/.test(a)) return a;
+  if (/(ig|lijk|en|er|el|em)$/.test(a) && a.length > 4 && !/(geel|heel|veel)$/.test(a)) return a + 'e';
+  const m = a.match(/^(.*?)([aeiou])\2([^aeiou])$/);
+  if (m) return m[1] + m[2] + m[3].replace('s', 'z').replace('f', 'v') + 'e';
+  if (/[^aeiou][aeiou][^aeiouw]$/.test(a)) return a + a.slice(-1) + 'e';
+  if (/[aeiou]{2}s$|ijs$/.test(a)) return a.slice(0, -1) + 'ze';
+  if (/ief$/.test(a)) return a.slice(0, -1) + 've';
+  return a + 'e';
+}
+const cut = s => s.split(' | ').map(x => x.trim());
+const pair = s => { const i = s.indexOf(' = '); return i < 0 ? { nl: s.trim(), ru: '' } : { nl: s.slice(0, i).trim(), ru: s.slice(i + 3).trim() }; };
+
+function word(line, les, dag) {
+  let extra = false;
+  if (line[0] === '+') { extra = true; line = line.slice(1); }
+  const f = line.split('|').map(x => x.trim());
+  const [nl, form, ru, prep, ant, ex, exru] = f;
+  const w = { id: nl, nl, ru, prep: prep || '', ant: ant || '', ex, exru, les, dag, extra, bad: f.length !== 7 };
+  let m;
+  if ((m = form.match(/^(de|het|de\/het) (.+)$/))) {
+    w.pos = 'noun'; w.art = m[1]; w.pl = m[2] === '-' || m[2] === 'mv' ? '' : m[2]; w.only = m[2] === 'mv';
+  } else if (/^v /.test(form)) {
+    const p = form.split(' '); w.pos = 'verb';
+    const sp = p[1].split('-'); w.sep = sp[1] || ''; w.base = w.sep ? nl.slice(w.sep.length) : nl;
+    w.past = [sp[0], p[2].split('-')[0]]; w.part = p[3]; w.aux = p[4]; w.refl = p[5] === 'zich';
+    w.imp = p[4] === '-'; // нет перфекта
+    w.pres = present(w.base);
+  } else if (/^adj/.test(form)) { w.pos = 'adj'; w.e = form.split(' ')[1] || adjE(nl); }
+  else w.pos = form;
+  return w;
+}
+function parse(txt) {
+  const L = { days: [], words: [] }; let D = null, sec = '';
+  for (const raw of txt.split('\n')) {
+    const l = raw.trimEnd(); if (!l || l.startsWith('//')) continue;
+    if (l[0] === '@') {
+      const m = l.match(/^@(\w+) ?(.*)$/); const a = cut(m[2]); sec = m[1];
+      if (sec === 'les') { L.n = +a[0]; L.ru = a[1]; L.nl = a[2]; L.page = +a[3]; }
+      if (sec === 'dag') { D = { les: L.n, n: +a[0], ru: a[1], nl: a[2], words: [], g: null, x: [], z: [], d: null, v: [], p: [], s: null }; L.days.push(D); }
+      if (sec === 'g') D.g = { ru: a[0], nl: a[1], text: [], t: [], e: [], f: [] };
+      if (sec === 'd') D.d = { title: a[0], intro: a[1], lines: [] };
+      if (sec === 's') D.s = { ru: a[0], nl: a[1], tr: a[2] };
+      continue;
+    }
+    if (sec === 'w') { const w = word(l, L.n, D.n); D.words.push(w); L.words.push(w); }
+    else if (sec === 'g') D.g.text.push(l);
+    else if (sec === 't') D.g.t.push(l.replace(/^ ?\|/, ' |').split('|').map(x => x.trim()));
+    else if (sec === 'e') D.g.e.push(pair(l));
+    else if (sec === 'f') D.g.f.push(l);
+    else if (sec === 'x' || sec === 'z' || sec === 'v') {
+      const [k, ...r] = [l[0], ...cut(l.slice(2))];
+      const t = { k, id: `${L.n}.${D.n}.${sec}${D[sec].length}`, les: L.n, dag: D.n };
+      if (k === 'o' || k === 't') { if (k === 'o') { t.a = r[0].split(' / '); t.q = r[1]; } else { t.q = r[0]; t.a = r[1].split(' / '); } t.why = r[2] || ''; }
+      else if (k === 'c') { t.q = r[0]; t.o = r[1].split(' / '); t.a = t.o.filter(x => x[0] === '*').map(x => x.slice(1)); t.o = t.o.map(x => x.replace(/^\*/, '')); t.why = r[2] || ''; }
+      else { t.q = r[0]; t.a = (r[1] || '').split(' / '); t.why = r[2] || ''; }
+      D[sec].push(t);
+    }
+    else if (sec === 'd') {
+      const star = l[0] === '*', s = l.replace(/^\*/, ''), i = s.indexOf(': '), o = pair(s.slice(i + 2));
+      o.who = s.slice(0, i); if (star) o.star = 1; D.d.lines.push(o);
+    }
+    else if (sec === 'p') { const [q, a] = cut(l); D.p.push({ q: pair(q), a: pair(a || '') }); }
+  }
+  return L;
+}
+function glos(txt) {
+  const o = {};
+  for (const l of txt.split('\n')) { const i = l.indexOf(' = '); if (i > 0 && !l.startsWith('//')) for (const k of l.slice(0, i).split(', ')) o[k.trim().toLowerCase()] = l.slice(i + 3).trim(); }
+  return o;
+}
+/* все формы слова */
+function forms(w) {
+  const s = new Set([w.nl]);
+  if (w.pl) s.add(w.pl);
+  if (w.pos === 'adj') s.add(w.e);
+  if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.part) { s.add(w.part);} 
+    if (w.sep) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); s.add(w.sep + 'te' + w.base); } }
+  return [...s];
+}
+const TOK = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ÿ]+)*|['’][smtnk]\b/g;
+root.GZ = { parse, glos, forms, stem, present, adjE, TOK };
+if (typeof module !== 'undefined') module.exports = root.GZ;
+})(typeof window !== 'undefined' ? window : globalThis);

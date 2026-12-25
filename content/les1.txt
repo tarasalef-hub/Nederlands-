@@ -1,0 +1,393 @@
+@les 1 | Знакомство и быт | Kennismaken | 17
+@dag 1 | Кто ты? | Wie ben je?
+@w
+ik | pron | я | | | Ik ben student. | Я студент.
+je | pron | ты (без ударения); jij — с ударением | | | Je bent hier. | Ты здесь.
+u | pron | вы (вежливо) | | | U bent getrouwd. | Вы женаты.
+hij | pron | он | | | Hij heet Daan. | Его зовут Даан.
+ze | pron | она; они (без ударения) | | | Ze heet Sofia. | Её зовут София.
+zij | pron | она; они (с ударением) | | | Zij zijn getrouwd. | Они женаты.
+we | pron | мы (без ударения) | | | We zijn hier. | Мы здесь.
+wij | pron | мы (с ударением) | | | Wij hebben een zus. | У нас есть сестра.
+jullie | pron | вы (много человек, на «ты») | | | Jullie zijn studenten. | Вы студенты.
+zijn | v was waren geweest z | быть | | | Wij zijn in Nederland. | Мы в Нидерландах.
+hebben | v had hadden gehad h | иметь | | | Ik heb een broer. | У меня есть брат.
+heten | v heette heetten geheten h | зваться, называться | | | Ik heet Sofia. | Меня зовут София.
+student | de studenten | студент | | | Hij is student. | Он студент.
+Nederland | name | Нидерланды | | | Ik ben in Nederland. | Я в Нидерландах.
+getrouwd | adj | женат; замужем | met | | Hij is getrouwd. | Он женат.
+vrouw | de vrouwen | женщина; жена | | man | De vrouw heet Els. | Женщину зовут Элс.
+zus | de zussen | сестра | | broer | Mijn zus heet Anna. | Мою сестру зовут Анна.
+broer | de broers | брат | | zus | Mijn broer is student. | Мой брат студент.
+ook | adv | тоже, также | | | Ik ben ook student. | Я тоже студент.
+en | conj | и | | | Ik heb een broer en een zus. | У меня есть брат и сестра.
+@g Личные местоимения; zijn, hebben, heten | Persoonlijke voornaamwoorden
+В нидерландском у глагола всегда есть подлежащее. «Я студент» — это буквально «я есть студент»: _Ik ben student._ Глагол _zijn_ пропускать нельзя.
+Местоимения бывают полные и краткие. Полные (_jij, zij, wij_) — когда выделяем голосом. Краткие (_je, ze, we_) — в обычной речи.
+_U_ — вежливое «вы» одному или нескольким людям. _Jullie_ — «вы» нескольким людям, с которыми вы на «ты».
+Профессию говорят без артикля: _Hij is student._
+@t
+ | zijn | hebben | heten
+ik | ben | heb | heet
+jij / je | bent | hebt | heet
+u | bent | hebt / heeft | heet
+hij, zij / ze, het | is | heeft | heet
+wij / we | zijn | hebben | heten
+jullie | zijn | hebben | heten
+zij / ze (они) | zijn | hebben | heten
+@e
+Ik ben Daan. = Я Даан.
+Jij bent student. = Ты студент.
+Zij heeft een broer. = У неё есть брат.
+Wij heten Els en Jan. = Нас зовут Элс и Ян.
+U bent getrouwd. = Вы женаты.
+@f
+Русскоязычные часто говорят «Ik student» без глагола. Правильно: _Ik ben student._ И ещё: «у меня есть» — это _ik heb_, а не «bij mij is».
+@x
+g| Ik ___ Sofia. (heten) | heet | С ik — основа глагола: heet.
+g| Hij ___ student. (zijn) | is | hij → is.
+g| Wij ___ een zus. (hebben) | hebben | wij → hebben.
+g| Jij ___ getrouwd. (zijn) | bent | jij → bent.
+c| Zij ___ een broer. | *heeft / hebt / heb | Она (ед. число) → heeft.
+c| ___ zijn studenten. | *Jullie / Ik / Hij | zijn — форма множественного числа, поэтому jullie.
+c| Вы говорите с незнакомым пожилым человеком. Как сказать «вы»? | *u / jullie / je | Вежливая форма — u.
+o| Mijn broer heet Daan. | Моего брата зовут Даан. | Сначала подлежащее, потом глагол.
+t| Я студент. | Ik ben student. / Ik ben een student. | Глагол zijn обязателен: ik ben.
+t| У меня есть брат и сестра. | Ik heb een broer en een zus. / Ik heb een zus en een broer. | «У меня есть» = ik heb.
+@z
+g| Jullie ___ in Nederland. (zijn) | zijn | jullie → zijn.
+g| Hoe ___ u? (heten) | heet | u → heet.
+c| Zij (они) ___ Anna en Karim. | *heten / heet | Их двое, множественное число: heten.
+t| Она замужем. | Ze is getrouwd. | «Она» — ze или zij, глагол is.
+@d Знакомство на курсе | София и Даан впервые видят друг друга на языковом курсе.
+*Daan: Hallo, ik ben Daan. = Привет, я Даан.
+Sofia: Hallo Daan, ik heet Sofia. = Привет, Даан, меня зовут София.
+Daan: Ben je student? = Ты студентка?
+*Sofia: Ja, ik ben student. En jij? = Да, я студентка. А ты?
+Daan: Ik ook. Heb je een broer? = Я тоже. У тебя есть брат?
+Sofia: Nee, ik heb een zus. = Нет, у меня есть сестра.
+Daan: Hoe heet ze? = Как её зовут?
+Sofia: Ze heet Anna. Ze is getrouwd. = Её зовут Анна. Она замужем.
+Daan: Is Anna ook in Nederland? = Анна тоже в Нидерландах?
+*Sofia: Ja, we zijn samen in Nederland. = Да, мы вместе в Нидерландах.
+@v
+c| Heeft Sofia een broer? | *Nee, ze heeft een zus. / Ja, ze heeft een broer. / Ja, hij heet Daan. | София говорит: Nee, ik heb een zus.
+c| Wie is getrouwd? | *Anna / Sofia / Daan | Ze heet Anna. Ze is getrouwd.
+c| Waar is Anna? | *in Nederland / in de winkel / thuis | We zijn samen in Nederland.
+@p
+Hoe heet je? = Как тебя зовут? | Ik heet Sofia. = Меня зовут София.
+Ben je getrouwd? = Ты женат? / Ты замужем? | Ja, ik ben getrouwd. = Да, я женат (замужем).
+Heb je een broer of een zus? = У тебя есть брат или сестра? | Ik heb een broer. Hij heet Jan. = У меня есть брат. Его зовут Ян.
+Ben je student? = Ты студент? | Ja, ik ben student. = Да, я студент.
+@s Напишите 3–4 предложения о себе: как вас зовут, есть ли у вас брат или сестра, где вы сейчас. | Hallo, ik heet Oleg. Ik ben in Nederland. Ik heb een zus. Ze heet Vera en ze is getrouwd. | Привет, меня зовут Олег. Я в Нидерландах. У меня есть сестра. Её зовут Вера, и она замужем.
+
+@dag 2 | Мой день | Mijn dag
+@w
+werken | v werkte werkten gewerkt h | работать | bij | | Hij werkt veel. | Он много работает.
+wonen | v woonde woonden gewoond h | жить (где-то) | in | | Ik woon in Nederland. | Я живу в Нидерландах.
+komen | v kwam kwamen gekomen z | приходить, приезжать | uit | gaan | Zij komt ook. | Она тоже придёт.
+gaan | v ging gingen gegaan z | идти, ехать | naar | komen | Wij gaan samen. | Мы идём вместе.
+doen | v deed deden gedaan h | делать | | | Wat doe je? | Что ты делаешь?
+lezen | v las lazen gelezen h | читать | | | Hij leest veel. | Он много читает.
+koken | v kookte kookten gekookt h | готовить еду; варить | | | Zij kookt vaak. | Она часто готовит.
+eten | v at aten gegeten h | есть, кушать | | | Wij eten samen. | Мы едим вместе.
+kijken | v keek keken gekeken h | смотреть | naar | | Hij kijkt televisie. | Он смотрит телевизор.
+fietsen | v fietste fietsten gefietst hz | ездить на велосипеде | | | Jij fietst vaak. | Ты часто ездишь на велосипеде.
+studeren | v studeerde studeerden gestudeerd h | учиться в вузе; заниматься | | | Mijn zus studeert. | Моя сестра учится.
+blijven | v bleef bleven gebleven z | оставаться | | gaan | Ik blijf thuis. | Я остаюсь дома.
+vertellen | v vertelde vertelden verteld h | рассказывать | over | | Zij vertelt veel. | Она много рассказывает.
+televisie | de televisies | телевидение; телевизор | | | Wij kijken televisie. | Мы смотрим телевизор.
+tv | de tv's | телевизор | | | De tv is oud. | Телевизор старый.
+vaak | adv | часто | | | Ik kook vaak. | Я часто готовлю.
+samen | adv | вместе | met | alleen | Wij werken samen. | Мы работаем вместе.
+thuis | adv | дома | | | Hij werkt thuis. | Он работает дома.
+veel | pron | много | | weinig | Zij werkt veel. | Она много работает.
+naar | prep | в, к (куда?) | | | Ik ga naar Nederland. | Я еду в Нидерланды.
+@g Настоящее время | Tegenwoordige tijd (o.t.t.)
+Возьмите инфинитив и уберите _-en_: _werken → werk_. Это **основа глагола** (stam). С _ik_ — основа. С _jij, u, hij, zij_ — основа + _-t_. С _wij, jullie, zij_ (они) — инфинитив.
+**Долгая гласная.** В _wo-nen_ звук _o_ долгий. В основе слог закрыт, поэтому пишем две буквы: _ik woon_. Так же: _lezen → lees, koken → kook, eten → eet_.
+**Двойная согласная** в основе не нужна: _vertellen → ik vertel_.
+**z → s, v → f** в конце основы: _lezen → ik lees, blijven → ik blijf_.
+Если основа уже кончается на _-t_, второе _t_ не добавляем: _hij eet_.
+@t
+ | werken | wonen | lezen | blijven
+ik | werk | woon | lees | blijf
+jij, u | werkt | woont | leest | blijft
+hij, zij | werkt | woont | leest | blijft
+wij, jullie, zij | werken | wonen | lezen | blijven
+@e
+Ik woon in Nederland. = Я живу в Нидерландах.
+Hij woont thuis. = Он живёт дома (с родителями).
+Jij leest veel. = Ты много читаешь.
+Zij gaat naar huis. = Она идёт домой.
+Ik doe veel, jij doet veel. = Я много делаю, ты много делаешь.
+@f
+Забывают _-t_ у hij/zij: «hij werk». Правильно: _hij werkt_. И не пишите «ik won»: это другое слово («я выиграл»). «Я живу» — _ik woon_.
+@x
+g| Ik ___ in Nederland. (wonen) | woon | Долгая o в закрытом слоге: woon.
+g| Hij ___ een boek. (lezen) | leest | lezen → lees (z→s) + t.
+g| Zij (она) ___ thuis. (blijven) | blijft | blijven → blijf (v→f) + t.
+g| Wij ___ samen. (eten) | eten | Множественное число = инфинитив.
+g| Jij ___ vaak. (koken) | kookt | koken → kook + t.
+g| Ik ___ televisie. (kijken) | kijk | ij — уже долгий звук, буквы не удваиваем: kijk.
+c| Mijn broer ___ naar huis. | *gaat / ga / gaan | hij → gaat.
+c| Wat ___ hij? | *doet / doe / doen | hij → doet.
+m| Поставьте в форму ik: _vertellen_ | ik vertel / vertel | Двойную согласную в конце сокращаем: vertel.
+t| Она много работает. | Ze werkt veel. | ze → werkt, с буквой t.
+@z
+g| Mijn zus ___ vaak. (fietsen) | fietst | fiets + t.
+g| Jullie ___ veel. (studeren) | studeren | jullie → инфинитив.
+g| Hij ___ thuis. (eten) | eet | Основа уже на t: hij eet, без второго t.
+m| Поставьте в форму ik: _blijven_ | ik blijf / blijf | v → f: blijf.
+@d Обычный день | Даан рассказывает о своём дне.
+*Tekst: Ik ben Daan en ik woon in Utrecht. = Я Даан, и я живу в Утрехте.
+Tekst: Ik ben student, maar ik werk ook. = Я студент, но ещё и работаю.
+*Tekst: Ik fiets naar de universiteit. = Я езжу в университет на велосипеде.
+Tekst: Daar studeer ik en lees ik veel. = Там я занимаюсь и много читаю.
+Tekst: Mijn zus Els woont ook in Utrecht. = Моя сестра Элс тоже живёт в Утрехте.
+Tekst: Zij werkt thuis. = Она работает дома.
+Tekst: Wij eten vaak samen. = Мы часто едим вместе.
+*Tekst: Els kookt en ik doe de afwas. = Элс готовит, а я мою посуду.
+Tekst: Dan kijken we televisie. = Потом мы смотрим телевизор.
+@v
+c| Waar werkt Els? | *thuis / in een winkel / op de universiteit | Zij werkt thuis.
+c| Wie kookt? | *Els / Daan / de vrouw van Daan | Els kookt en ik doe de afwas.
+c| Hoe gaat Daan naar de universiteit? | *Hij fietst. / Hij neemt de tram. / Hij gaat met de auto. | Ik fiets naar de universiteit.
+@p
+Waar woon je? = Где ты живёшь? | Ik woon in Utrecht. = Я живу в Утрехте.
+Wat doe je? = Чем ты занимаешься? | Ik werk en ik studeer. = Я работаю и учусь.
+Kook je vaak? = Ты часто готовишь? | Ja, ik kook vaak thuis. = Да, я часто готовлю дома.
+Kijk je veel televisie? = Ты много смотришь телевизор? | Nee, ik lees veel. = Нет, я много читаю.
+@s Напишите 4–5 предложений о своём дне: где вы живёте, работаете ли, что делаете дома. | Ik woon in Rotterdam. Ik werk veel. Ik fiets naar mijn werk. Thuis kook ik. Dan lees ik een boek. | Я живу в Роттердаме. Я много работаю. Я езжу на работу на велосипеде. Дома я готовлю. Потом читаю книгу.
+
+@dag 3 | Дом и город | Huis en stad
+@w
+de | art | артикль слов с de и множественного числа | | | De fiets is hier. | Велосипед здесь.
+het | art | артикль слов с het; «это, оно» | | | Het huis is klein. | Дом маленький.
+een | art | неопределённый артикль: один, какой-то | | | Ik heb een fiets. | У меня есть велосипед.
+één | num | один (число) | | | Ik heb één broer. | У меня один брат.
+huis | het huizen | дом | | | Wij hebben een klein huis. | У нас маленький дом.
+auto | de auto's | машина | | | De auto is oud. | Машина старая.
+fiets | de fietsen | велосипед | | | Mijn fiets is daar. | Мой велосипед там.
+tram | de trams | трамвай | | | De tram komt. | Трамвай идёт.
+boek | het boeken | книга | | | Het boek is leuk. | Книга интересная.
+winkel | de winkels | магазин | | | Zij werkt in een winkel. | Она работает в магазине.
+boekwinkel | de boekwinkels | книжный магазин | | | De boekwinkel is in het centrum. | Книжный магазин в центре.
+centrum | het centra | центр города | | | Wij wonen in het centrum. | Мы живём в центре.
+gracht | de grachten | городской канал | aan | | Het huis is aan de gracht. | Дом стоит у канала.
+hoek | de hoeken | угол | om, op | | De winkel is op de hoek. | Магазин на углу.
+kroeg | de kroegen | пивная, бар | | | Hij gaat naar de kroeg. | Он идёт в бар.
+universiteit | de universiteiten | университет | | | Zij gaat naar de universiteit. | Она идёт в университет.
+bloem | de bloemen | цветок | | | De bloem is klein. | Цветок маленький.
+in | prep | в (где?) | | | Hij is in de winkel. | Он в магазине.
+hier | adv | здесь | | daar | Ik woon hier. | Я живу здесь.
+daar | adv | там | | hier | De tram is daar. | Трамвай там.
+@g Артикли de, het, een | Lidwoorden
+У существительного два типа: слова с _de_ и слова с _het_. Угадать нельзя, поэтому учите слово сразу с артиклем: _de fiets, het huis_.
+_Een_ (неопределённый артикль) одинаков для всех: _een fiets, een huis_. Говорим _een_, когда предмет новый, и _de/het_, когда уже ясно, о чём речь.
+Во множественном числе всегда _de_: _de huizen, de fietsen_. Неопределённого артикля во множественном нет: _Ik lees boeken._
+**Без артикля:** профессия (_Hij is student_), вещества (_water, bier_), города и большинство стран (_Nederland_), устойчивые выражения (_televisie kijken, naar huis_).
+@t
+ | de-слово | het-слово
+определённый | de fiets | het huis
+неопределённый | een fiets | een huis
+множественное | de fietsen | de huizen
+мн., неопределённое | fietsen | huizen
+@e
+Ik heb een fiets. De fiets is oud. = У меня есть велосипед. Велосипед старый.
+Het huis is in het centrum. = Дом в центре.
+De boeken zijn leuk. = Книги интересные.
+Zij is student. = Она студентка.
+Wij gaan naar huis. = Мы идём домой.
+@f
+Артикль просто пропускают: «Ik heb fiets». В единственном числе почти всегда нужен артикль: _Ik heb een fiets._
+@x
+c| ___ huis is oud. | *Het / De | het huis.
+c| ___ fiets is hier. | *De / Het | de fiets.
+c| ___ boeken zijn daar. | *De / Het | Во множественном числе всегда de.
+c| Ik heb ___ auto. | *een / — / het | Один предмет, новый в разговоре: een auto.
+c| Hij is ___ student. | *— / de / het | Профессия и занятие — без артикля.
+g| Ik lees een boek. ___ boek is leuk. (артикль) | Het | Книга уже известна: het boek.
+g| ___ winkel is op de hoek. (артикль) | De | de winkel.
+c| Wij wonen in ___ Nederland. | *— / de / het | Названия большинства стран — без артикля.
+o| De boekwinkel is in het centrum. | Книжный магазин в центре. | Артикль стоит прямо перед словом.
+t| У меня есть велосипед. | Ik heb een fiets. | Нужен артикль een.
+@z
+c| ___ centrum is klein. | *Het / De | het centrum.
+c| ___ bloem is daar. | *De / Het | de bloem.
+g| ___ huizen zijn oud. (артикль) | De | Множественное число: de huizen.
+t| Дом маленький. | Het huis is klein. | het huis.
+@d Где твой дом? | Карим показывает Софии свой район.
+Sofia: Waar woon je, Karim? = Где ты живёшь, Карим?
+*Karim: Ik woon hier, in het centrum. = Я живу здесь, в центре.
+Sofia: Is dit het huis? = Это тот дом?
+Karim: Ja, het huis is klein, maar leuk. = Да, дом маленький, но приятный.
+*Sofia: Je woont aan een gracht! = Ты живёшь у канала!
+Karim: Ja. En daar op de hoek is een boekwinkel. = Да. А там на углу книжный магазин.
+Sofia: Heb je een auto? = У тебя есть машина?
+*Karim: Nee, ik heb een fiets. En de tram is daar. = Нет, у меня велосипед. А трамвай там.
+Sofia: Waar is de universiteit? = Где университет?
+Karim: De universiteit is ook in het centrum. = Университет тоже в центре.
+@v
+c| Waar woont Karim? | *in het centrum / in een winkel / op de universiteit | Ik woon hier, in het centrum.
+c| Wat is op de hoek? | *een boekwinkel / een kroeg / de universiteit | Daar op de hoek is een boekwinkel.
+c| Heeft Karim een auto? | *Nee, hij heeft een fiets. / Ja, een kleine auto. / Ja, maar de auto is oud. | Nee, ik heb een fiets.
+@p
+Woon je in het centrum? = Ты живёшь в центре? | Nee, ik woon niet in het centrum. = Нет, я живу не в центре.
+Heb je een fiets of een auto? = У тебя велосипед или машина? | Ik heb een fiets. = У меня велосипед.
+Is je huis klein? = Твой дом маленький? | Ja, het huis is klein, maar leuk. = Да, дом маленький, но приятный.
+Waar is een winkel? = Где есть магазин? | De winkel is daar, op de hoek. = Магазин там, на углу.
+@s Опишите свою улицу или район в 4 предложениях: что где находится. | Ik woon in een klein huis. Het huis is in het centrum. Op de hoek is een winkel. De tram is ook hier. | Я живу в маленьком доме. Дом в центре. На углу магазин. Трамвай тоже здесь.
+
+@dag 4 | Семья и друзья | Familie en vrienden
+@w
+klein | adj | маленький | | groot | De poes is klein. | Кошка маленькая.
+oud | adj | старый | | jong, nieuw | Mijn hond is oud. | Моя собака старая.
+dik | adj | толстый | | dun, mager | De poes is dik. | Кошка толстая.
+mager | adj | худой, тощий | | dik | De hond is mager. | Собака худая.
+leuk | adj | приятный, симпатичный, классный | | stom | Je huis is leuk. | У тебя симпатичный дом.
+lekker | adj | вкусный; приятный | | vies | Zij kookt lekker. | Она вкусно готовит.
+heerlijk | adj | чудесный, очень вкусный | | | Het eten is heerlijk. | Еда чудесная.
+lui | adj | ленивый | | | Mijn broer is lui. | Мой брат ленивый.
+gelukkig | adj | счастливый; к счастью | met | ongelukkig | Wij zijn gelukkig. | Мы счастливы.
+gewoon | adj | обычный; просто | | bijzonder | Ik blijf gewoon thuis. | Я просто остаюсь дома.
+verschrikkelijk | adj | ужасный | | heerlijk | De film is verschrikkelijk. | Фильм ужасный.
+hond | de honden | собака | | | Wij hebben een hond. | У нас есть собака.
+poes | de poezen | кошка | | | De poes is thuis. | Кошка дома.
+boer | de boeren | фермер | | | De boer werkt veel. | Фермер много работает.
+heel | adv | очень | | | Zij is heel leuk. | Она очень приятная.
+erg | adv | очень, сильно | | | Hij is erg lui. | Он очень ленивый.
+bijna | adv | почти | | | Wij zijn bijna thuis. | Мы почти дома.
+graag | adv | охотно; с глаголом = «любить делать» | | | Ik lees graag. | Я люблю читать.
+van | prep | от, из; чей: de fiets van Jan | | | Het is de hond van Els. | Это собака Элс.
+@g Прилагательные, наречия, graag; предлоги места | Bijvoeglijke naamwoorden en bijwoorden
+После глагола _zijn_ прилагательное не меняется: _De poes is klein. Het huis is klein. De huizen zijn klein._
+Наречие выглядит точно так же: _Zij kookt lekker_ — «она готовит вкусно».
+_Heel_ и _erg_ («очень») стоят перед прилагательным: _heel leuk_.
+**graag** ставим после глагола: _Ik kook graag_ — «я люблю готовить». С предметом: _Ik eet graag vis._
+**Место:** _in_ — внутри, _op_ — на поверхности, на углу, _aan_ — у (канала, стола), _naast_ — рядом с, _bij_ — около, у кого-то.
+@t
+Предлог | Пример | Перевод
+in | in het huis | в доме
+op | op de hoek | на углу
+aan | aan de gracht | у канала
+naast | naast de winkel | рядом с магазином
+bij | bij Els | у Элс
+@e
+Mijn hond is heel oud. = Моя собака очень старая.
+Zij kookt graag. = Она любит готовить.
+Hij werkt erg veel. = Он очень много работает.
+De poes is naast het huis. = Кошка рядом с домом.
+Het is de fiets van Daan. = Это велосипед Даана.
+@f
+«Я люблю читать» пытаются перевести дословно. Для действий говорите глагол + _graag_: _Ik lees graag._
+@x
+c| Ik kook ___. (люблю готовить) | *graag / leuk / lekker | Любить делать что-то = глагол + graag.
+c| De winkel is ___ de hoek. | *op / in / van | На углу — op de hoek.
+c| Het huis is ___ de gracht. | *aan / in / van | У канала — aan de gracht.
+c| De poes van Els is ___. | *klein / kleine / kleins | После is прилагательное без окончания.
+g| Het is de hond ___ Karim. (чья) | van | Чей: van + имя.
+g| Mijn zus is ___ leuk. (очень, на h) | heel | heel leuk — «очень приятная».
+o| Mijn broer fietst graag. | Мой брат любит ездить на велосипеде. | graag стоит после глагола.
+o| De poes is heel dik. | Кошка очень толстая. | heel — перед прилагательным.
+t| Я люблю читать. | Ik lees graag. | Глагол + graag.
+t| Моя собака очень старая. | Mijn hond is heel oud. / Mijn hond is erg oud. / Mijn hond is zeer oud. | heel или erg перед oud.
+@z
+c| Wij eten ___ Els. (у Элс дома) | *bij / aan / op | У кого-то — bij.
+c| De fiets is ___ het huis. (рядом с) | *naast / in / van | Рядом с — naast.
+g| Zij ___ graag. (koken) | kookt | zij → kookt.
+t| Он любит готовить. | Hij kookt graag. | Глагол + graag.
+@d Фото семьи | Элс показывает фотографию на телефоне.
+Karim: Wie is dat? = Кто это?
+*Els: Dat is mijn zus Anna. = Это моя сестра Анна.
+Karim: Ze is leuk! Is ze getrouwd? = Она симпатичная! Она замужем?
+Els: Ja, met Jan. Jan is boer. = Да, за Яном. Ян фермер.
+Karim: Is de hond van Jan? = Собака Яна?
+*Els: Ja, de hond is heel oud en erg lui. = Да, собака очень старая и очень ленивая.
+Karim: En de poes? = А кошка?
+Els: De poes is van Anna. Ze is bijna drie. = Кошка Анны. Ей почти три года.
+Karim: Kookt Anna graag? = Анна любит готовить?
+*Els: Ja, ze kookt heerlijk. We eten vaak bij Anna. = Да, она чудесно готовит. Мы часто едим у Анны.
+@v
+c| Wie is boer? | *Jan / Karim / Anna | Jan is boer.
+c| De hond is… | *oud en lui / klein en dik / leuk en mager | De hond is heel oud en erg lui.
+c| Waar eet Els vaak? | *bij Anna / bij Karim / in een kroeg | We eten vaak bij Anna.
+@p
+Heb je een hond of een poes? = У тебя есть собака или кошка? | Ik heb een poes. Ze is heel klein. = У меня кошка. Она очень маленькая.
+Wat doe je graag? = Что ты любишь делать? | Ik lees en kook graag. = Я люблю читать и готовить.
+Is je broer getrouwd? = Твой брат женат? | Ja, hij is getrouwd met Els. = Да, он женат на Элс.
+Waar eet je graag? = Где ты любишь есть? | Ik eet graag thuis. = Я люблю есть дома.
+@s Опишите одного родственника или друга в 4–5 предложениях: имя, какой он, что любит делать. | Mijn broer heet Pavel. Hij is heel leuk, maar een beetje lui. Hij woont in Kyiv. Hij heeft een hond. Hij leest graag. | Моего брата зовут Павел. Он очень приятный, но немного ленивый. Он живёт в Киеве. У него есть собака. Он любит читать.
+
+@dag 5 | Рассказ о себе | Over mezelf
+@w
+maar | conj | но | | | Het huis is klein, maar leuk. | Дом маленький, но приятный.
+want | conj | потому что, так как | | | Ik blijf thuis, want ik werk. | Я остаюсь дома, потому что работаю.
+wel | adv | да, всё-таки (противоположно «не»); довольно | | niet | Ik kook wel. | А я готовлю.
+zoals | conj | как, например | | | Hij leest graag, zoals ik. | Он любит читать, как и я.
+trouwens | adv | кстати | | | Ik ben trouwens getrouwd. | Я, кстати, женат.
+natuurlijk | adj | конечно; естественный | | onnatuurlijk | Natuurlijk kom ik. | Конечно, я приду.
+iedereen | pron | все, каждый | | niemand | Iedereen is thuis. | Все дома.
+alleen | adv | один, одна; только | | samen | Ik woon alleen. | Я живу один.
+eens | adv | однажды; как-нибудь; -ка | | | Kom eens! | Подойди-ка!
+huishouden | het huishoudens | домашнее хозяйство | | | Zij doet het huishouden. | Она ведёт хозяйство.
+was | de - | стирка, бельё для стирки | | | Ik doe de was. | Я стираю.
+zuster | de zusters | медсестра (разг.); сестра (уст.) | | broeder | De zuster werkt veel. | Медсестра много работает.
+lucifer | de lucifers | спичка | | | Heb je een lucifer? | У тебя есть спичка?
+pilsje | het pilsjes | стакан или бутылка светлого пива | | | Hij neemt een pilsje. | Он берёт пиво.
++verrukkelijk | adj | восхитительный, очень вкусный | | verschrikkelijk | Het eten is verrukkelijk. | Еда восхитительная.
+@g Порядок слов; союзы en, maar, want, of; имена собственные | Woordvolgorde en voegwoorden
+**Глагол всегда на втором месте.** Подлежащее — глагол — всё остальное: _Ik woon in Nederland._
+Второе место — это вторая часть предложения, а не второе слово: _Mijn broer Daan woont hier._
+Время обычно стоит раньше места: _Ik werk vandaag thuis._
+Союзы _en_ (и), _maar_ (но), _want_ (потому что), _of_ (или) порядок слов не меняют. После них снова подлежащее и глагол: _Ik blijf thuis, want ik werk._
+**С большой буквы** пишем имена, города, страны, языки: _Els, Utrecht, Nederland, Nederlands_. Дни и месяцы — с маленькой: _maandag, mei_.
+@t
+1 | 2 (глагол) | остальное
+Ik | woon | in Utrecht
+Mijn zus | werkt | veel
+want ik | werk | thuis
+maar hij | blijft | hier
+@e
+Ik woon alleen, maar ik heb een poes. = Я живу один, но у меня есть кошка.
+Hij kookt, want hij eet graag lekker. = Он готовит, потому что любит вкусно поесть.
+Ga je naar huis of blijf je hier? = Ты идёшь домой или остаёшься здесь?
+Zij werkt en hij doet het huishouden. = Она работает, а он ведёт хозяйство.
+@f
+Русское «а» — это чаще _en_, иногда _maar_: _Ik werk en hij studeert_ — «я работаю, а он учится». Глагол не уводите в конец после _want_: _want ik werk veel_.
+@x
+c| Ik blijf thuis, ___ ik werk. | *want / of / maar | Причина — want.
+c| Het huis is oud, ___ leuk. | *maar / want / of | Противопоставление — maar.
+c| Heb je een broer ___ een zus? | *of / maar / want | Выбор «или» — of.
+o| Ik blijf thuis, want ik werk veel. | Я остаюсь дома, потому что много работаю. | После want обычный порядок: подлежащее, глагол.
+o| Mijn zus woont in Utrecht. | Моя сестра живёт в Утрехте. | Глагол — вторая часть предложения.
+o| Zij werkt en hij studeert. | Она работает, а он учится. | «А» = en.
+c| Где заглавные буквы стоят правильно? | *Ik woon in Nederland. / ik woon in nederland. / Ik Woon in Nederland. | С большой буквы: начало предложения и страна.
+g| Ik woon alleen, ___ ik heb een hond. (но) | maar | но = maar.
+t| Я живу один, но у меня есть кошка. | Ik woon alleen, maar ik heb een poes. / Ik woon alleen, maar ik heb een kat. | maar + обычный порядок слов.
+t| Он готовит, потому что любит готовить. | Hij kookt, want hij kookt graag. | want + подлежащее + глагол.
+@z
+c| Zij leest graag, ___ ik. | *zoals / want / of | «как и я» — zoals ik.
+o| Ik woon alleen, maar ik eet vaak samen. | Я живу один, но часто ем вместе с кем-то. | После maar снова подлежащее и глагол.
+g| Hij komt, ___ hij blijft thuis. (или) | of | или = of.
+t| Все дома. | Iedereen is thuis. | iedereen — единственное число: is.
+@d Немного обо мне | София рассказывает о себе на курсе.
+*Tekst: Hallo, ik heet Sofia en ik kom uit Odessa. = Привет, меня зовут София, и я из Одессы.
+Tekst: Ik woon nu in Utrecht, samen met mijn zus. = Сейчас я живу в Утрехте, вместе с сестрой.
+Tekst: Ons huis is klein, maar heel leuk. = Наш дом маленький, но очень приятный.
+Tekst: Ik studeer en mijn zus werkt in een winkel. = Я учусь, а моя сестра работает в магазине.
+*Tekst: Ik doe het huishouden, want zij werkt veel. = Я веду хозяйство, потому что она много работает.
+Tekst: Ik kook graag, maar de was is verschrikkelijk! = Я люблю готовить, но стирка — это ужас!
+Tekst: We hebben trouwens ook een poes. = Кстати, у нас ещё есть кошка.
+*Tekst: De poes is lui, zoals iedereen thuis. = Кошка ленивая, как и все дома.
+Tekst: Dat is natuurlijk gewoon leuk. = Это, конечно, просто мило.
+@v
+c| Waar woont Sofia? | *in Utrecht / in Odessa / in een winkel | Ik woon nu in Utrecht.
+c| Waarom doet Sofia het huishouden? | *Haar zus werkt veel. / Ze woont alleen. / Haar zus is lui. | …want zij werkt veel.
+c| Wat is verschrikkelijk? | *de was / de poes / het huis | De was is verschrikkelijk!
+@p
+Kun je iets over jezelf vertellen? = Можешь рассказать о себе? | Ik heet Sofia en ik woon in Utrecht. = Меня зовут София, и я живу в Утрехте.
+Woon je alleen? = Ты живёшь один (одна)? | Nee, ik woon samen met mijn zus. = Нет, я живу вместе с сестрой.
+Wie doet het huishouden? = Кто ведёт хозяйство? | Ik kook en mijn man doet de was. = Я готовлю, а мой муж стирает.
+Waarom leer je Nederlands? = Почему ты учишь нидерландский? | Ik leer Nederlands, want ik woon hier. = Я учу нидерландский, потому что живу здесь.
+@s Напишите рассказ о себе в 6 предложениях. Используйте en, maar, want. | Ik heet Oleg en ik kom uit Oekraïne. Ik woon in Den Haag, samen met mijn vrouw. Wij hebben een klein huis. Ik werk veel, want ik heb een winkel. Mijn vrouw studeert. Ik kook graag, maar de was doe ik niet graag. | Меня зовут Олег, и я из Украины. Я живу в Гааге вместе с женой. У нас маленький дом. Я много работаю, потому что у меня магазин. Моя жена учится. Я люблю готовить, но стирать не люблю.

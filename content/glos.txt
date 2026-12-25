@@ -1,0 +1,14 @@
+// служебные слова и формы, которых нет в уроках
+Daan, Sofia, Els, Anna, Jan, Karim, Oleg, Vera, Pavel = имя
+Utrecht, Rotterdam, Den, Haag, Kyiv, Odessa = город
+mijn = мой, моя, моё, мои
+jij = ты (с ударением)
+hallo = привет
+nee = нет
+zeer = очень (книжное)
+kat = кошка
+jezelf = себя (о «ты»)
+Oekraïne = Украина
+wo-nen = жить (по слогам)
+o, t = буква
+won = выиграл (от winnen)
