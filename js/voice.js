@@ -49,14 +49,14 @@ async function say(text, slow, second) {
   const r = await one(text, slow ? .42 : ST.S.set.rate || .57, second); if ((r === 'none' || r === 'net') && my === seq) VO.onnone(r === 'net'); return r;
 }
 /* items: [{t, el, second}] */
-async function all(items, slow, gap = 450) {
+async function all(items, slow, gap = 450, at) {
   if (!cur() && !AU) { VO.onnone(); return; } stop(); const my = seq; await wait(80);
   for (const it of items) {
-    if (my !== seq) return; it.el && it.el() && (it.el().classList.add('playing'), it.el().scrollIntoView({ block: 'center', behavior: 'smooth' }));
-    const r = await one(it.t, slow ? .42 : ST.S.set.rate || .57, it.second); it.el && it.el() && it.el().classList.remove('playing');
-    if (r === 'none' || r === 'net') { if (my === seq) VO.onnone(r === 'net'); return; } if (my !== seq) return; await wait(gap);
+    if (my !== seq) return; at && at(it); const t0 = Date.now(); it.el && it.el() && (it.el().classList.add('playing'), it.el().scrollIntoView({ block: 'center', behavior: 'smooth' }));
+    const r = await one(it.t, (typeof slow === 'function' ? slow() : slow) ? .42 : ST.S.set.rate || .57, it.second); it.el && it.el() && it.el().classList.remove('playing');
+    if (r === 'none' || r === 'net') { if (my === seq) VO.onnone(r === 'net'); return; } if (my !== seq) return; await wait(gap === 'say' ? Math.min(9000, 900 + (Date.now() - t0) * 1.1) : gap); // пауза, чтобы повторить вслух
   }
-  if (my === seq) VO.ondone && VO.ondone();
+  if (my === seq) return 'end';
 }
 let rec = null, chunks = [], url = '';
 const VO = window.VO = {

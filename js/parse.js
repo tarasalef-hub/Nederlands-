@@ -3,7 +3,7 @@
 'use strict';
 const V = 'aeiou';
 /* глаголы с безударным последним слогом: гласную в основе не удваиваем */
-const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen tintelen stapelen'.split(' '));
+const UNSTR = new Set('herinneren wandelen kikkeren regenen antwoorden luisteren winkelen openen tekenen rekenen veranderen wisselen schilderen bewonderen oefenen verhinderen wapperen twijfelen dobbelen nodigen eindigen vestigen tintelen stapelen fluisteren ergeren vuldigen regelen'.split(' '));
 const PRES = { zijn: ['ben', 'bent', 'is'], hebben: ['heb', 'hebt', 'heeft'], gaan: ['ga', 'gaat', 'gaat'], staan: ['sta', 'staat', 'staat'], doen: ['doe', 'doet', 'doet'], zien: ['zie', 'ziet', 'ziet'],
   kunnen: ['kan', 'kunt', 'kan'], willen: ['wil', 'wilt', 'wil'], mogen: ['mag', 'mag', 'mag'], zullen: ['zal', 'zult', 'zal'], komen: ['kom', 'komt', 'komt'], schijnen: ['schijn', 'schijnt', 'schijnt'] };
 const BASES = ['gaan', 'staan', 'doen', 'zien', 'komen'];
@@ -40,14 +40,14 @@ function word(line, les, dag) {
   if (line[0] === '+') { extra = true; line = line.slice(1); }
   const f = line.split('|').map(x => x.trim());
   const [nl, form, ru, prep, ant, ex, exru] = f;
-  const w = { id: nl, nl, ru, prep: prep || '', ant: ant || '', ex, exru, les, dag, extra, bad: f.length !== 7 };
+  const w = { id: nl, nl, ru, prep: prep || '', ant: ant || '', ex, exru, les, dag, extra, bad: f.length !== 7, exs: ex ? [{ nl: ex, ru: exru }] : [] };
   let m;
   if ((m = form.match(/^(de|het|de\/het) (.+)$/))) {
     w.pos = 'noun'; w.art = m[1]; w.pl = m[2] === '-' || m[2] === 'mv' ? '' : m[2]; w.only = m[2] === 'mv';
   } else if (/^v /.test(form)) {
     const p = form.split(' '); w.pos = 'verb';
-    const sp = p[1].split('-'); w.sep = sp[1] || ''; w.base = w.sep ? nl.slice(w.sep.length) : nl;
-    w.past = [sp[0], p[2].split('-')[0]]; w.part = p[3] === '-' ? '' : p[3]; w.aux = p[4]; w.refl = p[5] === 'zich';
+    const sp = p[1].split('-'); w.sep = (sp[1] || '').replace(/_/g, ' '); w.base = w.sep ? nl.slice(w.sep.length).trim() : nl; // «wakker worden» — как отделяемый: werd-wakker
+    w.past = [sp[0], p[2].split('-')[0]]; w.part = p[3] === '-' ? '' : p[3].replace(/_/g, ' '); w.aux = p[4]; w.refl = p[5] === 'zich';
     w.imp = p[4] === '-'; // нет перфекта
     w.pres = present(w.base);
   } else if (/^adj/.test(form)) { w.pos = 'adj'; w.e = form.split(' ')[1] || adjE(nl); }
@@ -69,6 +69,7 @@ function parse(txt) {
       continue;
     }
     if (sec === 'w' && l[0] === '=') D.refs.push(l.slice(1).trim()); // слово из уроков 1–10 или из прошлых занятий
+    else if (sec === 'w' && l[0] === '>') { const w = D.words[D.words.length - 1]; w.exs.push(pair(l.slice(1).trim())); }
     else if (sec === 'w') { const w = word(l, L.n, D.n); D.words.push(w); L.words.push(w); }
     else if (sec === 'k') D.k.push(pair(l));
     else if (sec === 'n') D.note[D.note.length - 1].text.push(l);
@@ -91,6 +92,12 @@ function parse(txt) {
     else if (sec === 'p') { const [q, a] = cut(l); D.p.push({ q: pair(q), a: pair(a || '') }); }
   }
   return L;
+}
+/* content/exN.txt: «слово | предложение = перевод». Возвращает строки, для которых нет слова */
+function ex(txt, words) {
+  const by = {}, bad = []; words.forEach(w => by[w.id] = w);
+  for (const l of txt.split('\n').map(x => x.trim())) { if (!l || l.startsWith('//')) continue; const [id, p] = cut(l), w = by[id]; if (w && p) w.exs.push(pair(p)); else bad.push(l); }
+  return bad;
 }
 /* content/hulp.txt: фразы под рукой, репетиции, письма */
 function hulp(txt) {
@@ -123,10 +130,17 @@ function forms(w) {
   if (w.pl) s.add(w.pl);
   if (w.pos === 'adj') s.add(w.e);
   if (w.pos === 'verb') { w.pres.forEach(x => s.add(x)); if (/(ijd|houd)$/.test(w.pres[0])) s.add(w.pres[0].slice(0, -1)); s.add(w.base); w.past.forEach(x => s.add(x)); if (w.part) { s.add(w.part);} 
-    if (w.sep) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); } }
+    if (w.sep && !w.nl.includes(' ')) { w.pres.forEach(x => s.add(w.sep + x)); w.past.forEach(x => s.add(w.sep + x)); } }
   return [...s];
 }
+/* какие слова предложения — это само слово: номера в списке TOK. У отделяемых глаголов ещё и приставка */
+function hits(w, text) {
+  const T = [...text.matchAll(new RegExp(TOK.source, 'g'))].map(m => m[0].toLowerCase().replace(/’/g, "'")), o = new Set();
+  for (const f of forms(w)) { const p = f.toLowerCase().split(' '); for (let i = 0; i + p.length <= T.length; i++) if (p.every((x, k) => x === T[i + k])) p.forEach((x, k) => o.add(i + k)); }
+  if (w.sep && o.size) { const p = w.sep.split(' '), i = T.lastIndexOf(p[p.length - 1]); if (i >= 0) p.forEach((x, k) => o.add(i - k)); }
+  return o;
+}
 const TOK = /[A-Za-zÀ-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-zÀ-ÿ]+)*|['’][smtnk]\b/g;
-root.GZ = { sayNorm, hash, parse, hulp, glos, forms, stem, present, adjE, TOK };
+root.GZ = { ex, hits, sayNorm, hash, parse, hulp, glos, forms, stem, present, adjE, TOK };
 if (typeof module !== 'undefined') module.exports = root.GZ;
 })(typeof window !== 'undefined' ? window : globalThis);

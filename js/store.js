@@ -39,7 +39,7 @@ window.ST = {
     if (t.top) { const a = S.top[t.top] = S.top[t.top] || [0, 0]; a[1]++; if (res === 'ok') a[0]++; if (a[1] > 60) { a[0] = Math.round(a[0] / 2); a[1] = Math.round(a[1] / 2); } }
     if (t.w) {
       const e = S.w[t.w], n = Date.now();
-      if (!e) { if (res !== 'ok') S.w[t.w] = { s: 0, d: today(1), l: n, r: 0, w: 1 }; }
+      if (!e) { if (res !== 'ok' && !t.hold) S.w[t.w] = { s: 0, d: today(1), l: n, r: 0, w: 1 }; }
       else { e.l = n; if (res === 'ok') { e.r++; if (e.d <= today()) { e.s = Math.min(5, e.s + 1); e.d = today(IV[e.s]); } } else if (res === 'typo') { if (e.d <= today(1) || e.d > today(1)) e.d = today(1); } else { e.w++; e.s = 0; e.d = today(1); } }
     }
     const ek = t.key ? 'x:' + t.key : t.w ? 'w:' + t.w : ''; if (ek) { if (res === 'no') S.err[ek] = 2; else if (res === 'ok' && S.err[ek]) { if (--S.err[ek] <= 0) delete S.err[ek]; } }

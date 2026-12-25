@@ -9,18 +9,31 @@ const PERS = ['ik', 'jij', 'u', 'hij', 'zij (она)', 'wij', 'jullie', 'zij (о
 const IMPERS = new Set('regenen gebeuren waaien lukken meevallen tegenvallen duren kosten kloppen opengaan dichtgaan overgaan'.split(' '));
 const MOTION = new Set('fietsen wandelen lopen reizen rijden vliegen zwemmen varen rennen'.split(' '));
 const TENSE = { p: 'настоящее', i: 'имперфект', f: 'перфект', z: 'будущее' };
-const C = { days: [], words: [], alld: [], allw: [], byId: {}, lex: {}, sents: [] };
+const C = { days: [], words: [], alld: [], allw: [], byId: {}, lex: {}, sents: [], xi: {} };
 const means = s => s.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map(x => x.trim()).filter(Boolean);
 const label = w => w.art ? (w.art + ' ' + w.nl) : w.nl;
 
 /* werk — раздел «Здоровье и работа»: в days и words (курс A1) он не входит, в alld и allw входит */
-function load(lessons, gl, werk) {
+/* раздел «Слова A0–A2»: темы делятся на порции по 15 слов, порция — это «занятие» с номером тема * 10 + порция */
+const PORT = 15;
+function portions(L) {
+  const T = { ...L, topics: [], gram: L.days.filter(d => d.n > 1000), words: [], ports: [] }, e = () => ({ x: [], z: [], v: [], k: [], p: [], note: [], refs: [], d: { title: '', intro: '', lines: [] }, g: { ru: '', nl: '', text: [], t: [], e: [], f: [] }, s: null });
+  T.gram.forEach(d => { const w = d.words; Object.assign(d, { ...e(), ...Object.fromEntries(Object.entries(d).filter(([k, v]) => v)) }, { words: w }); });
+  for (const d of L.days.filter(d => d.n < 1000)) {
+    const W = [...d.words.filter(w => !w.extra), ...d.words.filter(w => w.extra)], P = [];
+    for (let i = 0; i < W.length; i += PORT) P.push(W.slice(i, i + PORT)); if (P.length > 1 && P[P.length - 1].length < 4) { const z = P.pop(); P[P.length - 1].push(...z); }
+    const t = { n: d.n, ru: d.ru, nl: d.nl, words: W, ports: P.map((words, i) => ({ ...e(), les: L.n, n: d.n * 10 + i + 1, topic: d.n, part: i + 1, ru: d.ru, nl: d.nl, words })) };
+    t.ports.forEach(p => p.words.forEach(w => w.dag = p.n)); T.topics.push(t); T.words.push(...W); T.ports.push(...t.ports);
+  }
+  return T;
+}
+function load(lessons, gl, werk, a2) {
   C.lessons = lessons; C.gl = gl; C.days = lessons.flatMap(l => l.days); C.words = lessons.flatMap(l => l.words); 
-  C.werk = werk || null; C.alld = [...C.days, ...(werk ? werk.days : [])]; C.allw = [...C.words, ...(werk ? werk.words : [])]; AN.setVerbs(C.allw);
+  C.werk = werk || null; C.a2 = a2 ? portions(a2) : null; C.alld = [...C.days, ...(werk ? werk.days : []), ...(a2 ? [...C.a2.ports, ...C.a2.gram] : [])]; C.allw = [...C.words, ...(werk ? werk.words : []), ...(a2 ? C.a2.words : [])]; AN.setVerbs(C.allw);
   C.lex = {}; C.byId = {}; C.sents = []; C.tasks = {};
   const put = (f, w) => { f = AN.bare(f.toLowerCase()); (C.lex[f] = C.lex[f] || []).includes(w) || C.lex[f].push(w); };
   for (const w of C.allw) { C.byId[w.id] = w; for (const f of GZ.forms(w)) if (!f.includes(' ')) put(f, w); }
-  for (const w of C.allw) C.sents.push({ nl: w.ex, ru: w.exru, les: w.les, dag: w.dag, w: w.id, x: w.extra });
+  for (const w of C.allw) w.exs.forEach((e, i) => C.sents.push({ nl: e.nl, ru: e.ru, les: w.les, dag: w.dag, w: w.id, x: w.extra && w.les !== 102, i }));
   for (const d of C.alld) {
     if (d.refs && d.refs.length) d.words = [...d.refs.map(x => C.byId[x]).filter(Boolean), ...d.words];
     d.k.forEach(l => C.sents.push({ nl: l.nl, ru: l.ru, les: d.les, dag: d.n, star: 1 }));
@@ -28,6 +41,11 @@ function load(lessons, gl, werk) {
     d.g.e.forEach(l => C.sents.push({ nl: l.nl, ru: l.ru, les: d.les, dag: d.n }));
     [...d.x, ...d.z, ...d.v].forEach(t => C.tasks[t.id] = t);
   }
+}
+/* каждый раз другой пример: C.xi помнит, какой был последним. ok — какие примеры годятся */
+function nextEx(w, ok = () => true) {
+  const a = w.exs.map((e, i) => i).filter(i => ok(w.exs[i])); if (!a.length) return null;
+  const last = w.id in C.xi ? C.xi[w.id] : rnd(w.exs.length) - 1, i = a.find(i => i > last); return w.exs[C.xi[w.id] = i === undefined ? a[0] : i];
 }
 const known = t => { t = AN.bare(t.toLowerCase()); return !!(C.lex[t] || C.gl[t]); };
 const day = (l, n) => C.alld.find(d => d.les === l && d.n === n);
@@ -53,7 +71,7 @@ const wwhy = w => `${label(w)} — ${w.ru}. ${w.pl ? 'Мн. число: de ' + w
 const wb = w => ({ w: w.id, top: w.les + '.' + w.dag, say: label(w), why: wwhy(w), skill: 'w' });
 function others(w, n, key) {
   const m = new Set(means(w.ru)), seen = new Set([key(w)]), out = [];
-  const src = w.les > 100 ? C.allw : C.words, near = src.filter(x => x !== w && x.pos === w.pos && (w.les > 100 ? x.les > 100 : x.les <= Math.max(w.les, 2))), pool = [...shuf(near), ...shuf(src)];
+  const src = w.les > 100 ? C.allw : C.words, near = src.filter(x => x !== w && x.pos === w.pos && (w.les > 100 ? x.les === w.les : x.les <= Math.max(w.les, 2))), pool = [...shuf(near), ...shuf(src)];
   for (const x of pool) { if (out.length >= n) break; if (x === w || seen.has(key(x)) || means(x.ru).some(a => m.has(a)) || x.ant === w.nl && w.pos === 'x') continue; seen.add(key(x)); out.push(x); }
   return out;
 }
@@ -68,13 +86,13 @@ function plural(w) {
   const p = w.pl; let why = p.endsWith("'s") ? "После a, i, o, u, y пишем 's." : p === w.nl + 's' ? 'Обычно -s: после безударных -el, -em, -en, -er, -je и у многих заимствованных слов.' : /en$/.test(p) ? (p === w.nl + 'en' ? 'Обычное окончание -en.' : 'Окончание -en, при этом меняется написание основы.') : 'Особая форма, её нужно запомнить.';
   return { ...wb(w), type: 'type', title: 'Множественное число', q: `_${label(w)}_ → _de_ ___`, sub: w.ru, ans: [p, 'de ' + p], why: `${why} ${label(w)} — de ${p}.`, say: 'de ' + p, skill: 'g' };
 }
+const gapForm = (w, ex) => GZ.forms(w).filter(x => !x.includes(' ')).sort((a, b) => b.length - a.length).find(x => new RegExp(`(^|[^\\p{L}'-])${x}(?![\\p{L}'-])`, 'iu').test(ex));
 function gapWord(w) {
-  if (!w.ex) return null;
-  const f = GZ.forms(w).filter(x => !x.includes(' ')).sort((a, b) => b.length - a.length).find(x => new RegExp(`(^|[^\\p{L}'])${x}(?![\\p{L}'])`, 'iu').test(w.ex)); if (!f) return null;
-  const m = w.ex.match(new RegExp(`(^|[^\\p{L}'])(${f})(?![\\p{L}'])`, 'iu')), at = m.index + m[1].length;
-  const q = w.ex.slice(0, at) + '___' + w.ex.slice(at + f.length), ans = m[2], lemma = ans.toLowerCase() === w.nl.toLowerCase();
-  const b = { ...wb(w), title: 'Заполните пропуск', q, sub: w.exru, say: w.ex, ans: [ans], why: `${w.ex} ${label(w)} — ${w.ru}.` };
-  if (lemma && w.pos !== 'verb' && Math.random() < .5) { const o = others(w, 3, x => x.nl).map(x => x.nl); return { ...b, type: 'choice', nlo: 1, opts: shuf([ans, ...o]) }; }
+  const e = nextEx(w, e => gapForm(w, e.nl)); if (!e) return null;
+  const f = gapForm(w, e.nl), m = e.nl.match(new RegExp(`(^|[^\\p{L}'-])(${f})(?![\\p{L}'-])`, 'iu')), at = m.index + m[1].length;
+  const q = e.nl.slice(0, at) + '___' + e.nl.slice(at + f.length), ans = m[2], lemma = ans.toLowerCase() === w.nl.toLowerCase();
+  const b = { ...wb(w), title: 'Заполните пропуск', q, sub: e.ru, say: e.nl, ans: [ans], why: `${e.nl} ${label(w)} — ${w.ru}.` };
+  if (lemma && w.pos !== 'verb' && Math.random() < .5) { const o = others(w, 3, x => x.nl).map(x => x.nl), up = ans[0] !== ans[0].toLowerCase() && w.nl[0] === w.nl[0].toLowerCase(); return { ...b, type: 'choice', nlo: 1, opts: shuf([ans, ...o.map(x => up ? x[0].toUpperCase() + x.slice(1) : x)]) }; }
   return { ...b, type: 'type', q: q + (w.pos === 'verb' ? ` (${w.nl})` : ''), skill: 's', syn: lemma ? synonyms(w) : [] };
 }
 const dict = s => ({ type: 'type', title: 'Диктант: напишите, что слышите', q: '', audio: s.nl, ans: [s.nl], sub2: s.ru, why: `${s.nl} — ${s.ru}`, skill: 'l', top: s.les + '.' + s.dag, w: s.w, dict: 1 });
@@ -160,12 +178,12 @@ function texts(days, words, hulp) {
   const o = [], add = (t, b) => t && o.push([t, b ? 1 : 0]), tok = s => (s || '').replace(/\*\*/g, '').match(GZ.TOK)?.forEach(t => add(t));
   const say = (t, b) => { add(t, b); tok(t); };
   for (const w of words) {
-    add(label(w)); say(w.ex); GZ.forms(w).forEach(f => add(f)); tok(w.ant); if (w.pl) add('de ' + w.pl); const n = negAuto(w); if (n) add(n.say);
+    add(label(w)); w.exs.forEach(e => say(e.nl)); GZ.forms(w).forEach(f => add(f)); tok(w.ant); if (w.pl) add('de ' + w.pl); const n = negAuto(w); if (n) add(n.say);
     if (w.pos === 'verb') for (const t of ['p', 'i', ...(w.imp || !w.part ? [] : ['f']), ...(w.nl === 'zullen' ? [] : ['z'])]) for (const p of IMPERS.has(w.nl) ? [3] : [0, 1, 2, 3, 4, 5, 6, 7]) add((IMPERS.has(w.nl) ? 'het' : PERS[p].split(' ')[0]) + ' ' + conj(w, p, t)[0]);
   }
   for (const d of days) {
     const sp = [...new Set(d.d.lines.map(l => l.who))]; d.d.lines.forEach(l => { say(l.nl); if (sp.indexOf(l.who) % 2) add(l.nl, 1); });
-    [...d.g.e, ...d.k, ...d.p.flatMap(p => [p.q, p.a]), { nl: d.s.nl }].forEach(l => say(l.nl)); tok(d.g.nl); [...d.g.text, ...d.g.f, ...d.note.flatMap(n => n.text), ...d.g.t.flat()].forEach(l => tok(l));
+    [...d.g.e, ...d.k, ...d.p.flatMap(p => [p.q, p.a]), ...(d.s ? [{ nl: d.s.nl }] : [])].forEach(l => say(l.nl)); tok(d.g.nl); [...d.g.text, ...d.g.f, ...d.note.flatMap(n => n.text), ...d.g.t.flat()].forEach(l => tok(l));
     [...d.x, ...d.z, ...d.v].map(fromX).forEach(t => { say(full(t)); say(asks(t)); tok(t.q); });
   }
   if (hulp) {
@@ -180,9 +198,11 @@ const cyc = a => { let q = []; return () => { if (!q.length) q = shuf(a); return
 function drill(type, days, words, n, o = {}) {
   if (!words.length || !days.length) return [];
   const W = f => words.filter(f || (() => 1)), inD = s => days.some(d => d.les === s.les && d.n === s.dag) && !s.x;
-  const S = C.sents.filter(inD), X = days.flatMap(d => [...d.x, ...d.z]), mx = Math.max(...days.map(d => d.les));
+  const all = C.sents.filter(inD), X = days.flatMap(d => [...d.x, ...d.z]), mx = Math.max(...days.map(d => d.les));
   const from = (a, f) => { if (!a.length) return []; const c = cyc(a); return many(n, () => f(c())); };
   const mix = (x, m) => { const a = shuf(x).slice(0, Math.ceil(n / 2)).map(fromX), b = m.slice(0, n - a.length); return shuf([...a, ...b]); };
+  /* из примеров к одному слову берём один, каждый раз другой */
+  const S = { filter(f) { const by = new Map(), o = []; for (const s of all) if (f(s)) s.w ? by.set(s.w, [...(by.get(s.w) || []), s]) : o.push(s); for (const [id, a] of by) { const e = nextEx(C.byId[id], e => a.some(s => s.nl === e.nl)); o.push(a.find(s => s.nl === e.nl)); } return o; } };
   switch (type) {
     case 'cards': return from(W(), w => ({ ...wb(w), type: 'card', dir: o.dir || pick(['nr', 'rn']) , q: w.id }));
     case 'art': return from(W(w => w.art), article);
@@ -191,11 +211,11 @@ function drill(type, days, words, n, o = {}) {
     case 'trans': return mix(X.filter(t => t.k === 't'), from(S.filter(short), trans));
     case 'gaps': return mix(X.filter(t => t.k === 'g'), from(W(), gapWord));
     case 'order': return mix(X.filter(t => t.k === 'o'), from(S.filter(okOrder), orderS));
-    case 'quest': { const Q = S.filter(s => /\?$/.test(s.nl) && okOrder(s)); const a = X.filter(t => t.k === 'q'); const p = from(days, questChoice), q = from(Q, orderS); return shuf([...shuf(a).slice(0, 4).map(fromX), ...q.slice(0, 4), ...p]).slice(0, n); }
+    case 'quest': { const Q = S.filter(s => /\?$/.test(s.nl) && okOrder(s)); const a = X.filter(t => t.k === 'q'); const D = days.filter(d => d.p.length), p = D.length ? from(D, questChoice) : [], q = from(Q, orderS); return shuf([...shuf(a).slice(0, 4).map(fromX), ...q.slice(0, D.length ? 4 : n), ...p]).slice(0, n); }
     case 'neg': { const a = X.filter(t => t.k === 'n' || t.a.some(x => /^(geen|niet)$/i.test(x))); return mix(a, from(W(), negAuto)); }
     case 'verbs': return from(o.verb ? [C.byId[o.verb]] : W(w => w.pos === 'verb'), w => verb(w, o.tenses || ['p']));
     case 'plural': return from(W(w => w.pl && !/en\/|s\//.test(w.pl)), plural);
-    case 'prep': { const a = X.filter(t => 'gc'.includes(t.k) && t.a.some(x => PREPS.includes(x.toLowerCase()))); return mix(a, from(S, prepAuto)); }
+    case 'prep': { const a = X.filter(t => 'gc'.includes(t.k) && t.a.some(x => PREPS.includes(x.toLowerCase()))); return mix(a, from(S.filter(s => prepAuto(s)), prepAuto)); }
     case 'dict': return shuf([...from(S.filter(short), dict).slice(0, Math.ceil(n * .6)), ...from(W(), listen)]).slice(0, n);
     case 'say': return from([...S.filter(short)], s => ({ type: 'say', q: s.nl, sub: s.ru, say: s.nl, top: s.les + '.' + s.dag }));
     case 'num': return many(n, () => numTask(mx), t => t.audio);
@@ -218,6 +238,6 @@ function test(days, words, n, audio) {
   out.push(...drill('choice', days, words, Math.max(0, n - out.length)));
   return shuf(out).slice(0, n);
 }
-root.GEN = { full, asks, texts, numTexts, phrase, C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
+root.GEN = { nextEx, portions, full, asks, texts, numTexts, phrase, C, load, known, day, fromX, review, training, test, drill, chooseRu, chooseNl, listen, spell, dict, conj, num, clock, label, PERS, TENSE, IMPERS, shuf, gapWord, verb };
 if (typeof module !== 'undefined') module.exports = root.GEN;
 })(typeof window !== 'undefined' ? window : globalThis);

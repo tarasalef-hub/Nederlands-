@@ -1,10 +1,10 @@
 /* Приложение работает без интернета: сначала сеть (свежая версия), при сбое — сохранённая копия */
-const C = 'goedzo-6';
+const C = 'goedzo-7';
 const AC = 'goedzo-audio'; // звук: сохраняется после прослушивания и по кнопке «Скачать звук урока»
 const BASE = ['./', 'index.html', 'css/app.css', 'js/parse.js', 'js/answer.js', 'js/gen.js', 'js/store.js', 'js/voice.js', 'js/app.js', 'content/index.json', 'content/glos.txt', 'content/hulp.txt', 'content/audio.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon.svg'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C); await c.addAll(BASE);
-  const ix = await (await fetch('content/index.json')).json(); await c.addAll([...ix.les.map(n => `content/les${n}.txt`), ...(ix.werk ? [`content/${ix.werk}.txt`] : [])]); self.skipWaiting();
+  const ix = await (await fetch('content/index.json')).json(); await c.addAll([...ix.les.map(n => `content/les${n}.txt`), ...[ix.werk, ...(ix.ex || []), ix.a2].filter(Boolean).map(n => `content/${n}.txt`)]); self.skipWaiting();
 })()));
 self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k !== C && k !== AC && k.startsWith('goedzo')) await caches.delete(k);
   try { const v = (await (await fetch('content/audio.json')).json()).v, c = await caches.open(AC); for (const r of await c.keys()) if (!r.url.includes(`/audio/${v}/`)) await c.delete(r); } catch (x) {} // звук прежнего голоса

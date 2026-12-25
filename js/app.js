@@ -10,14 +10,14 @@ const cyr = s => /[а-яё]/i.test(s);
 
 /* ---- нидерландский текст: каждое слово нажимается, артикли цветные ---- */
 const look = t => { const k = AN.bare(t.toLowerCase().replace(/’/g, "'")); return { ws: C.lex[k] || [], gl: C.gl[k] || C.gl[t.toLowerCase()] }; };
-function nl(text) {
+function nl(text, hit) { // hit — номера слов, которые надо выделить
   const re = new RegExp(GZ.TOK.source, 'g'); let out = '', at = 0, m; const T = [...text.matchAll(re)];
   T.forEach((m, i) => {
     out += esc(text.slice(at, m.index)); at = m.index + m[0].length; let c = ''; const l = m[0].toLowerCase();
     if (l === 'de' || l === 'het') {
       for (let j = i + 1; j < Math.min(i + 4, T.length); j++) { if (/[.,?!:]/.test(text.slice(T[j - 1].index, T[j].index))) break; const ns = look(T[j][0]).ws.filter(w => w.pos === 'noun'); const n = ns.find(w => l === 'het' ? w.art !== 'de' && w.nl === T[j][0].toLowerCase() : true); if (n) { c = l; break; } }
     }
-    out += `<i data-w="${esc(m[0])}"${c ? ` class="${c}"` : ''}>${esc(m[0])}</i>`;
+    out += `<i data-w="${esc(m[0])}"${c || hit && hit.has(i) ? ` class="${c}${hit && hit.has(i) ? ' me' : ''}"` : ''}>${esc(m[0])}</i>`;
   });
   return `<span class="nl" lang="nl">${out + esc(text.slice(at))}</span>`;
 }
@@ -35,9 +35,17 @@ const POS = { noun: 'существительное', verb: 'глагол', adj:
 const AUX = { h: 'heeft', z: 'is', hz: 'heeft / is' };
 const past = (w, i) => w.past[i] + (w.sep ? ' ' + w.sep : '');
 const formsLine = w => w.pos === 'noun' ? (w.pl ? 'мн. de ' + w.pl : w.only ? 'только мн. число' : 'обычно без мн. числа') : w.pos === 'verb' ? `${past(w, 0)}, ${past(w, 1)}${w.part && !w.imp ? ', ' + AUX[w.aux] + ' ' + w.part : ''}` : w.pos === 'adj' && w.e !== w.nl ? w.e : '';
+const exH = (w, e) => nl(e.nl, GZ.hits(w, e.nl));
+const moreT = n => `Ещё ${n} ${plur(n, 'пример', 'примера', 'примеров')}`;
+/* остальные примеры раскрываются прямо в списке */
+function xopen(row, on) {
+  const w = C.byId[row.dataset.row], b = row.querySelector('.xb'), box = row.querySelector('.xs'); if (!b) return;
+  if (on && !box.innerHTML) box.innerHTML = w.exs.slice(1).map((e, i) => `<div class="xl" data-x="${i + 1}"><p>${exH(w, e)}</p><p class="mut sm">${esc(e.ru)}</p>${spk(e.nl)}</div>`).join('');
+  box.hidden = !on; b.setAttribute('aria-expanded', !!on); b.textContent = on ? 'Скрыть примеры' : moreT(w.exs.length - 1);
+}
 function wordRow(w) {
-  const f = formsLine(w);
-  return `<li class="w" data-row="${esc(w.id)}"><button class="h" data-a="word" data-v="${esc(w.id)}" lang="nl">${lab(w)}${f ? ` <small>${esc(f)}</small>` : ''}</button><p>${esc(w.ru)}${w.prep ? ` <span class="mut sm">+ ${esc(w.prep)}</span>` : ''}</p><p class="ex">${nl(w.ex)}</p><p class="mut sm">${esc(w.exru)}</p><div class="bt">${spk(w.pos === 'noun' ? G.label(w) : w.nl)}</div></li>`;
+  const f = formsLine(w), n = w.exs.length - 1;
+  return `<li class="w" data-row="${esc(w.id)}"><button class="h" data-a="word" data-v="${esc(w.id)}" lang="nl">${lab(w)}${f ? ` <small>${esc(f)}</small>` : ''}</button><p>${esc(w.ru)}${w.prep ? ` <span class="mut sm">+ ${esc(w.prep)}</span>` : ''}</p><div class="xl" data-x="0"><p class="ex">${exH(w, w.exs[0])}</p><p class="mut sm">${esc(w.exru)}</p>${spk(w.ex)}</div>${n > 0 ? `<button class="xb" data-a="xs" aria-expanded="false">${moreT(n)}</button><div class="xs" hidden></div>` : ''}<div class="bt">${spk(w.pos === 'noun' ? G.label(w) : w.nl)}</div></li>`;
 }
 const stat = w => { const e = S().w[w.id]; return !e ? 'не начато' : e.s >= 4 ? 'изучено' : 'в изучении'; };
 
@@ -56,14 +64,14 @@ function wordSheet(id) {
   if (w.ant) kv.push(['Антоним', nl(w.ant)]);
   kv.push(['Урок', dname({ les: w.les, n: w.dag })], ['Состояние', stat(w) + (e ? `, повторить ${dru(e.d)}` : '')]);
   const vt = w.pos !== 'verb' ? '' : verbTable(w);
-  sheet(shead(lab(w), say) + `<p style="font-size:20px;margin-top:6px">${esc(w.ru)}</p>${w.extra ? '<p class="mut sm">Дополнительное слово: редкое или необязательное сейчас.</p>' : ''}<dl class="kv">${kv.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>${vt}<div class="line"><p>${nl(w.ex)}</p><p class="ru">${esc(w.exru)}</p>${spk(w.ex)}</div><div class="sp"></div>${e ? '' : `<button class="btn sec" data-a="learn" data-v="${esc(w.id)}">Добавить в изучение</button>`}`);
+  sheet(shead(lab(w), say) + `<p style="font-size:20px;margin-top:6px">${esc(w.ru)}</p>${w.extra ? '<p class="mut sm">Дополнительное слово: редкое или необязательное сейчас.</p>' : ''}<dl class="kv">${kv.map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>${vt}<h3 style="margin-top:6px">${w.exs.length > 1 ? 'Примеры' : 'Пример'}</h3>${w.exs.map(e => `<div class="line"><p>${exH(w, e)}</p><p class="ru">${esc(e.ru)}</p>${spk(e.nl)}</div>`).join('')}<div class="sp"></div>${e ? '' : `<button class="btn sec" data-a="learn" data-v="${esc(w.id)}">Добавить в изучение</button>`}`);
 }
 function verbTable(w) {
   const im = G.IMPERS.has(w.nl), ps = im ? [3] : [0, 1, 3, 5], who = p => im ? 'het' : G.PERS[p], ts = ['p', 'i', ...(w.imp || !w.part ? [] : ['f']), ...(w.nl === 'zullen' ? [] : ['z'])];
   return `<div class="scroll"><table><tr><th></th>${ps.map(p => `<th lang="nl">${who(p)}</th>`).join('')}</tr>${ts.map(t => `<tr><td>${G.TENSE[t]}</td>${ps.map(p => { const f = G.conj(w, p, t)[t === 'f' && w.aux === 'hz' ? 0 : 0]; return `<td lang="nl">${esc(f)}</td>`; }).join('')}</tr>`).join('')}</table></div>${w.aux === 'hz' ? '<p class="mut sm" style="margin-top:8px">Перфект: с целью движения — zijn, просто действие — hebben.</p>' : ''}<div class="sp"></div>`;
 }
 function tapWord(t) {
-  VO.say(t); const { ws, gl } = look(t);
+  if (PL && PL.on) { PL.on = 0; awake(0); plUI(); } VO.say(t); const { ws, gl } = look(t);
   if (R && here() === 'run' && !R.fb) { const k = R.tasks[R.q[0]]; if (k && (k.w || k.type === 'choice' && k.key == null)) return; }
   if (ws.length === 1 && !gl) return wordSheet(ws[0].id);
   sheet(shead(esc(t), t) + (gl ? `<p style="font-size:20px;margin-top:6px">${esc(gl)}</p>` : '') + (ws.length ? `<div class="list" style="margin-top:12px">${ws.map(w => `<button class="card" data-a="word" data-v="${esc(w.id)}"><div><h3 lang="nl">${lab(w)}</h3><span class="mut">${esc(w.ru)}</span></div>${ic('next')}</button>`).join('')}</div>` : '') + (!gl && !ws.length ? '<p class="mut">Перевода для этого слова пока нет.</p>' : ''));
@@ -77,8 +85,8 @@ const plur = (n, a, b, c) => n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 &&
 
 /* ---- звук для работы без интернета ---- */
 const AC = 'goedzo-audio'; let dlOn = '';
-const dlTexts = k => k === 'werk' ? G.texts(C.werk.days, C.werk.words, HU) : (l => G.texts(l.days, l.words))(C.lessons.find(l => l.n === +k));
-const dlBtn = k => VO.voice && window.caches ? `<div class="sp"></div><button class="btn ln" data-a="dl" data-v="${k}" id="dl">${ic('down')}<span>${dlOn === k ? 'Скачиваю…' : k === 'werk' ? 'Скачать звук раздела' : 'Скачать звук урока'}</span></button><p class="mut sm" id="dls" role="status" style="margin:8px 0 0">Для работы без интернета. Лучше через Wi-Fi.</p>` : '';
+const dlTexts = k => k === 'a2' ? G.texts([...C.a2.ports, ...C.a2.gram], C.a2.words) : k === 'werk' ? G.texts(C.werk.days, C.werk.words, HU) : (l => G.texts(l.days, l.words))(C.lessons.find(l => l.n === +k));
+const dlBtn = k => VO.voice && window.caches ? `<div class="sp"></div><button class="btn ln" data-a="dl" data-v="${k}" id="dl">${ic('down')}<span>${dlOn === k ? 'Скачиваю…' : !+k ? 'Скачать звук раздела' : 'Скачать звук урока'}</span></button><p class="mut sm" id="dls" role="status" style="margin:8px 0 0">Для работы без интернета. Лучше через Wi-Fi.</p>` : '';
 async function dlState(k) {
   if (!VO.voice || !window.caches || dlOn) return; const c = await caches.open(AC), have = new Set((await c.keys()).map(r => new URL(r.url).pathname)), u = VO.urls(dlTexts(k)), left = u.filter(x => !have.has(new URL(x, location.href).pathname)); const s = $('#dls'); if (!s) return left;
   if (!left.length) { $('#dl').disabled = true; $('#dl span').textContent = 'Звук скачан'; s.textContent = 'Работает без интернета.'; } return left;
@@ -93,7 +101,7 @@ async function dl(k) {
 /* ---- навигация ---- */
 const here = () => (location.hash || '#course').slice(1), go = h => { if (here() === h) render(); else location.hash = h; };
 const STEP = ['Повторение', 'Новые слова', 'Грамматика', 'Диалог', 'Тренировка', 'Речь и письмо'], SI = ['rep', 'card', 'book', 'ear', 'run', 'mic'];
-const isW = d => d.les > 100, dname = d => isW(d) ? `Здоровье и работа, занятие ${d.n}` : `Les ${d.les}, занятие ${d.n}`, homeOf = d => isW(d) ? 'werk' : 'les-' + d.les;
+const isW = d => d.les > 100, isA = d => d.les === 102, dname = d => isA(d) ? (d.topic ? `Слова A0–A2, тема ${d.topic}, порция ${d.part}` : 'Слова A0–A2, грамматика') : isW(d) ? `Здоровье и работа, занятие ${d.n}` : `Les ${d.les}, занятие ${d.n}`, homeOf = d => isA(d) ? 'a2' : isW(d) ? 'werk' : 'les-' + d.les;
 const DISC = '<p class="disc">Это учебные фразы, а не юридический или медицинский совет.</p>';
 const key = d => d.les + '.' + d.n, byKey = k => { const [a, b] = k.split('.'); return G.day(+a, +b); };
 function curDay() {
@@ -110,12 +118,13 @@ function show(h, sec) { const m = $('#main'); m.style.animation = 'none'; m.offs
 let lastH = '';
 function render() {
   if (!C.days.length) return; VO.stop(); if (!$('#sheet').hidden) closeSheet();
-  const h = here(), p = h.split('-'); document.body.classList.toggle('run', h === 'run'); if (h !== lastH) scrollTo(0, 0); lastH = h;
+  const h = here(), p = h.split('-'); C.xi = S().xi = S().xi || {}; stopPl(); document.body.classList.toggle('run', h === 'run'); if (h !== lastH) scrollTo(0, 0); lastH = h;
   if (p[0] === 'les' && C.lessons.find(l => l.n === +p[1])) return lesson(+p[1]);
   if (p[0] === 'rep' && HU && HU.rep[p[1] - 1]) return repPage(+p[1] - 1); if (p[0] === 'brief' && HU && HU.brief[p[1] - 1]) return briefPage(+p[1] - 1);
+  if (p[0] === 'a2' && C.a2 && p[1]) { if (p[1] === 'g') { const g = C.a2.gram[p[2] - 1]; if (g) return a2gram(g, +p[2]); } const t = C.a2.topics.find(t => t.n === +p[1]), q = t && t.ports[p[2] - 1]; return q ? p[3] ? a2check(q) : a2port(q) : t ? a2topic(t) : a2(); }
   if (p[0] === 'day' && G.day(+p[1], +p[2])) return dayPage(G.day(+p[1], +p[2]));
   if (p[0] === 'step' && G.day(+p[1], +p[2])) return stepPage(G.day(+p[1], +p[2]), +p[3] - 1);
-  (({ course, werk, frazy, brief, rep, lessons, words, practice, progress, setup, verbs, run: runPage })[h] || course)();
+  (({ course, werk, a2: C.a2 && a2, frazy, brief, rep, lessons, words, practice, progress, setup, verbs, run: runPage })[h] || course)();
 }
 
 /* ---- Курс ---- */
@@ -139,7 +148,7 @@ function course() {
   show(`<div class="hero">${town()}</div><section class="today"><h1>${all ? 'Все занятия пройдены' : esc(d.ru)}</h1><p class="mut" style="margin:0">Les ${d.les}, занятие ${d.n} из 5 · <span lang="nl">${esc(d.nl)}</span></p><div class="dots" role="img" aria-label="Пройдено шагов: ${ST.steps(k)} из 6">${STEP.map((s, j) => `<i class="${ST.step(k, j) ? 'on' : ''}"></i>`).join('')}</div>
   <button class="btn big" data-a="cont">${ic('play')}Продолжить</button><p class="mut" style="text-align:center;margin:10px 0 0">${run ? 'Незаконченная серия заданий' : all ? 'Повторение слов и практика' : 'Дальше: ' + STEP[i].toLowerCase()}</p></section>
   <div class="facts"><button data-a="due"><b>${due}</b><span>${plur(due, 'слово', 'слова', 'слов')} повторить</span></button><div><b>${st}</b><span>${plur(st, 'день', 'дня', 'дней')} подряд</span></div></div>
-  ${C.werk ? `<div class="list" style="margin-top:14px">${wcard()}${HU ? `<button class="card" data-go="frazy"><span class="n">${ic('talk')}</span><div><h3>Фразы под рукой</h3><span class="mut">для приёма, встречи и звонка</span></div></button>` : ''}</div>` : ''}
+  ${C.werk ? `<div class="list" style="margin-top:14px">${wcard()}${HU ? `<button class="card" data-go="frazy"><span class="n">${ic('talk')}</span><div><h3>Фразы под рукой</h3><span class="mut">для приёма, встречи и звонка</span></div></button>` : ''}${C.a2 ? acard() : ''}</div>` : ''}
   ${VO.ok ? '' : `<button class="warn" data-a="voice"><b>Нет нидерландского голоса.</b> Нажмите, чтобы включить звук.</button>`}`, 'course');
 }
 function startDue(ctx) {
@@ -150,7 +159,7 @@ function startDue(ctx) {
 /* ---- Уроки ---- */
 function lessons() {
   top('Уроки');
-  show(`<h1>Уроки</h1><p class="mut">Все занятия открыты, начинать можно с любого.</p><div class="list">${C.lessons.map(l => { const n = l.days.filter(d => ST.full(key(d))).length; return `<button class="card ${n === l.days.length ? 'done' : ''}" data-go="les-${l.n}"><span class="n">${l.n}</span><div><h3>${esc(l.ru)}</h3><span class="mut" lang="nl">${esc(l.nl)}</span></div><span class="c">${n} / ${l.days.length}</span></button>`; }).join('')}${C.werk ? wcard() : ''}</div>`, 'lessons');
+  show(`<h1>Уроки</h1><p class="mut">Все занятия открыты, начинать можно с любого.</p><div class="list">${C.lessons.map(l => { const n = l.days.filter(d => ST.full(key(d))).length; return `<button class="card ${n === l.days.length ? 'done' : ''}" data-go="les-${l.n}"><span class="n">${l.n}</span><div><h3>${esc(l.ru)}</h3><span class="mut" lang="nl">${esc(l.nl)}</span></div><span class="c">${n} / ${l.days.length}</span></button>`; }).join('')}${C.werk ? wcard() : ''}${C.a2 ? acard() : ''}</div>`, 'lessons');
 }
 /* ---- Здоровье и работа ---- */
 const wdone = () => C.werk.days.filter(d => ST.full(key(d))).length;
@@ -160,6 +169,50 @@ const notes = d => d.note.map(n => `<div class="${n.t === 'Не говорить
 function werk() {
   const D = C.werk.days, cur = D.find(d => key(d) === S().wcur && !ST.full(key(d))) || D.find(d => !ST.full(key(d))); top(esc(C.werk.ru), 'course');
   show(`<h1>${esc(C.werk.ru)}</h1><p class="mut">Для разговоров с врачом, bedrijfsarts и работодателем. Все занятия открыты, начинайте с того, что нужно сейчас.</p>${HU ? `<div class="list">${TOOLS.map(([h, i, t, u]) => `<button class="card" data-go="${h}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>` : ''}<h2>Занятия</h2><div class="list">${D.map(d => { const s = ST.steps(key(d)); return `<button class="card ${s === 6 ? 'done' : ''} ${d === cur ? 'next' : ''}" data-go="day-${d.les}-${d.n}"><span class="n">${s === 6 ? ic('ok') : d.n}</span><div><h3>${esc(d.ru)}</h3><span class="mut" lang="nl">${esc(d.nl)}</span></div><span class="c">${s} / 6</span></button>`; }).join('')}</div><div class="sp"></div><button class="btn sec" data-a="lwords" data-v="${C.werk.n}">Слова раздела: ${C.werk.words.length}</button>${dlBtn('werk')}${DISC}`, 'course'); dlState('werk');
+}
+/* ---- Слова A0–A2 ---- */
+const known2 = ws => ws.filter(w => S().w[w.id] && S().w[w.id].s >= 4).length, inw = ws => ws.filter(w => S().w[w.id]).length;
+const cnt2 = ws => `${ws.length} ${plur(ws.length, 'слово', 'слова', 'слов')}${inw(ws) ? `, учу ${inw(ws)}` : ''}`;
+const acard = () => `<button class="card" data-go="a2"><span class="n">${ic('dict')}</span><div><h3>Слова: Nederlands A0–A2</h3><span class="mut">${C.a2.topics.length} ${plur(C.a2.topics.length, 'тема', 'темы', 'тем')}, ${cnt2(C.a2.words)}</span></div><span class="c">${known2(C.a2.words)}</span></button>`;
+const ph = p => `a2-${p.topic}-${p.part}`, pdone = p => p.words.every(w => S().w[w.id]);
+function a2() {
+  const T = C.a2.topics, nx = T.find(t => !t.ports.every(pdone)); top('Слова A0–A2', 'course');
+  show(`<h1>Слова: Nederlands A0–A2</h1><p class="mut">Слова из второй книги по темам. Сначала учите список, потом проверяете себя. В прогресс курса A1 они не входят. Справа — сколько слов выучено.</p><div class="list">${T.map(t => `<button class="card ${known2(t.words) === t.words.length ? 'done' : ''} ${t === nx ? 'next' : ''}" data-go="a2-${t.n}"><span class="n">${t.n}</span><div><h3>${esc(t.ru)}</h3><span class="mut">${cnt2(t.words)}</span></div><span class="c">${known2(t.words)} / ${t.words.length}</span></button>`).join('')}</div>${C.a2.gram.length ? `<h2>Грамматика</h2><div class="list">${C.a2.gram.map((g, i) => `<button class="card ${(S().a2g || {})[i + 1] ? 'done' : ''}" data-go="a2-g-${i + 1}"><span class="n">${ic((S().a2g || {})[i + 1] ? 'ok' : 'book')}</span><div><h3>${esc(g.g.ru)}</h3><span class="mut" lang="nl">${esc(g.g.nl)}</span></div></button>`).join('')}</div>` : ''}${dlBtn('a2')}`, 'course'); dlState('a2');
+}
+function a2topic(t) {
+  const nx = t.ports.find(p => !pdone(p)); top(`Тема ${t.n}`, 'a2');
+  show(`<h1>${esc(t.ru)}</h1><p class="mut" lang="nl">${esc(t.nl)}</p><div class="list">${t.ports.map(p => { const x = p.words.filter(w => w.extra).length; return `<button class="card ${pdone(p) ? 'done' : ''} ${p === nx ? 'next' : ''}" data-go="${ph(p)}"><span class="n">${pdone(p) ? ic('ok') : p.part}</span><div><h3>Порция ${p.part}${x === p.words.length ? ': редкие слова' : ''}</h3><span class="mut" lang="nl">${esc(p.words.slice(0, 3).map(w => w.nl).join(', '))}…</span></div><span class="c">${known2(p.words)} / ${p.words.length}</span></button>`; }).join('')}</div><p class="mut sm" style="margin-top:14px">Галочка — вы проверили себя, и слова приходят на повторение. Справа — сколько слов уже выучено.</p>`, 'course');
+}
+function a2port(p) {
+  const m = p.words.filter(w => !w.extra), x = p.words.filter(w => w.extra); top(`${p.topic}. ${esc(p.ru)} · ${p.part}`, 'a2-' + p.topic);
+  show(`<h1>Учу</h1><p class="mut">Послушайте и повторите вслух. Проверить себя можно позже, когда будете готовы.</p>${plBtns(key(p))}${m.length ? `<ul class="list wl" style="gap:0">${m.map(wordRow).join('')}</ul>` : ''}${x.length ? `<h2>Редкие</h2><ul class="list wl" style="gap:0">${x.map(wordRow).join('')}</ul>` : ''}<div class="act"><button class="btn" data-go="${ph(p)}-t">Проверить себя</button></div>`, 'course');
+}
+function a2check(p) {
+  top('Проверить себя', ph(p)); const W = p.words, ok = { art: w => w.art, verbs: w => w.pos === 'verb', plural: w => w.pl };
+  show(`<h1>Проверить себя</h1><p class="mut">${p.topic}. ${esc(p.ru)}, порция ${p.part}. После первой проверки эти слова начнут приходить на повторение.</p><div class="list">${[['mix', 'ok', 'Быстрая проверка', 'все слова порции, значение и слух'], ...DR.filter(d => d[0] !== 'num')].filter(d => (VO.ok || !['dict', 'say'].includes(d[0])) && (!ok[d[0]] || W.filter(ok[d[0]]).length > 2)).map(([k, i, t, u]) => `<button class="card ${k === 'mix' ? 'next' : ''}" data-a="a2t" data-v="${key(p)}.${k}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${k === 'verbs' ? 'формы в четырёх временах' : u}</span></div></button>`).join('')}</div>`, 'course');
+}
+function a2run(v) {
+  const [a, b, k] = v.split('.'), p = G.day(+a, +b), W = p.words, name = k === 'mix' ? 'Быстрая проверка' : DR.find(d => d[0] === k)[2];
+  const T = k === 'mix' ? G.shuf(W).map((w, j) => j % 3 === 2 ? (VO.ok ? G.listen(w) : G.chooseNl(w)) : j % 3 ? G.chooseNl(w) : G.chooseRu(w)) : G.drill(k, [p], W, Math.min(15, Math.max(10, W.length)), { tenses: ['p', 'i', 'f', 'z'] });
+  T.forEach(t => t.hold = 1); start(T, { t: 'a2', k: key(p), title: name, back: ph(p) + '-t', again: { a2: v }, say: k === 'say' });
+}
+function a2gram(d, n) {
+  const g = d.g; top('Грамматика', 'a2'); show(gramH(g, '') + `<div class="act"><button class="btn" data-a="a2g" data-v="${n}">${d.x.length} заданий</button></div>`, 'course');
+}
+/* ---- прослушивание списка: экран не гаснет, можно остановить и продолжить ---- */
+let PL = null, wl = null, plSlow = false;
+const plBtns = k => `<div class="pls" data-pl="${k}"><button class="btn sec" data-a="pl" data-v="w">${ic('vol')}<span>Слова</span></button><button class="btn sec" data-a="pl" data-v="x">${ic('vol')}<span>Слова с примерами</span></button><button class="ib" data-a="pls" aria-label="Очень медленно" aria-pressed="${plSlow}">${SLOW}</button></div><button class="chip" id="plr" data-a="plr" hidden>Начать сначала</button>`;
+async function awake(on) { try { if (on && !wl && navigator.wakeLock) { wl = await navigator.wakeLock.request('screen'); wl.addEventListener('release', () => wl = null); if (!PL || !PL.on) awake(0); } else if (!on && wl) { const x = wl; wl = null; await x.release(); } } catch (e) {} }
+document.addEventListener('visibilitychange', () => { if (!document.hidden && PL && PL.on) awake(1); });
+const PLT = { w: 'Слова', x: 'Слова с примерами' };
+function plUI() { const on = PL && PL.on; document.querySelectorAll('[data-a=pl]').forEach(b => { const me = PL && PL.m === b.dataset.v; b.querySelector('span').textContent = me && on ? 'Остановить' : me && PL.i ? 'Продолжить' : PLT[b.dataset.v]; b.classList.toggle('on', !!(me && on)); }); const r = $('#plr'); if (r) r.hidden = !(PL && !on && PL.i); }
+function stopPl() { if (PL) { PL = null; awake(0); } }
+async function playList(k, m) {
+  if (PL && PL.on && PL.m === m) { PL.on = 0; VO.stop(); awake(0); return plUI(); }
+  if (!PL || PL.m !== m || PL.k !== k) PL = { k, m, i: 0 }; const me = PL; me.on = 1; plUI(); awake(1);
+  const W = byKey(k).words.filter(w => isA(byKey(k)) || !w.extra), it = W.flatMap((w, j) => { const row = () => document.querySelector(`[data-row="${CSS.escape(w.id)}"]`), at = n => () => { const r = row(); if (r && n) xopen(r, 1); return r && r.querySelector(`[data-x="${n}"]`); }; return [{ t: G.label(w), el: row, j }, ...(m === 'w' ? w.exs.slice(0, 1) : w.exs).map((e, n) => ({ t: e.nl, el: at(n), j }))]; });
+  const r = await VO.all(it.slice(it.findIndex(x => x.j === me.i)), () => plSlow, m === 'x' ? 'say' : 700, x => me.i = x.j);
+  if (PL !== me || !me.on) return; me.on = 0; if (r === 'end') me.i = 0; awake(0); plUI();
 }
 const TESTS = { A: 'Контрольная А: Les 1–5', B: 'Контрольная Б: Les 6–10' };
 const tline = id => { const t = S().test[id]; return t ? `лучший результат ${t.b}%` : 'ещё не сдавали'; };
@@ -186,11 +239,11 @@ function stepPage(d, i) {
   }
   if (i === 1) {
     const m = d.words.filter(w => !w.extra), x = d.words.filter(w => w.extra);
-    return show(`<h1>Новые слова</h1><p class="mut">Послушайте и повторите вслух. Любое слово можно нажать.</p><div class="row"><button class="btn sec" data-a="playw" data-v="${k}">${ic('vol')}Прослушать всё</button><button class="ib" data-a="playw" data-v="${k}" data-slow="1" aria-label="Прослушать всё медленно">${SLOW}</button></div><ul class="list wl" style="gap:0">${m.map(wordRow).join('')}</ul>${d.k.length ? `<h2>Фразы занятия</h2>${d.k.map(line).join('')}${notes(d)}` : ''}${goBtn('Проверить себя')}${x.length ? `<h2>Дополнительно</h2><p class="mut sm">Редкие или необязательные слова. В проверку они не входят.</p><ul class="list wl" style="gap:0">${x.map(wordRow).join('')}</ul>` : ''}`, 'lessons');
+    return show(`<h1>Новые слова</h1><p class="mut">Послушайте и повторите вслух. Любое слово можно нажать. Проверить себя можно позже, например вечером.</p>${plBtns(k)}<ul class="list wl" style="gap:0">${m.map(wordRow).join('')}</ul>${d.k.length ? `<h2>Фразы занятия</h2>${d.k.map(line).join('')}${notes(d)}` : ''}${goBtn('Проверить себя')}${x.length ? `<h2>Дополнительно</h2><p class="mut sm">Редкие или необязательные слова. В проверку они не входят.</p><ul class="list wl" style="gap:0">${x.map(wordRow).join('')}</ul>` : ''}`, 'lessons');
   }
   if (i === 2) {
-    const g = d.g, L = C.lessons.find(l => l.n === d.les), h = g.t[0] || [];
-    return show(`<div class="gt"><h1>${esc(g.ru)}</h1><p class="mut"><span lang="nl">${esc(g.nl)}</span>${L ? ` · Goed zo! 1, Les ${d.les}, со стр. ${L.page}` : ''}</p>${g.text.map(t => `<p>${md(t)}</p>`).join('')}${h.length ? `<div class="scroll"><table><tr>${h.map(c => `<th>${tcell(c)}</th>`).join('')}</tr>${g.t.slice(1).map(r => `<tr>${r.map(c => `<td>${tcell(c)}</td>`).join('')}</tr>`).join('')}</table></div>` : ''}<h2>Примеры</h2>${g.e.map(e => `<div class="line"><p>${nl(e.nl)}</p><p class="ru">${esc(e.ru)}</p>${spk(e.nl)}</div>`).join('')}<div class="err"><h3>Частая ошибка</h3>${g.f.map(t => `<p>${md(t)}</p>`).join('')}</div></div>${goBtn('10 заданий')}`, 'lessons');
+    const L = C.lessons.find(l => l.n === d.les);
+    return show(gramH(d.g, L ? ` · Goed zo! 1, Les ${d.les}, со стр. ${L.page}` : '') + goBtn('10 заданий'), 'lessons');
   }
   if (i === 3) {
     const o = S().set.dl || {}; const sp = [...new Set(d.d.lines.map(l => l.who))], mono = sp.length < 2;
@@ -199,6 +252,7 @@ function stepPage(d, i) {
   if (i === 4) return show(`<h1>Тренировка</h1><p>Слова занятия и правило «${esc(d.g.ru)}» в одной серии: выбор, артикли, пропуски, написание, порядок слов.</p>${goBtn('Начать')}`, 'lessons');
   speakPage(d, i);
 }
+const gramH = (g, src) => { const h = g.t[0] || []; return `<div class="gt"><h1>${esc(g.ru)}</h1><p class="mut"><span lang="nl">${esc(g.nl)}</span>${src}</p>${g.text.map(t => `<p>${md(t)}</p>`).join('')}${h.length ? `<div class="scroll"><table><tr>${h.map(c => `<th>${tcell(c)}</th>`).join('')}</tr>${g.t.slice(1).map(r => `<tr>${r.map(c => `<td>${tcell(c)}</td>`).join('')}</tr>`).join('')}</table></div>` : ''}<h2>Примеры</h2>${g.e.map(e => `<div class="line"><p>${nl(e.nl)}</p><p class="ru">${esc(e.ru)}</p>${spk(e.nl)}</div>`).join('')}<div class="err"><h3>Частая ошибка</h3>${g.f.map(t => `<p>${md(t)}</p>`).join('')}</div></div>`; };
 const tcell = c => !c ? '' : cyr(c) ? md(c) : /[a-z]/i.test(c) ? nl(c.replace(/_/g, '')) : esc(c);
 function speakPage(d, i) {
   const k = key(d);
@@ -267,6 +321,8 @@ function result() {
   if (!R.saved) {
     R.saved = 1;
     if (c.t === 'step') { if (c.i === 1) byKey(c.k).words.filter(w => !w.extra).forEach(w => ST.learn(w.id)); ST.stepOn(c.k, c.i); }
+    if (c.t === 'a2') byKey(c.k).words.forEach(w => ST.learn(w.id));
+    if (c.t === 'a2g') { S().a2g = { ...S().a2g, [c.n]: 1 }; ST.save(); }
     if (c.t === 'test') { const p = Math.round(ok / n * 100), o = S().test[c.id]; S().test[c.id] = { b: Math.max(p, o ? o.b : 0), l: p, d: ST.today() }; ST.save(); }
     saveRun();
   }
@@ -274,7 +330,7 @@ function result() {
   else {
     head = c.say ? `<h1>Готово</h1><p class="mut">Фраз повторили: ${n}.</p>` : `<p class="score">${ok} / ${n}</p><h1 style="margin-top:0">с первого раза</h1>${typ ? `<p class="mut">Из остальных ${typ} — только опечатка.</p>` : ''}`;
     if (c.t === 'step') { const d = byKey(c.k), nx = afterStep(d, c.i), all = nextStep(d) < 0; btn = `<button class="btn" data-a="fin" data-v="${nx}">${all ? 'Занятие пройдено' : 'Дальше: ' + STEP[+nx.split('-')[3] - 1].toLowerCase()}</button><button class="btn ln" data-a="fin" data-v="course">На главную</button>`; }
-    else btn = `${c.again ? `<button class="btn" data-a="again">Ещё 10 заданий</button>` : ''}<button class="btn ${c.again ? 'ln' : ''}" data-a="fin" data-v="${c.back}">Готово</button>`;
+    else btn = `${c.again ? `<button class="btn" data-a="again">${c.again.a2 ? 'Ещё раз' : 'Ещё 10 заданий'}</button>` : ''}<button class="btn ${c.again ? 'ln' : ''}" data-a="fin" data-v="${c.back}">Готово</button>`;
   }
   $('#top').innerHTML = `<b>${esc(c.title || '')}</b>`;
   $('#main').innerHTML = `<section class="task">${head}${bad.length ? `<h2>Обратите внимание</h2>${bad.map(([t, i]) => { const f = full(t), q = t.type === 'card' ? '' : (t.q || (t.audio ? 'На слух' : '')); return `<div class="rv row"><div style="flex:1">${q ? `<p class="mut sm">${qfmt(q)}</p>` : ''}${R.given && R.given[i] ? `<p class="sm">Ваш ответ: ${esc(R.given[i])}</p>` : ''}<p><b lang="nl">${esc(t.type === 'card' ? G.label(C.byId[t.q]) : t.ans[0])}</b></p><p class="sm">${esc(t.why || '')}</p></div>${f ? spk(f) : ''}</div>`; }).join('')}` : ''}<div class="act">${btn}</div></section>`; scrollTo(0, 0);
@@ -332,7 +388,7 @@ const F = [['all', 'Все'], ['noun', 'Существительные'], ['verb
 const W = { les: 0, f: 'all', q: '', n: 60 };
 function words() {
   top('Словарь');
-  show(`<h1>Словарь</h1><input type="search" id="wq" placeholder="Поиск: huis или дом" aria-label="Поиск" value="${esc(W.q)}" autocomplete="off" autocapitalize="none"><div class="sp"></div><select id="wl" aria-label="Урок"><option value="0">Все уроки</option>${C.lessons.map(l => `<option value="${l.n}"${W.les === l.n ? ' selected' : ''}>Les ${l.n}. ${esc(l.ru)}</option>`).join('')}${C.werk ? `<option value="${C.werk.n}"${W.les === C.werk.n ? ' selected' : ''}>${esc(C.werk.ru)}</option>` : ''}</select><div class="chips scroll">${F.map(([k, t]) => `<button class="chip" data-a="wf" data-v="${k}" aria-pressed="${W.f === k}">${t}</button>`).join('')}</div><div id="wr"></div>`, 'words'); wlist();
+  show(`<h1>Словарь</h1><input type="search" id="wq" placeholder="Поиск: huis или дом" aria-label="Поиск" value="${esc(W.q)}" autocomplete="off" autocapitalize="none"><div class="sp"></div><select id="wl" aria-label="Урок"><option value="0">Все уроки</option>${C.lessons.map(l => `<option value="${l.n}"${W.les === l.n ? ' selected' : ''}>Les ${l.n}. ${esc(l.ru)}</option>`).join('')}${C.werk ? `<option value="${C.werk.n}"${W.les === C.werk.n ? ' selected' : ''}>${esc(C.werk.ru)}</option>` : ''}${C.a2 ? `<option value="${C.a2.n}"${W.les === C.a2.n ? ' selected' : ''}>Слова A0–A2</option>` : ''}</select><div class="chips scroll">${F.map(([k, t]) => `<button class="chip" data-a="wf" data-v="${k}" aria-pressed="${W.f === k}">${t}</button>`).join('')}</div><div id="wr"></div>`, 'words'); wlist();
 }
 function wlist() {
   const q = AN.bare(W.q.trim().toLowerCase().replace(/ё/g, 'е')).replace(/^(de|het|een) /, ''), t = ST.today(), box = $('#wr'); if (!box) return;
@@ -343,19 +399,19 @@ function wlist() {
   }
   let a = C.allw.filter(w => (!W.les || w.les === W.les) && (W.f === 'all' || (W.f === 'prep' ? w.prep : W.f === 'ant' ? w.ant : W.f === 'learn' ? S().w[w.id] && S().w[w.id].s < 4 : W.f === 'known' ? S().w[w.id] && S().w[w.id].s >= 4 : W.f === 'due' ? S().w[w.id] && S().w[w.id].d <= t : w.pos === W.f)) && (hit(w.nl, w.ru) || GZ.forms(w).some(f => q && AN.bare(f.toLowerCase()) === q)));
   if (q) { const sc = w => AN.bare(w.nl.toLowerCase()) === q ? 0 : w.ru.toLowerCase().split(/[;,] ?/).includes(q) ? 1 : AN.bare(w.nl.toLowerCase()).startsWith(q) ? 2 : 3; a = a.map((w, i) => [sc(w), i, w]).sort((x, y) => x[0] - y[0] || x[1] - y[1]).map(x => x[2]); }
-  box.innerHTML = a.length ? `<div class="row"><p class="mut" style="flex:1;margin:0">${a.length} ${plur(a.length, 'слово', 'слова', 'слов')}</p>${W.f === 'due' ? '<button class="chip" data-a="due">Повторить</button>' : ''}</div><ul class="list wl" style="gap:0">${a.slice(0, W.n).map(w => W.f === 'ant' ? wordRow(w).replace('</p><p class="ex">', ` <span class="mut">↔ <span lang="nl">${esc(w.ant)}</span></span></p><p class="ex">`) : wordRow(w)).join('')}</ul>${more(a.length)}` : `<p style="padding:24px 0">${W.f === 'learn' || W.f === 'known' || W.f === 'due' ? 'Пока пусто. Слова попадают сюда после шага «Новые слова».' : 'Ничего не нашлось. Проверьте написание или выберите все уроки.'}</p>`;
+  box.innerHTML = a.length ? `<div class="row"><p class="mut" style="flex:1;margin:0">${a.length} ${plur(a.length, 'слово', 'слова', 'слов')}</p>${W.f === 'due' ? '<button class="chip" data-a="due">Повторить</button>' : ''}</div><ul class="list wl" style="gap:0">${a.slice(0, W.n).map(w => W.f === 'ant' ? wordRow(w).replace('</p><div class="xl"', ` <span class="mut">↔ <span lang="nl">${esc(w.ant)}</span></span></p><div class="xl"`) : wordRow(w)).join('')}</ul>${more(a.length)}` : `<p style="padding:24px 0">${W.f === 'learn' || W.f === 'known' || W.f === 'due' ? 'Пока пусто. Слова попадают сюда после шага «Новые слова».' : 'Ничего не нашлось. Проверьте написание или выберите все уроки.'}</p>`;
 }
 const more = n => n > W.n ? `<div class="sp"></div><button class="btn ln" data-a="more">Показать ещё</button>` : '';
 
 /* ---- Практика ---- */
 const DR = [['cards', 'card', 'Карточки', 'в обе стороны'], ['art', 'swap', 'de или het', 'артикли'], ['choice', 'list', 'Выбор ответа', 'значение слова'], ['spell', 'pen', 'Написание', 'слово по памяти'], ['trans', 'pen', 'Перевод', 'с русского'], ['gaps', 'pen', 'Пропуски', 'слово в предложении'], ['order', 'swap', 'Порядок слов', 'собрать предложение'], ['quest', 'q', 'Вопросы', 'составить и подобрать'], ['neg', 'no', 'geen и niet', 'отрицание'], ['verbs', 'rep', 'Глаголы', '4 времени, любой глагол'], ['plural', 'copy', 'Множественное число', '-en, -s и особые'], ['prep', 'dict', 'Предлоги', 'in, op, aan, bij…'], ['dict', 'ear', 'Аудирование и диктант', 'слова и фразы'], ['say', 'mic', 'Произношение', 'слушать и повторять'], ['num', 'clock', 'Числа и время', 'на слух']];
 function scope() {
-  const s = S().set.scope || []; let ds = s.length ? C.alld.filter(d => s.includes(d.les)) : C.alld.filter(d => ST.step(key(d), 1)); if (!ds.length) ds = [C.days[0]];
-  const ks = new Set(ds.map(key)); return { ds, ws: C.allw.filter(w => ks.has(w.les + '.' + w.dag) && (!w.extra || S().w[w.id])) };
+  const s = S().set.scope || []; let ds = s.length ? C.alld.filter(d => s.includes(d.les)) : C.alld.filter(d => ST.step(key(d), 1) || isA(d) && d.words.length && pdone(d)); if (!ds.length) ds = [C.days[0]];
+  const ks = new Set(ds.map(key)); return { ds, ws: C.allw.filter(w => ks.has(w.les + '.' + w.dag) && (!w.extra || w.les === 102 || S().w[w.id])) };
 }
 function practice() {
   const s = S().set.scope || [], en = Object.keys(S().err).length; top('Практика');
-  show(`<h1>Практика</h1><p class="mut" style="margin:0">Что тренируем?</p><div class="chips"><button class="chip" data-a="sc" data-v="0" aria-pressed="${!s.length}">Всё пройденное</button>${C.lessons.map(l => `<button class="chip" data-a="sc" data-v="${l.n}" aria-pressed="${s.includes(l.n)}">Les ${l.n}</button>`).join('')}${C.werk ? `<button class="chip" data-a="sc" data-v="${C.werk.n}" aria-pressed="${s.includes(C.werk.n)}">${esc(C.werk.ru)}</button>` : ''}</div>${en ? `<button class="card next" data-a="errs" style="margin:6px 0 10px"><span class="n">${ic('warn')}</span><div><h3>Работа над ошибками</h3><span class="mut">${en} ${plur(en, 'задание', 'задания', 'заданий')} ждут исправления</span></div></button>` : ''}<div class="list">${DR.filter(d => VO.ok || !['num', 'dict', 'say'].includes(d[0])).map(([k, i, t, u]) => `<button class="card" data-a="drill" data-v="${k}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>${VO.ok ? '' : '<button class="warn" data-a="voice">Аудирование, произношение и числа появятся, когда вы включите нидерландский голос. Нажмите, чтобы узнать как.</button>'}<h2>Тесты</h2><div class="list">${C.lessons.map(l => tcard('L' + l.n, 'Тест Les ' + l.n, 20)).join('')}${C.lessons.length >= 5 ? tcard('A', TESTS.A, 40) : ''}${C.lessons.length >= 10 ? tcard('B', TESTS.B, 40) : ''}</div>`, 'practice');
+  show(`<h1>Практика</h1><p class="mut" style="margin:0">Что тренируем?</p><div class="chips"><button class="chip" data-a="sc" data-v="0" aria-pressed="${!s.length}">Всё пройденное</button>${C.lessons.map(l => `<button class="chip" data-a="sc" data-v="${l.n}" aria-pressed="${s.includes(l.n)}">Les ${l.n}</button>`).join('')}${C.werk ? `<button class="chip" data-a="sc" data-v="${C.werk.n}" aria-pressed="${s.includes(C.werk.n)}">${esc(C.werk.ru)}</button>` : ''}${C.a2 ? `<button class="chip" data-a="sc" data-v="${C.a2.n}" aria-pressed="${s.includes(C.a2.n)}">Слова A0–A2</button>` : ''}</div>${en ? `<button class="card next" data-a="errs" style="margin:6px 0 10px"><span class="n">${ic('warn')}</span><div><h3>Работа над ошибками</h3><span class="mut">${en} ${plur(en, 'задание', 'задания', 'заданий')} ждут исправления</span></div></button>` : ''}<div class="list">${DR.filter(d => VO.ok || !['num', 'dict', 'say'].includes(d[0])).map(([k, i, t, u]) => `<button class="card" data-a="drill" data-v="${k}"><span class="n">${ic(i)}</span><div><h3>${t}</h3><span class="mut">${u}</span></div></button>`).join('')}</div>${VO.ok ? '' : '<button class="warn" data-a="voice">Аудирование, произношение и числа появятся, когда вы включите нидерландский голос. Нажмите, чтобы узнать как.</button>'}<h2>Тесты</h2><div class="list">${C.lessons.map(l => tcard('L' + l.n, 'Тест Les ' + l.n, 20)).join('')}${C.lessons.length >= 5 ? tcard('A', TESTS.A, 40) : ''}${C.lessons.length >= 10 ? tcard('B', TESTS.B, 40) : ''}</div>`, 'practice');
 }
 function drill(k, o = {}) {
   const { ds, ws } = scope(), name = (DR.find(d => d[0] === k) || [])[2] || o.title;
@@ -416,7 +472,8 @@ const A = {
   async vtest() { VO.refresh(); await new Promise(r => setTimeout(r, 400)); const e = $('#sheet #vres') || $('#vres'); if (!VO.ok) { if (e) e.textContent = 'Голос пока не найден.'; else voiceSheet(); return; } if (e) e.textContent = 'Голос работает: ' + (VO.voice || VO.cur.name); VO.say('Goed zo! Je spreekt al een beetje Nederlands.'); },
   series(v) { const [a, b, i] = v.split('.'); series(G.day(+a, +b), +i); },
   pass(v) { const [a, b, i] = v.split('.'), d = G.day(+a, +b); ST.stepOn(a + '.' + b, +i); if (+i === 5 && nextStep(d) < 0) { toast('Занятие пройдено'); return go(`day-${a}-${b}`); } go(afterStep(d, +i)); },
-  playw(v, b) { const d = byKey(v); VO.all(d.words.filter(w => !w.extra).flatMap(w => { const el = () => document.querySelector(`[data-row="${CSS.escape(w.id)}"]`); return [{ t: G.label(w), el }, { t: w.ex, el }]; }), b.dataset.slow); },
+  pl(v, b) { playList(b.closest('[data-pl]').dataset.pl, v); }, pls(v, b) { plSlow = !plSlow; b.setAttribute('aria-pressed', plSlow); }, plr() { const { k, m } = PL; PL = null; playList(k, m); }, xs(v, b) { const r = b.closest('[data-row]'); xopen(r, b.getAttribute('aria-expanded') !== 'true'); },
+  a2t: v => a2run(v), a2g(v) { start(C.a2.gram[v - 1].x.map(G.fromX), { t: 'a2g', n: +v, title: 'Грамматика', back: 'a2-g-' + v }); },
   playd(v, b) { const d = byKey(v), sp = [...new Set(d.d.lines.map(l => l.who))]; VO.all(d.d.lines.map((l, i) => ({ t: l.nl, second: sp.indexOf(l.who) % 2, el: () => document.querySelector(`[data-l="${i}"]`) })), b.dataset.slow); },
   hide(v, b) { const o = S().set.dl = { ...S().set.dl }; o[v] = !o[v]; ST.save(); b.setAttribute('aria-pressed', !!o[v]); $('#dlg').classList.toggle('hide' + v, !!o[v]); },
   samp(v) { const e = $('#sm' + v); e.hidden = !e.hidden; }, wsamp() { $('#ws').hidden = false; $('#ws').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); },
@@ -438,13 +495,13 @@ const A = {
   dunno() { answer(null); },
   hint(v, b) { const t = R.tasks[R.q[0]]; b.outerHTML = `<p class="sub" style="margin-top:10px">Слова: <span lang="nl">${G.shuf(t.ans[0].replace(/[.?!,]/g, '').split(' ')).map(esc).join(', ')}</span></p>`; $('#ans').focus(); },
   tile(v, b) { const i = +v; if (order.includes(i)) return; order.push(i); b.disabled = true; tiles(); }, untile(v) { const i = order.splice(+v, 1)[0]; document.querySelector(`#pool [data-v="${i}"]`).disabled = false; tiles(); },
-  flip(v, b) { const t = R.tasks[R.q[0]], w = C.byId[t.q]; if (b.classList.contains('back')) return; b.classList.add('back'); b.innerHTML = `<b lang="nl">${lab(w)}</b><span style="font-size:20px">${esc(w.ru)}</span><span class="mut">${esc(w.ex)}</span>`; VO.ok && VO.say(G.label(w)); $('#act').innerHTML = `<div class="row"><button class="btn ln" data-a="grade" data-v="no">Не знал</button><button class="btn" data-a="grade" data-v="ok">Знал</button></div>`; },
+  flip(v, b) { const t = R.tasks[R.q[0]], w = C.byId[t.q]; if (b.classList.contains('back')) return; b.classList.add('back'); b.innerHTML = `<b lang="nl">${lab(w)}</b><span style="font-size:20px">${esc(w.ru)}</span><span class="mut">${esc(G.nextEx(w).nl)}</span>`; VO.ok && VO.say(G.label(w)); $('#act').innerHTML = `<div class="row"><button class="btn ln" data-a="grade" data-v="no">Не знал</button><button class="btn" data-a="grade" data-v="ok">Знал</button></div>`; },
   grade(v) { const t = R.tasks[R.q[0]], id = R.q[0]; if (!(id in R.first)) { R.first[id] = v; ST.mark(t, v); } ST.touch(); R.fb = { r: v }; next(); },
   said() { R.first[R.q[0]] = 'ok'; ST.touch(); const l = S().log[ST.today()]; VO.clearRec(); R.fb = { r: 'ok' }; next(); },
   next() { next(); }, mine() { if (R.last.fst) { R.first[R.last.id] = 'ok'; ST.unmark(R.tasks[R.last.id]); } next(true); },
   quit() { const b = R ? R.ctx.back : 'course'; if (R && !R.q.length) { R = null; ST.run(null); return go(b); } sheet(shead('Закончить серию?') + `<p style="margin-top:10px">Ответы уже учтены. К этой серии можно вернуться кнопкой «Продолжить» на главном экране.</p><div style="display:grid;gap:10px"><button class="btn" data-a="close">Продолжить задания</button><button class="btn ln" data-a="leave" data-v="keep">Вернусь позже</button><button class="btn ln" data-a="leave" data-v="drop">Закончить совсем</button></div>`); },
   leave(v) { const b = R ? R.ctx.back : 'course'; if (v === 'drop') ST.run(null); else saveRun(); R = null; closeSheet(); go(b); },
-  fin(v) { R = null; ST.run(null); go(v); }, again() { const c = R.ctx.again; R = null; ST.run(null); if (c.o.topic) return A.topic(c.o.topic); drill(c.k, c.o); },
+  fin(v) { R = null; ST.run(null); go(v); }, again() { const c = R.ctx.again; R = null; ST.run(null); if (c.a2) return a2run(c.a2); if (c.o.topic) return A.topic(c.o.topic); drill(c.k, c.o); },
   test: v => { R = null; runTest(v); },
   wf(v) { W.f = v; W.n = 60; document.querySelectorAll('[data-a=wf]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); wlist(); }, more() { W.n += 60; wlist(); },
   lwords(v) { W.les = +v; W.f = 'all'; W.q = ''; W.n = 60; go('words'); },
@@ -458,7 +515,7 @@ function tiles() { const t = R.tasks[R.q[0]]; $('#out').innerHTML = order.map((i
 document.addEventListener('click', e => {
   if (e.target.id === 'sheet') return closeSheet(); const w = e.target.closest('[data-w]'); if (w && !e.target.closest('button')) return tapWord(w.dataset.w);
   const b = e.target.closest('[data-say],[data-a],[data-go]'); if (!b || b.disabled) return;
-  if (b.dataset.say) return void VO.say(b.dataset.say, b.dataset.slow, b.dataset.sec); if (b.dataset.go) return go(b.dataset.go); const f = A[b.dataset.a]; if (f) f(b.dataset.v, b);
+  if (b.dataset.say) return void (PL && PL.on && (PL.on = 0, awake(0), plUI()), VO.say(b.dataset.say, b.dataset.slow, b.dataset.sec)); if (b.dataset.go) return go(b.dataset.go); const f = A[b.dataset.a]; if (f) f(b.dataset.v, b);
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#sheet').hidden) return closeSheet(); if (e.key === 'Enter' && e.target.id === 'ans') { e.preventDefault(); A.chk(); }
@@ -474,8 +531,9 @@ async function boot() {
   try {
     const get = async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u); return r.text(); };
     const ix = JSON.parse(await get('content/index.json')); const [g, ...t] = await Promise.all(['content/glos.txt', ...ix.les.map(n => `content/les${n}.txt`), ...(ix.werk ? [`content/${ix.werk}.txt`] : [])].map(get)), L = t.map(GZ.parse), wr = ix.werk ? L.pop() : null;
+    const X = await Promise.all((ix.ex || []).map(f => get(`content/${f}.txt`).catch(() => ''))), a2 = ix.a2 ? await get(`content/${ix.a2}.txt`).then(GZ.parse).catch(() => null) : null, all = [...L, ...(wr ? [wr] : [])].flatMap(l => l.words); X.forEach(x => GZ.ex(x, all));
     try { VO.files(JSON.parse(await get('content/audio.json'))); } catch (e) {}
-    G.load(L, GZ.glos(g), wr); if (wr) HU = GZ.hulp(await get('content/hulp.txt'));
+    G.load(L, GZ.glos(g), wr, a2); if (wr) HU = GZ.hulp(await get('content/hulp.txt'));
   } catch (e) { $('#main').innerHTML = `<h1>Уроки не загрузились</h1><p>Проверьте интернет и попробуйте ещё раз. Прогресс сохранён.</p><button class="btn" onclick="location.reload()">Загрузить снова</button>`; return; }
   render(); try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
 }

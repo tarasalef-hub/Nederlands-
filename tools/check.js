@@ -39,6 +39,13 @@ if(!only.length||only.includes(101)){const H=GZ.hulp(fs.readFileSync(C+'/hulp.tx
  if(H.sos.length!==6||H.tab.length!==5||H.rep.length!==6||H.brief.length!==6)E('состав',H.sos.length,H.tab.length,H.rep.length,H.brief.length);H.sos.forEach(o=>A(o,'sos'));H.tab.forEach(t=>t.l.forEach(o=>A(o,'tab '+t.t)));
  H.rep.forEach(r=>{if(!r.who||r.turns.length<4)E(r.t);r.turns.forEach(t=>{A(t,'rep '+r.t);if(t.o.length!==3||t.o.filter(x=>x.ok).length!==1)E('ответы',t.nl);t.o.forEach(o=>{A(o,'rep '+r.t);if(!o.why)E('why',o.nl);});});});
  H.brief.forEach(b=>{if(!b.subj)E(b.t);add(b.subj,'brief');b.l.forEach(l=>A(l,'brief '+b.t));const n=[...b.l.map(l=>l.ru).join().matchAll(/\{(\d)\}/g)].map(m=>+m[1]).sort().join();if(n!==b.f.map((f,i)=>i+1).join())E('поля',b.t,n);b.f.forEach(f=>f.ex||E('пример',f.t));});}
+const A2=fs.existsSync(C+'/a2.txt')?GZ.parse(fs.readFileSync(C+'/a2.txt','utf8')):null;
+if(A2)for(const w of A2.words){GZ.forms(w).forEach(f=>f.split(' ').forEach(x=>lex.add(x.toLowerCase())));if(seen[w.id])P('DUP',w.id,seen[w.id],'a2');seen[w.id]='a2.'+w.dag;}
+if(A2&&(!only.length||only.includes(102)))for(const w of A2.words){const id='a2.'+w.dag;if(w.bad)P(id,'!! word line',w.nl);if(w.pos==='noun')nouns.push(w);if(w.pos==='verb')verbs.push(w);if(!['noun','verb','adj','adv','pron','prep','conj','num','int','phr'].includes(w.pos))P(id,'!! pos',w.nl,w.pos);
+ GZ.forms(w).filter(f=>!w.sep||[w.nl,w.base,w.part,...w.pres,...w.past].includes(f)).forEach(f=>f.split(' ').forEach(x=>{if(x&&!sp.correct(x)&&!sp.correct(x[0].toUpperCase()+x.slice(1)))P(id,'!! spell',w.nl,x)}));}
+if(A2&&(!only.length||only.includes(102)))for(const D of A2.days.filter(d=>d.n>1000)){const id='a2.'+D.n;if(D.x.length!==10)P(id,'!! x',D.x.length);if(!D.g.f.length)P(id,'!! f');D.g.t.forEach(r=>r.length!==D.g.t[0].length&&P(id,'!! table',r.join('|')));D.g.e.forEach(e=>add(e.nl,id+'e'));D.x.forEach(t=>{if(!t.why||!t.a[0])P(id,'!! task',t.q);if(t.k==='c'&&t.a.length!==1)P(id,'!! c',t.q);t.a.forEach(a=>{const f=t.q.includes('___')?t.q.replace(/ ?\([^)]*\)/g,'').replace('___',a):a;if(!/[а-я]/i.test(f))add(f,t.id)})});}
+/* примеры к словам */
+const EX=require('./ex.js').run(only.map(n=>n===101?'werk':n===102?'a2':String(n)));EX.out.forEach(x=>P('ex',x));EX.sents.forEach(([id,s])=>add(s,'ex '+id));
 P('UNKNOWN:',Object.entries(unk).map(([k,v])=>k+(sp.correct(k)?'':'(!spell)')+'@'+v[0]).join(', '));
 const env={...process.env};delete env.JAVA_TOOL_OPTIONS;const J=(m,f)=>execFileSync('java',['-Dfile.encoding=UTF-8','-Dsun.stdout.encoding=UTF-8','-Dstdout.encoding=UTF-8','-cp',`${S}/lt/lib/*:${S}/lt`,'LT',m,f],{env,maxBuffer:1e8,stdio:['ignore','pipe','ignore']}).toString();
 fs.writeFileSync(S+'/s.txt',sent.map(x=>x[1]).join('\n')+'\n');

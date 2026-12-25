@@ -4,7 +4,8 @@
 
 - `content/lesN.txt` — содержание, по одному файлу на урок; `content/index.json` — список готовых уроков; `content/glos.txt` — переводы служебных слов.
 - `js/parse.js` — разбор содержания и формы слов, `js/gen.js` — задания, `js/answer.js` — проверка ответов, `js/store.js` — прогресс, `js/voice.js` — звук, `js/app.js` — экраны.
-- `tools/check.js` — проверка содержания.
+- `content/exN.txt`, `content/ex-werk.txt` — ещё примеры к словам, строка `слово | предложение = перевод`. У основного слова четыре примера, у дополнительного два.
+- `tools/check.js` — проверка содержания, `tools/ex.js` — только примеры (`node tools/ex.js 3 -v`).
 
 Чтобы добавить урок, положите `content/les11.txt` и допишите номер в `content/index.json`.
 
